@@ -1,6 +1,6 @@
 
-* [AmmoItemComponent](https://github.com/JKos/log2doc/wiki/Components#ammoitemcomponent-component) 
-* [AnimationComponent](https://github.com/JKos/log2doc/wiki/Components#animationcomponent-component) 
+* [AmmoItemComponent](https://github.com/JKos/log2doc/wiki/Components#ammoitemcomponent-component)
+* [AnimationComponent](https://github.com/JKos/log2doc/wiki/Components#animationcomponent-component)
 
 * [BeaconFurnaceControllerComponent](https://github.com/JKos/log2doc/wiki/Components#beaconfurnacecontrollercomponent-component) 
 * [BlastComponent](https://github.com/JKos/log2doc/wiki/Components#blastcomponent-component) 
