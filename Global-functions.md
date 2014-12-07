@@ -18,7 +18,7 @@ Converts direction, a number between 0 and 3 corresponding to a compass directio
 
 ### delayedCall(receiver, delay, msg)
 
-spawn(object, level, x, y, facing, elevation, [id])
+### spawn(object, level, x, y, facing, elevation, [id])
 Spawns a new object at given position on a dungeon level where x and y specify the x- and y-coordinates on the map and level is a level index. facing must be a number between 0 and 3 and it indicates the following directions: 0=north, 1=east, 2=south, 3=west. id parameter is optional. If given it must be an unique id in the context of the dungeon. If not given an unique id is automatically generated.
 
 ### findEntity(id)
