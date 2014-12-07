@@ -69,6 +69,30 @@ Implements boss fights. When activated, bossfight music starts and a progress ba
 ### BrainComponent (Component)
 
 Base-class for all monster brains. You can either use one of the built in brains (e.g. TurleBrain) or implement a custom onThink hook. When the monster is ready to perform a new action, the brain’s onThink hook is called. The brain should respond by calling monster component’s performAction() method with a valid action name. The brain class itself contains many higher level behaviors such as fleeing and pursuit which can be used in place of performAction() to delegate decision making. If the brain can not decide what to do, Brain:wait() should be called. This will put the monster’s brain to sleep for a short time (typically 0.1s) to prevent extensive CPU usage.
+#### Properties
+
+* blockedLeft
+* blockedRight
+* blockedBack
+* blockedFront
+* seesParty
+* partyDiagonal
+* partyAdjacent
+* partyRight
+* partyLeft
+* partyStraightBehind
+* partyStraightAhead
+* partyBehind
+* partyAhead
+* partyOnLevel
+* partyLastSeen
+* partyDistY
+* partyDistX
+* partyY
+* partyX
+
+#### Methods
+
 * **:alert()** 	
 * **:carrying(string)** 	
 * **:changeAltitude()** 	
