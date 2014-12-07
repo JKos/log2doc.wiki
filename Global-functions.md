@@ -109,51 +109,51 @@ Defines a new sound or replaces an existing sound definition. The samples used n
 ### defineParticleSystem(desc)
 Defines a new particle system or replaces an existing particle system definition. desc is a table with the following fields:
 
-    **name:** the name of the particle system to define or replace.
-    **emitters:** a table of emitter descriptors. See below.
+    name: the name of the particle system to define or replace.
+    emitters: a table of emitter descriptors. See below.
 
 An emitter descriptor is a table which contains the parameters for a particle emitter. The following parameters are supported:
 
-    **emitterShape:** type of the emitter, either “BoxShape” (default) or “MeshShape”.
-    **emissionRate:** number of particles to emit per second.
-    **emissionTime:** duration of emission in seconds. If set to zero, emission time is infinite.
-    **maxParticles:** maximum number of active particles. Sensible values are between 100 and 1000.
-    **spawnBurst:** if enabled maximum number of particles are emitted in a single burst when the particle system is started.
-    **boxMin: **a 3D vector defining the minimum extents for particle emission.
-    **boxMax:** a 3D vector defining the maximum extents for particle emission.
-    **sprayAngle:** a table whose first and second elements set the minimum and maximum spraying angle in degrees.
-    **velocity:** a table whose first and second elements set the minimum and maximum velocity in units per second.
-    **size:** a table whose first and second elements set the minimum and maximum size for for emitted particles.
-    **lifeTime:** a table whose first and second elements set the minimum and maximum lifetime for emitted particles.
-    **texture:** a valid texture asset reference. The texture may contain multiple frames laid out on a grid.
-    **frameSize:** (optional) pixel size of a frame in the particle animation sequence. Typically 32 or 64.
-    **frameCount:** (optional) total number of frames in the particle animation sequence.
-    **frameRate:** (optional) frame rate of the particle animation sequence.
-    **color0:** a table containing R,G,B values in range 0-1 for initial particle color.
+    emitterShape: type of the emitter, either “BoxShape” (default) or “MeshShape”.
+    emissionRate: number of particles to emit per second.
+    emissionTime: duration of emission in seconds. If set to zero, emission time is infinite.
+    maxParticles: maximum number of active particles. Sensible values are between 100 and 1000.
+    spawnBurst: if enabled maximum number of particles are emitted in a single burst when the particle system is started.
+    boxMin: a 3D vector defining the minimum extents for particle emission.
+    boxMax: a 3D vector defining the maximum extents for particle emission.
+    sprayAngle: a table whose first and second elements set the minimum and maximum spraying angle in degrees.
+    velocity: a table whose first and second elements set the minimum and maximum velocity in units per second.
+    size: a table whose first and second elements set the minimum and maximum size for for emitted particles.
+    lifeTime: a table whose first and second elements set the minimum and maximum lifetime for emitted particles.
+    texture: a valid texture asset reference. The texture may contain multiple frames laid out on a grid.
+    frameSize: (optional) pixel size of a frame in the particle animation sequence. Typically 32 or 64.
+    frameCount: (optional) total number of frames in the particle animation sequence.
+    frameRate: (optional) frame rate of the particle animation sequence.
+    color0: a table containing R,G,B values in range 0-1 for initial particle color.
     color1,color2,color3: (optional) particle color sequence. These parameters have no effect if colorAnimation is not enabled.
-    **colorAnimation:** a boolean which enables particle color animation.
-    **opacity:** particle opacity value between 0 and 1.
-    **fadeIn:** particle’s fade in time in seconds.
-    **fadeOut:** particle’s fade out time in seconds.
-    **gravity:** a 3D gravity vector.
-    **airResistance:** air resistance parameter. Sensible values are between 0 and 10.
-    **rotationSpeed:** rotation speed of particles in degrees.
-    **randomInitialRotation:** a boolean flag, if enabled particles’ initial rotation angle is randomized.
-    **blendMode:** blending mode for particle rendering. Must be either “Additive” or “Translucent”.
-    **objectSpace:** a boolean flag, if enabled particles are emitted to object space rather than world space.
-    **clampToGroundPlane:** a boolean flag, if enabled particles collide against the ground.
-    **depthBias:** depth bias value in world space units.
+    colorAnimation: a boolean which enables particle color animation.
+    opacity: particle opacity value between 0 and 1.
+    fadeIn: particle’s fade in time in seconds.
+    fadeOut: particle’s fade out time in seconds.
+    gravity: a 3D gravity vector.
+    airResistance: air resistance parameter. Sensible values are between 0 and 10.
+    rotationSpeed: rotation speed of particles in degrees.
+    randomInitialRotation: a boolean flag, if enabled particles’ initial rotation angle is randomized.
+    blendMode: blending mode for particle rendering. Must be either “Additive” or “Translucent”.
+    objectSpace: a boolean flag, if enabled particles are emitted to object space rather than world space.
+    clampToGroundPlane: a boolean flag, if enabled particles collide against the ground.
+    depthBias: depth bias value in world space units.
 
 ### defineRace(desc)
 Defines a new race or replaces an existing race definition. desc is a table with the following fields:
 
-    **name:** the name of the race to define or replace.
-    **uiName:** the name of the race displayed to the user.
-    **inventoryBackground:** filename of the background texture in character sheet.
+    name: the name of the race to define or replace.
+    uiName: the name of the race displayed to the user.
+    inventoryBackground: filename of the background texture in character sheet.
 
 A champion automatically gains the trait with the same name as his race.
 
-defineCharClass(desc)
+### defineCharClass(desc)
 Defines a new character class or replaces an existing class definition. desc is a table with the following fields:
 
     name: the name of the race to define or replace.
@@ -163,7 +163,7 @@ Defines a new character class or replaces an existing class definition. desc is 
 
 A champion automatically gains the trait with the same name as his character class.
 
-defineSkill(desc)
+### defineSkill(desc)
 Defines a new skill or replaces an existing skill definition. desc is a table with the following fields:
 
     name: the name of the skill to define or replace.
@@ -178,14 +178,14 @@ Defines a new skill or replaces an existing skill definition. desc is a table wi
     onComputeAccuracy(champion, weapon, attack, attackType, skillLevel): (optional) a hook for modifying accuracy of an attack. The function should return an accuracy modifier.
     onComputeCritChance(champion, weapon, attack, attackType, skillLevel): (optional) a hook for modifying critical hit chance of an attack. The function should return a critical hit modifier.
 
-defineTrait(desc)
+### defineTrait(desc)
 Traits work almost exactly like skills except they are on/off rather than having a level. See defineSkill() for a list of supported fields. The following additional fields are supported for traits:
 
     charGen: (optional) a boolean, if set the trait can be chosen at character creation.
     requiredRace: (optional) the name of the race for racial traits.
     hidden: (optional) a boolean, if set the trait is not shown in Traits tab.
 
-defineMaterial(desc)
+### defineMaterial(desc)
 Defines a new material or replaces an existing material definition. desc is a table with the following fields:
 
     name: the name of the material to define or replace.
@@ -204,7 +204,7 @@ Defines a new material or replaces an existing material definition. desc is a ta
     depthBias: (optional) depth bias value. It is recommended to set this always to zero.
     onUpdate(material, time): (optional) hook to be called every frame. It can be used to animate materials.
 
-defineSpell(desc)
+### defineSpell(desc)
 Defines a new spell or replaces an existing spell. desc is a table with the following fields:
 
     name: the name of the spell to define.
@@ -222,7 +222,7 @@ Defines a new spell or replaces an existing spell. desc is a table with the foll
 
 Spell gestures are encoded into numeric values. Each digit in the number corresponds to a rune. The available runes are: 1 = Fire, 2 = Life, 3 = Air, 4 = Spirituality, 5 = Balance, 6 = Physicality, 7 = Earth, 8 = Death, 9 = Water. For example, 1236 would be the gesture of the Fireball spell.
 
-defineRecipe(desc)
+### defineRecipe(desc)
 Defines a new potion recipe or replases an existing recipe. desc is a table with the following fields:
 
     name: the name of the potion recipe to define or replace.
@@ -231,7 +231,7 @@ Defines a new potion recipe or replases an existing recipe. desc is a table with
 
 Ingredients are encoded into numeric value. Each digit in the number corresponds to an herb. The available herbs are: 1 = Blooddrop Cap, 2 = Etherweed, 3 = Mudwort, 4 = Falconskyre, 5 = Blackmoss, 6 = Crystal Flower. For example, 115 would translate to a recipe with two Blooddrop Caps and one Blackmoss.
 
-defineTile(desc)
+### defineTile(desc)
 Defines a new tile for Dungeon Editor or replases an existing definition. desc is a table with the following fields:
 
     name: the name of the tile to define or replace.
