@@ -650,6 +650,7 @@ GameMode.showImage(filename)
 ### GameObject
 
 GameObject is a container for Components. A GameObject has a position and orientation in the world.
+* **:componentIterator()** 	
 * **:createComponent(string)** 	
 * **:destroy()** 	
 * **:destroyDelayed()** 	
