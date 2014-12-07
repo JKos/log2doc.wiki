@@ -201,6 +201,7 @@ Champion’s attributes, skills, traits, conditions and other statistics can be 
 * **:addStatModifier(name, amount)** 	
 * **:addTrait(name)** 	
 * **:attack(number, boolean)** 	
+* **:carriedItems()**
 * **:castSpell(number)** 	
 * **:consumeFood(amount)** 	
 * **:damage(dmg, damageType)** 	
