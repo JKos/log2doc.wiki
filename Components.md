@@ -2,28 +2,28 @@
 
 Makes an item ammo for missile or firearm attack. The ammo types must match in the Ammo component and the attack component.
 
-* AmmoItemComponent:getAmmoType() 	Get ammunition type which must match with weapon’s ammo type
-* AmmoItemComponent:getAttackPower() 	Get damage bonus to weapon’s base damage
-* AmmoItemComponent:setAmmoType(string) 	Set ammunition type which must match with weapon’s ammo type
-* AmmoItemComponent:setAttackPower(number) 	Set damage bonus to weapon’s base damage
+* **:getAmmoType()** 	Get ammunition type which must match with weapon’s ammo type
+* **:getAttackPower()** 	Get damage bonus to weapon’s base damage
+* **:setAmmoType(string)** 	Set ammunition type which must match with weapon’s ammo type
+* **:setAttackPower(number)** 	Set damage bonus to weapon’s base damage
 
 ### AnimationComponent (Component)
 
 Adds animations to the 3D model attached to the same GameObject. The GameObject must have a Model component.
 
-* AnimationComponent:crossfade(name, length) 	
-* AnimationComponent:getCurrentLevelOnly() 	Get whether animation component is updated only when party is on the same level
-* AnimationComponent:getLoop() 	Get looping for initial animation
-* AnimationComponent:getMaxUpdateDistance() 	Get max update distance in squares
-* AnimationComponent:getPlayOnInit() 	Get name of the initial animation to be played when the object is spawned
-* AnimationComponent:play(name) 	
-* AnimationComponent:sample() 	
-* AnimationComponent:setCurrentLevelOnly(boolean) 	Set whether animation component is updated only when party is on the same level
-* AnimationComponent:setLoop(boolean) 	Set looping for initial animation
-* AnimationComponent:setMaxUpdateDistance(number) 	Set max update distance in squares
-* AnimationComponent:setPlayOnInit(string) 	Set name of the initial animation to be played when the object is spawned
-* AnimationComponent:stop() 	
-* AnimationComponent.onAnimationEvent(self, event) 	
+* **:crossfade(name**, length) 	
+* **:getCurrentLevelOnly()** 	Get whether animation component is updated only when party is on the same level
+* **:getLoop()** 	Get looping for initial animation
+* **:getMaxUpdateDistance()** 	Get max update distance in squares
+* **:getPlayOnInit()** 	Get name of the initial animation to be played when the object is spawned
+* **:play(name)** 	
+* **:sample()** 	
+* **:setCurrentLevelOnly(boolean)** 	Set whether animation component is updated only when party is on the same level
+* **:setLoop(boolean)** 	Set looping for initial animation
+* **:setMaxUpdateDistance(number)** 	Set max update distance in squares
+* **:setPlayOnInit(string)** 	Set name of the initial animation to be played when the object is spawned
+* **:stop()** 	
+* **.onAnimationEvent(self, event)** 	
 
 ### BeaconFurnaceControllerComponent (Component)
 
@@ -76,7 +76,7 @@ Base-class for all monster brains. You can either use one of the built in brains
 * **:circleStrafeHesitate()** 	
 * **:circleStrafeStall()** 	
 * **:dropItem(string)** 	
-* **:dropItemOn(string**, string) 	
+* **:dropItemOn(string, string)**	
 * **:flee()** 	
 * **:follow()** 	
 * **:getAllAroundSight()** 	Get whether the monster can see in any direction
@@ -85,15 +85,15 @@ Base-class for all monster brains. You can either use one of the built in brains
 * **:getSight()** 	Get maximum sight range in squares
 * **:goTo(string)** 	
 * **:here(string)** 	
-* **:isSafeTile(x**, y) 	
+* **:isSafeTile(x, y)** 	
 * **:meleeAttack()** 	
 * **:moveBackward()** 	
 * **:moveForward()** 	
 * **:moveTowardsParty()** 	
-* **:openLockWith(string**, string) 	
+* **:openLockWith(string, string)** 	
 * **:operate(string)** 	
 * **:performAction(**…) 	
-* **:pickUpItem(string**, boolean) 	
+* **:pickUpItem(string, boolean)** 	
 * **:pursuit()** 	
 * **:rangedAttack()** 	
 * **:seek(number)** 	
@@ -103,7 +103,7 @@ Base-class for all monster brains. You can either use one of the built in brains
 * **:setSight(number)** 	Set maximum sight range in squares
 * **:startFleeing()** 	
 * **:startGuarding()** 	
-* **:stepTowards(string**, number) 	
+* **:stepTowards(string, number)** 	
 * **:stopFleeing()** 	
 * **:stopGuarding()** 	
 * **:strafeLeft()** 	
@@ -121,8 +121,8 @@ Base-class for all monster brains. You can either use one of the built in brains
 * **:wait()** 	
 * **:wander()** 	
 * **:wanderIfPartyNotDetected()** 	
-BrainComponent.onThink(self) 	
-BrainComponent.onBloodied(self) 	
+* **.onThink(self)** 	
+* **.onBloodied(self)** 	
 
 ### BurningMonsterComponent (Component)
 
@@ -137,12 +137,12 @@ Implements wall button mechanics for an object. Requires Clickable and Animation
 * **:getSound()** 	
 * **:setDisableSelf(boolean)** 	
 * **:setSound(string)** 	
-ButtonComponent.onActivate(self) 	
+* **.onActivate(self)** 	
 
 ### CameraComponent (Component)
 
 Custom camera component for rendering from arbitrary view point.
-CameraComponent.onUpdate(self) 	
+* **.onUpdate(self)** 	
 
 CameraShakeComponent (Component)
 
@@ -174,12 +174,12 @@ Implements cast spell actions for spell wands. When used, a spell stored in the 
 
 Champion’s attributes, skills, traits, conditions and other statistics can be accessed through this class.
 * **:addSkillPoints(amount)** 	
-* **:addStatModifier(name**, amount) 	
+* **:addStatModifier(name, amount)** 	
 * **:addTrait(name)** 	
-* **:attack(number**, boolean) 	
+* **:attack(number, boolean)** 	
 * **:castSpell(number)** 	
 * **:consumeFood(amount)** 	
-* **:damage(dmg**, damageType) 	
+* **:damage(dmg, damageType)** 	
 * **:gainExp(xp)** 	
 * **:getArmorSetPiecesEquipped(name)** 	
 * **:getBaseStat(name)** 	
@@ -210,14 +210,14 @@ Champion’s attributes, skills, traits, conditions and other statistics can be 
 * **:getSkillPoints()** 	
 * **:hasCondition(name)** 	
 * **:hasTrait(name)** 	
-* **:insertItem(slot**, item) 	
+* **:insertItem(slot, item)** 	
 * **:isAlive()** 	
 * **:isArmorSetEquipped(name)** 	
 * **:isBodyPartWounded(slot)** 	
 * **:isDualWielding()** 	
 * **:isReadyToAttack(number)** 	
 * **:levelUp()** 	
-* **:modifyBaseStat(name**, value) 	
+* **:modifyBaseStat(name, value)** 	
 * **:modifyFood(amount)** 	
 * **:playDamageSound()** 	
 * **:playHealingIndicator()** 	
@@ -228,10 +228,10 @@ Champion’s attributes, skills, traits, conditions and other statistics can be 
 * **:removeItem(item)** 	
 * **:removeItemFromSlot(slot)** 	
 * **:removeTrait(name)** 	
-* **:setBaseStat(name**, value) 	
+* **:setBaseStat(name, value** 	
 * **:setClass(class)** 	
 * **:setCondition(name)** 	
-* **:setConditionValue(name**, value) 	
+* **:setConditionValue(name, value)** 	
 * **:setEnabled(enabled)** 	
 * **:setEnergy(energy)** 	
 * **:setFood(food)** 	
@@ -241,11 +241,11 @@ Champion’s attributes, skills, traits, conditions and other statistics can be 
 * **:setRace(race)** 	
 * **:setSex(sex)** 	
 * **:setSkillPoints(points)** 	
-* **:showAttackResult(any**, string) 	
+* **:showAttackResult(any, string)** 	
 * **:swapItems(slot**1, slot2) 	
 * **:swapWeaponSets()** 	
-* **:trainSkill(name**, times) 	
-* **:upgradeBaseStat(name**, value) 	
+* **:trainSkill(name, times)** 	
+* **:upgradeBaseStat(name, value)** 	
 
 ### ChestComponent (Component)
 
@@ -266,7 +266,7 @@ Defines the click box of an object. onClick hook is called when the player click
 * **:setFrontFacing(boolean)** 	Set whether the party needs to face the clickable to use it (default false)
 * **:setMaxDistance(number)** 	Set maximum distance in squares (default 0)
 * **:setSize(size)** 	
-ClickableComponent.onClick(self) 	
+* **.onClick(self)** 	
 
 ### CloudSpellComponent (Component)
 
@@ -287,25 +287,25 @@ A CloudSpell deals ongoing damage to party, monsters and obtacles in the same sq
 ### Component
 
 Base-class for all Components. A Component always belongs to one and only one GameObject. Components can be enabled and disabled. A disabled component usually acts as it would not exist in the game.
-* **:addConnector(event**, target, action) 	
+* **:addConnector(event, target, action)** 	
 * **:disable()** 	
 * **:enable()** 	
 * **:getConnector(i)** 	
 * **:getConnectorCount()** 	
 * **:getOffset()** 	
 * **:isEnabled()** 	
-* **:removeConnector(event**, target, action) 	
+* **:removeConnector(event, target, action)** 	
 * **:setOffset(offset)** 	
-* **:setRotationAngles(x**, y, z) 	
-Component.onInit(self) 	
+* **:setRotationAngles(x, y, z)** 	
+* **.onInit(self)** 	
 
 ### Config
-Config.getKeyBinding(action) 	
-Config.getRenderingQuality() 	
+* **.getKeyBinding(action)** 	
+* **.getRenderingQuality()** 	
 
 ### Console
-Console.suppressWarnings(suppress) 	
-Console.warn(msg) 	
+* **.suppressWarnings(suppress)** 	
+* **.warn(msg)** 	
 
 ### ContainerItemComponent (Component)
 
@@ -315,12 +315,12 @@ Makes an item a container for other items.
 * **:getContainerType()** 	
 * **:getItem(slot)** 	
 * **:getItemCount()** 	
-* **:insertItem(slot**, item) 	
+* **:insertItem(slot, item)** 	
 * **:removeItem(item)** 	
 * **:removeItemFromSlot(slot)** 	
 * **:setContainerType(string)** 	
-ContainerItemComponent.onInsertItem(self, item, slot) 	
-ContainerItemComponent.onRemoveItem(self, item, slot) 	
+* **.onInsertItem(self, item, slot)** 	
+* **.onRemoveItem(self, item, slot)** 	
 
 ### ControllerComponent (Component)
 
@@ -338,20 +338,20 @@ Generic controller component which can be used to implement custom activate/deac
 * **:start()** 	
 * **:stop()** 	
 * **:toggle()** 	
-ControllerComponent.onInitialActivate(self) 	
-ControllerComponent.onInitialDeactivate(self) 	
-ControllerComponent.onInitialOpen(self) 	
-ControllerComponent.onInitialClose(self) 	
-ControllerComponent.onActivate(self) 	
-ControllerComponent.onDeactivate(self) 	
-ControllerComponent.onToggle(self) 	
-ControllerComponent.onOpen(self) 	
-ControllerComponent.onClose(self) 	
-ControllerComponent.onIncrement(self) 	
-ControllerComponent.onDecrement(self) 	
-ControllerComponent.onStart(self) 	
-ControllerComponent.onStop(self) 	
-ControllerComponent.onPause(self) 	
+* **.onInitialActivate(self)** 	
+* **.onInitialDeactivate(self)** 	
+* **.onInitialOpen(self)** 	
+* **.onInitialClose(self)** 	
+* **.onActivate(self)** 	
+* **.onDeactivate(self)** 	
+* **.onToggle(self)** 	
+* **.onOpen(self)** 	
+* **.onClose(self)** 	
+* **.onIncrement(self)** 	
+* **.onDecrement(self)** 	
+* **.onStart(self)** 	
+* **.onStop(self)** 	
+* **.onPause(self)** 	
 
 ### CounterComponent (Component)
 
@@ -362,8 +362,8 @@ Counters start with an initial value and count down when activated. When counter
 * **:reset()** 	
 * **:setInitialValue(number)** 	
 * **:setValue(value)** 	
-CounterComponent.onActivate(self) 	
-CounterComponent.onDeactivate(self) 	
+* **.onActivate(self)** 	
+* **.onDeactivate(self)** 	
 
 ### CrabBrainComponent (BrainComponent)
 
@@ -443,9 +443,9 @@ Door component blocks movement and projectiles from passing between two adjacent
 * **:setSecretDoor(boolean)** 	Set secret doors are not visible on the map
 * **:setSparse(boolean)** 	
 * **:toggle()** 	
-DoorComponent.onOpen(self) 	
-DoorComponent.onClose(self) 	
-DoorComponent.onAttackedByChampion(self, champion, weapon, attack, slot) 	
+* **.onOpen(self)** 	
+* **.onClose(self)** 	
+* **.onAttackedByChampion(self, champion, weapon, attack, slot)** 	
 
 ### Dungeon
 Dungeon.getMap(i) 	
@@ -505,9 +505,9 @@ Implemented various modifiers to stats of an Champion when the item is equipped.
 * **:setStrength(number)** 	Set strength modifier
 * **:setVitality(number)** 	Set vitality modifier
 * **:setWillpower(number)** 	Set willpower modifier
-EquipmentItemComponent.onRecomputeStats(self, champion) 	
-EquipmentItemComponent.onComputeAccuracy(self, champion, weapon, attack, attackType) 	
-EquipmentItemComponent.onComputeCritChance(self, champion, weapon, attack, attackType) 	
+* **.onRecomputeStats(self, champion)** 	
+* **.onComputeAccuracy(self, champion, weapon, attack, attackType)** 	
+* **.onComputeCritChance(self, champion, weapon, attack, attackType)** 	
 
 ### ExitComponent (Component)
 
@@ -546,8 +546,8 @@ Implements firearm attacks. Firearm attacks need ammo.
 * **:setRange(number)** 	Set range in squares
 * **:setRequiredLevel(number)** 	
 * **:setSkill(string)** 	
-FirearmAttackComponent.onBackfire(self, champion) 	
-FirearmAttackComponent.onPostAttack(self, champion, slot) 	
+* **.onBackfire(self, champion)** 	
+* **.onPostAttack(self, champion, slot)** 	
 
 ### FloorTriggerComponent (Component)
 
@@ -574,9 +574,9 @@ A floor trigger reacts to objects placed into trigger’s square. A floor trigge
 * **:setTriggeredByMonster(boolean)** 	
 * **:setTriggeredByParty(boolean)** 	
 * **:setTriggeredByPushableBlock(boolean)** 	
-FloorTriggerComponent.onActivate(self) 	
-FloorTriggerComponent.onDeactivate(self) 	
-FloorTriggerComponent.onToggle(self) 	
+* **.onActivate(self)** 	
+* **.onDeactivate(self)** 	
+* **.onToggle(self)** 	
 
 ### FogParamsComponent (Component)
 
@@ -640,13 +640,13 @@ GameObject is a container for Components. A GameObject has a position and orient
 * **:playSound(name)** 	
 * **:removeAllComponents()** 	
 * **:removeComponent(component)** 	
-* **:setPosition(x**, y, facing, elevation, level) 	
-* **:setSubtileOffset(x**, y) 	
+* **:setPosition(x, y, facing, elevation, level)** 	
+* **:setSubtileOffset(x, y)** 	
 * **:setWorldPosition()** 	
 * **:setWorldPositionY(y)** 	
 * **:setWorldRotation(**…) 	
-* **:setWorldRotationAngles(x**, y, z) 	
-* **:setWorldRotationAnglesWithOrder(x**, y, z, order) 	
+* **:setWorldRotationAngles(x, y, z)** 	
+* **:setWorldRotationAnglesWithOrder(x, y, z, order)** 	
 * **:spawn(name)** 	
 
 ### GoromorgBrainComponent (BrainComponent)
@@ -697,7 +697,7 @@ Makes the object breakable. Typically used with Obstacle component to make break
 * **:setImmunities(table)** 	
 * **:setInvulnerable(boolean)** 	Set whether the object is invulnerable to all damage
 * **:setSpawnOnDeath(string)** 	
-HealthComponent.onDie(self) 	
+* **.onDie(self)** 	
 
 ### HeightmapComponent (Component)
 
@@ -722,7 +722,7 @@ Implements AI for Ice Lizards.
 Implements the Ice Shards spell.
 * **:getDelay()** 	
 * **:getRange()** 	
-* **:grantTemporaryImmunity(GameObject**, number) 	
+* **:grantTemporaryImmunity(GameObject, number)** 	
 * **:setDelay(number)** 	
 * **:setRange(number)** 	
 
@@ -751,7 +751,7 @@ Base-class for item actions (usually attacks). onAttack hook is called when the 
 * **:setRepeatDelay(number)** 	
 * **:setRequirements(table)** 	Set list of skill requirements, e.g. { “two_handed”, 1, “axes”, 3 }
 * **:setUiName(string)** 	Set power attack name
-ItemActionComponent.onAttack(self, champion, slot, chainIndex) 	
+* **.onAttack(self, champion, slot, chainIndex)** 	
 
 ### ItemComponent (Component)
 
@@ -817,9 +817,9 @@ Makes the object an item that can be picked up, dropped, thrown and placed into 
 * **:setUiName(string)** 	Set the name shown to the player
 * **:setWeight(number)** 	Set weight of the item in kilograms
 * **:updateBoundingBox()** 	
-ItemComponent.onThrowAttackHitMonster(self, monster) 	
-ItemComponent.onEquipItem(self, champion, slot) 	
-ItemComponent.onUnequipItem(self, champion, slot) 	
+* **.onThrowAttackHitMonster(self, monster)** 	
+* **.onEquipItem(self, champion, slot)** 	
+* **.onUnequipItem(self, champion, slot)** 	
 
 ### ItemConstrainBoxComponent (Component)
 
@@ -855,9 +855,9 @@ A controller component that implements lever mechanics for an object. The GameOb
 * **:setSound(string)** 	
 * **:setState(state)** 	
 * **:toggle()** 	
-LeverComponent.onActivate(self) 	
-LeverComponent.onDeactivate(self) 	
-LeverComponent.onToggle(self) 	
+* **.onActivate(self)** 	
+* **.onDeactivate(self)** 	
+* **.onToggle(self)** 	
 
 ### LightComponent (Component)
 
@@ -884,7 +884,7 @@ Dynamic light source for rendering. A single GameObject can have multiple Light 
 * **:getType()** 	
 * **:setBrightness(brightness)** 	
 * **:setCastShadow(castShadow)** 	
-* **:setClipDistance(face**, distance) 	
+* **:setClipDistance(face, distance)** 	
 * **:setColor(color)** 	
 * **:setColor**2(color) 	
 * **:setColor**3(color) 	
@@ -900,7 +900,7 @@ Dynamic light source for rendering. A single GameObject can have multiple Light 
 * **:setStaticShadowDistance(number)** 	
 * **:setStaticShadows(boolean)** 	
 * **:setType(type)** 	
-LightComponent.onUpdate(self) 	
+* **.onUpdate(self)** 	
 
 ### LindwormBrainComponent (BrainComponent)
 
@@ -917,7 +917,7 @@ A controller component that implements lock mechanics for an object. Requires Cl
 * **:getSound()** 	
 * **:setOpenedBy(string)** 	
 * **:setSound(string)** 	
-LockComponent.onActivate(self) 	
+* **.onActivate(self)** 	
 
 ### MagmaGolemBrainComponent (BrainComponent)
 
@@ -927,26 +927,26 @@ Implements AI for Magma Golems.
 
 Contains all entities (also known as GameObjects) of a dungeon level. Map size is currently always 32 by 32.
 * **:allEntities()** 	
-* **:checkLineOfFire(number**, number, number, number, number) 	
-* **:checkLineOfSight(number**, number, number, number, number) 	
-* **:checkObstacle(GameObject**, number) 	
-* **:checkObstacle**2(GameObject, number, number, number, number) 	
-* **:entitiesAt(number**, number) 	
-* **:getAdjacentLevel(number**, number, number) 	
-* **:getAutomapTile(number**, number) 	
-* **:getCeilingElevation(number**, number) 	
-* **:getElevation(number**, number) 	
+* **:checkLineOfFire(number, number, number, number, number)** 	
+* **:checkLineOfSight(number, number, number, number, number)** 	
+* **:checkObstacle(GameObject, number)** 	
+* **:checkObstacle**2(GameObject, number, number, number, number)** 	
+* **:entitiesAt(number, number)** 	
+* **:getAdjacentLevel(number, number, number)** 	
+* **:getAutomapTile(number, number)** 	
+* **:getCeilingElevation(number, number)** 	
+* **:getElevation(number, number)** 	
 * **:getHeight()** 	
 * **:getLevelCoord()** 	
 * **:getModuleHeight()** 	
 * **:getName()** 	
 * **:getWidth()** 	
-* **:isBlocked(x**, y, elevation) 	
-* **:isObstacle(x**, y, elevation) 	
+* **:isBlocked(x, y, elevation)** 	
+* **:isObstacle(x, y, elevation)** 	
 * **:isVisited()** 	
-* **:isWall(x**, y) 	
-* **:mapToWorld(x**, y) 	
-* **:setAutomapTile(number**, number, number) 	
+* **:isWall(x, y)** 	
+* **:mapToWorld(x, y)** 	
+* **:setAutomapTile(number, number, number)** 	
 * **:worldToMap(pos)** 	
 
 ### MapGraphicsComponent (Component)
@@ -974,9 +974,9 @@ Adds a marker with text on the automap.
 ### MaterialEx
 
 Holds parameters of a rendering material. Materials can only be accessed from material definition’s onUpdate hooks.
-* **:setParam(string**, number) 	
-* **:setTexcoordScaleOffset(number**, number, number, number) 	
-* **:setTexture(string**, string) 	
+* **:setParam(string, number)** 	
+* **:setTexcoordScaleOffset(number, number, number, number)** 	
+* **:setTexture(string, string)** 	
 
 ### MeleeAttackComponent (ItemActionComponent)
 
@@ -1009,17 +1009,17 @@ Implements melee attack action for items. Melee attacks can hit and damage a sin
 * **:setSkill(string)** 	
 * **:setSwipe(string)** 	Set name of the swipe animation to play (default “horizontal”)
 * **:setUnarmedAttack(boolean)** 	
-MeleeAttackComponent.onPostAttack(self, champion, slot) 	
-MeleeAttackComponent.onHitMonster(self, monster, tside, damage, champion) 	
+* **.onPostAttack(self, champion, slot)** 	
+* **.onHitMonster(self, monster, tside, damage, champion)** 	
 
 ### MeleeBrainComponent (BrainComponent)
 
 Implements AI for generic (stupid) melee monsters.
 
 ### MersenneTwister
-MersenneTwister.create(seed) 	
-MersenneTwister.random() 	
-MersenneTwister.randomInt(min, max) 	
+* **.create(seed)** 	
+* **.random()** 	
+* **.randomInt(min, max)** 	
 
 ### MimicCameraAnimationComponent (Component)
 
@@ -1065,9 +1065,9 @@ Implements a custom monster action. An action is always connected with an animat
 * **:getCooldown()** 	
 * **:setAnimation(string)** 	
 * **:setCooldown(number)** 	
-MonsterActionComponent.onBeginAction(self) 	
-MonsterActionComponent.onEndAction(self) 	
-MonsterActionComponent.onAnimationEvent(self, event) 	
+* **.onBeginAction(self)** 	
+* **.onEndAction(self)** 	
+* **.onAnimationEvent(self, event)** 	
 
 ### MonsterAttackComponent (MonsterActionComponent)
 
@@ -1124,9 +1124,9 @@ Implements a monster attack action. A monster can have more than one attacks.
 * **:setSound(string)** 	
 * **:setTurnToAttackDirection(boolean)** 	
 * **:startCooldown()** 	
-MonsterAttackComponent.onAttack(self) 	
-MonsterAttackComponent.onAttackHit(self, champion) 	
-MonsterAttackComponent.onDealDamage(self, champion, damage) 	
+* **.onAttack(self)** 	
+* **.onAttackHit(self, champion)** 	
+* **.onDealDamage(self, champion, damage)** 	
 
 ### MonsterChangeAltitudeComponent (Component)
 
@@ -1213,23 +1213,23 @@ Makes the object a monster. Requires Model, Animation and a brain component. Mos
 * **:setLootDrop(table)** 	
 * **:setMaxHealth(health)** 	
 * **:setMeshName(string)** 	
-* **:setMonsterFlag(string**, boolean) 	
+* **:setMonsterFlag(string, boolean)** 	
 * **:setProtection(number)** 	
 * **:setResistances(resists)** 	
 * **:setShape(shape)** 	
 * **:setSwarm(boolean)** 	
 * **:setTraits(traits)** 	
-* **:shootProjectile(projectile**, height, attackPower) 	
+* **:shootProjectile(projectile, height, attackPower)** 	
 * **:showDamageText(text)** 	
 * **:strafeLeft()** 	
 * **:strafeRight()** 	
-* **:throwItem(item**, height, attackPower) 	
+* **:throwItem(item, height, attackPower)** 	
 * **:turnLeft()** 	
 * **:turnRight()** 	
-MonsterComponent.onProjectileHit(self, item, damage, damageType) 	
-MonsterComponent.onPerformAction(self, name) 	
-MonsterComponent.onDamage(self, damage, damageType) 	
-MonsterComponent.onDie(self) 	
+* **.onProjectileHit(self, item, damage, damageType)** 	
+* **.onPerformAction(self, name)** 	
+* **.onDamage(self, damage, damageType)** 	
+* **.onDie(self)** 	
 
 ### MonsterDropItemComponent (Component)
 
@@ -1283,7 +1283,7 @@ Implements low level movement behavior for monsters.
 * **:setStrafeRight(boolean)** 	
 * **:setStrafeRightAnimation(string)** 	
 * **:setTurnDir(number)** 	
-MonsterMoveComponent.onUnlinkMonsterGroup(self) 	
+* **.onUnlinkMonsterGroup(self)** 	
 
 ### MonsterOperateDeviceComponent (Component)
 
@@ -1381,25 +1381,25 @@ The singular party component that holds the four champions. Champion’s positio
 * **:playScreenEffect(filename)** 	
 * **:rest()** 	
 * **:shakeCamera(**…, number) 	
-* **:swapChampions(i**, j) 	
+* **:swapChampions(i, j)** 	
 * **:wakeUp(restInterrupted)** 	
-PartyComponent.onCastSpell(self, champion, spell) 	
-PartyComponent.onDamage(self, champion, damage, damageType) 	
-PartyComponent.onDie(self, champion) 	
-PartyComponent.onAttack(self, champion, action, slot) 	
-PartyComponent.onLevelUp(self, champion) 	
-PartyComponent.onReceiveCondition(self, champion, condition) 	
-PartyComponent.onDrawGui(self, context) 	
-PartyComponent.onDrawInventory(self, context, champion) 	
-PartyComponent.onDrawStats(self, context, champion) 	
-PartyComponent.onDrawSkills(self, context, champion) 	
-PartyComponent.onDrawTraits(self, context, champion) 	
-PartyComponent.onPickUpItem(self, item) 	
-PartyComponent.onProjectileHit(self, champion, item, damage, damageType) 	
-PartyComponent.onRest(self) 	
-PartyComponent.onWakeUp(self) 	
-PartyComponent.onTurn(self, direction) 	
-PartyComponent.onMove(self, direction) 	
+* **.onCastSpell(self, champion, spell)** 	
+* **.onDamage(self, champion, damage, damageType)** 	
+* **.onDie(self, champion)** 	
+* **.onAttack(self, champion, action, slot)** 	
+* **.onLevelUp(self, champion)** 	
+* **.onReceiveCondition(self, champion, condition)** 	
+* **.onDrawGui(self, context)** 	
+* **.onDrawInventory(self, context, champion)** 	
+* **.onDrawStats(self, context, champion)** 	
+* **.onDrawSkills(self, context, champion)** 	
+* **.onDrawTraits(self, context, champion)** 	
+* **.onPickUpItem(self, item)** 	
+* **.onProjectileHit(self, champion, item, damage, damageType)** 	
+* **.onRest(self)** 	
+* **.onWakeUp(self)** 	
+* **.onTurn(self, direction)** 	
+* **.onMove(self, direction)** 	
 
 ### PitComponent (Component)
 
@@ -1423,7 +1423,7 @@ Implements the poisoned condition for monsters. A monster with the poisoned cond
 * **:setCausedByChampion(number)** 	
 
 ### PortalComponent (Component)
-PortalComponent.onArrival(self) 	
+* **.onArrival(self)** 	
 
 ### ProjectileColliderComponent (Component)
 
@@ -1462,14 +1462,14 @@ Causes the object to fly towards its facing direction. When the projectile hits 
 * **:setRadius(number)** 	
 * **:setSpawnOffsetY(number)** 	
 * **:setVelocity(number)** 	
-ProjectileComponent.onProjectileHit(self, what, entity) 	
+* **.onProjectileHit(self, what, entity)** 	
 
 ### ProjectileImpactComponent (Component)
 
 Implements custom hit reaction for a projectile hit. This component is obsolete and not used by the main campaign. Use an onProjectileHit hook in the Projectile component instead.
-ProjectileImpactComponent.onHitEntity(self, entity) 	
-ProjectileImpactComponent.onHitMonster(self, monster) 	
-ProjectileImpactComponent.onHitParty(self, party) 	
+* **.onHitEntity(self, entity)** 	
+* **.onHitMonster(self, monster)** 	
+* **.onHitParty(self, party)** 	
 
 ### PullChainComponent (Component)
 
@@ -1511,7 +1511,7 @@ Implements missile attack action for items. Missile attacks require ammo that mu
 * **:setRequiredLevel(number)** 	
 * **:setSkill(string)** 	
 * **:setSwipe(string)** 	
-RangedAttackComponent.onPostAttack(self, champion, slot) 	
+* **.onPostAttack(self, champion, slot)** 	
 
 ### RangedBrainComponent (BrainComponent)
 
@@ -1600,9 +1600,9 @@ An attachment point for items. Wall hooks, sconces, statue’s hand could be soc
 * **:getDebugDraw()** 	
 * **:getItem()** 	
 * **:setDebugDraw(boolean)** 	
-SocketComponent.onInsertItem(self, item) 	
-SocketComponent.onRemoveItem(self, item) 	
-SocketComponent.onAcceptItem(self, item) 	
+* **.onInsertItem(self, item)** 	
+* **.onRemoveItem(self, item)** 	
+* **.onAcceptItem(self, item)** 	
 
 ### SoundComponent (Component)
 
@@ -1632,7 +1632,7 @@ A Spawner dynamically spawns a new object when it’s activate method is called.
 * **:setDisableSelf(boolean)** 	
 * **:setMonsterLevel(number)** 	
 * **:setSpawnedEntity(string)** 	
-SpawnerComponent.onActivate(self) 	
+* **.onActivate(self)** 	
 
 ### SpellScrollItemComponent (Component)
 
@@ -1646,7 +1646,7 @@ Transports the party and thrown items to another location in the game world. The
 * **:getDirection()** 	
 * **:getTeleportTarget()** 	
 * **:setDirection(string)** 	
-* **:setTeleportTarget(level**, x, y, elevation) 	
+* **:setTeleportTarget(level, x, y, elevation)** 	
 
 ### StatisticsComponent (Component)
 
@@ -1663,8 +1663,8 @@ A support for placing items. Altars, alcoves and chests are typically surfaces.
 * **:getSize()** 	
 * **:setDebugDraw(boolean)** 	
 * **:setSize(vec)** 	
-SurfaceComponent.onInsertItem(self, item) 	
-SurfaceComponent.onRemoveItem(self, item) 	
+* **.onInsertItem(self, item)** 	
+* **.onRemoveItem(self, item)** 	
 
 ### SwarmBrainComponent (BrainComponent)
 
@@ -1680,7 +1680,7 @@ Transports the party, monsters, items and spells to another location in the game
 * **:getTriggeredByParty()** 	
 * **:getTriggeredBySpell()** 	
 * **:setSpin(spin)** 	
-* **:setTeleportTarget(level**, x, y, elevation) 	
+* **:setTeleportTarget(level, x, y, elevation)** 	
 * **:setTriggeredByItem(boolean)** 	
 * **:setTriggeredByMonster(boolean)** 	
 * **:setTriggeredByParty(boolean)** 	
@@ -1709,7 +1709,7 @@ Implements throw attack action for items. When thrown, a Projectile component is
 * **:setRequiredLevel(number)** 	
 * **:setSkill(string)** 	
 * **:setSwipe(string)** 	
-ThrowAttackComponent.onPostAttack(self, champion, slot) 	
+* **.onPostAttack(self, champion, slot)** 	
 
 ### TileDamagerComponent (Component)
 
@@ -1734,9 +1734,9 @@ A TileDamager damages party, monsters and obstacles in the same square when acti
 * **:setRepeatDelay(number)** 	
 * **:setScreenEffect(string)** 	Set name of the on-screen particle effect to play when party is hit
 * **:setSound()** 	Set name of the sound effect to play
-TileDamagerComponent.onHitChampion(self, champion) 	
-TileDamagerComponent.onHitMonster(self, monster) 	
-TileDamagerComponent.onHitObstacle(self, obstacle) 	
+* **.onHitChampion(self, champion)** 	
+* **.onHitMonster(self, monster)** 	
+* **.onHitObstacle(self, obstacle)** 	
 
 ### Time
 Time.currentTime() 	
@@ -1757,7 +1757,7 @@ Timer component triggers its onActivate hook periodically. The timer inverval or
 * **:setTriggerOnStart(boolean)** 	
 * **:start()** 	
 * **:stop()** 	
-TimerComponent.onActivate(self) 	
+* **.onActivate(self)** 	
 
 ### TinyCritterControllerComponent (Component)
 
@@ -1787,7 +1787,7 @@ Makes an item a torch that burns until it runs out of fuel.
 
 Implements AI for the Trickster.
 * **:setState(state)** 	
-TricksterBrainComponent.onThinkSpecial(self) 	
+* **.onThinkSpecial(self)** 	
 
 ### TurtleBrainComponent (BrainComponent)
 
@@ -1823,7 +1823,7 @@ Makes an item Usable by right-clicking on it.
 * **:setNutritionValue(number)** 	Set nutrition value, i.e. how much food is restored when item is consumed (range 0-1000)
 * **:setRequirements(table)** 	
 * **:setSound(string)** 	Set sound to play when item is consumed
-UsableItemComponent.onUseItem(self, champion) 	
+* **.onUseItem(self, champion)** 	
 
 ### ViperRootBrainComponent (BrainComponent)
 
@@ -1836,15 +1836,15 @@ Displays a piece of text in the center of the screen when the object is clicked 
 * **:getWallText()** 	
 * **:setHeight(number)** 	
 * **:setWallText(string)** 	
-WallTextComponent.onShowText(self) 	
-WallTextComponent.onDismissText(self) 	
+* **.onShowText(self)** 	
+* **.onDismissText(self)** 	
 
 ### WallTriggerComponent (Component)
 
 A wall trigger is activated when a projectile hits a wall in the wall trigger’s square. The wall needs to have same facing as the wall trigger. When activated the wall trigger fires its onActivate hooks and connectors.
 * **:getEntityType()** 	
 * **:setEntityType(string)** 	
-WallTriggerComponent.onActivate(self) 	
+* **.onActivate(self)** 	
 
 ### WargBrainComponent (BrainComponent)
 
