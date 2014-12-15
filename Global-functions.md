@@ -15,6 +15,7 @@ Converts direction, a number between 0 and 3 corresponding to a compass directio
 ### getDirection(dx, dy)
 
 ### toLocal(ox, oy, facing, x, y)
+Given original X and Y coordinates, facing, and new X and Y coordinates, returns delta X and delta Y values local to facing. For example, toLocal(1,2,0,3,5) returns (2,-3), the X and Y movement necessary for a party facing north to get from (1,2) to (3,5).
 
 ### delayedCall(receiver, delay, msg)
 
