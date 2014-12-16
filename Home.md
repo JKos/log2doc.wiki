@@ -6,6 +6,7 @@ If you want to contribute just sign up for GitHub and you should be able to edit
 * [Asset Definitions](https://github.com/JKos/log2doc/wiki/Asset-Definitions)
 
 ## Predefined assets
+* [Sounds](https://github.com/JKos/log2doc/wiki/Sounds)
 * [Traits](https://github.com/JKos/log2doc/wiki/Traits)
 
 
