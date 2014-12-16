@@ -1,3 +1,5 @@
+**[Home](https://github.com/JKos/log2doc/wiki/)**
+
 ## Scripting
 * [Components](https://github.com/JKos/log2doc/wiki/Components)
  * [Index](https://github.com/JKos/log2doc/wiki/Component-list)
