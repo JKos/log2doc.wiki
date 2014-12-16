@@ -51,6 +51,8 @@ Returns a random amount of damage for an attack with given power.
 Damages all creatures including the party in a given tile. direction specifies the direction of the attack for projectiles or melee attacks (0=north, 1=east, 2=south, 3=west). damageType must be one of the following: “physical”, “fire”, “poison”, “cold”, “shock”. Damage is rolled individually for all creatures using the power as base value. See also DamageFlags.
 
 ### shootProjectile(projectile, level, x, y, direction, speed, gravity, velocityUp, offsetX, offsetY, offsetZ, attackPower, ignoreEntity, fragile, championOrdinal)
+**DOESN'T WORK IN LOG2**
+
 Shoots a projectile item. The parameters are:
 
 * **projectile**: the name of the item to shoot.
