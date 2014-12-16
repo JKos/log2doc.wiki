@@ -81,46 +81,46 @@ Champion objects can only be accessed through PartyComponent methods, for exampl
 * **:upgradeBaseStat(name, value)** 	
 
 ### Config
-Config.getKeyBinding(action)
-Config.getRenderingQuality()
+* Config.getKeyBinding(action)
+* Config.getRenderingQuality()
 
 ### Console
-Console.suppressWarnings(suppress)
-Console.warn(msg)
+* Console.suppressWarnings(suppress)
+* Console.warn(msg)
 
 ### DamageFlags
-DamageFlags.Impact = 1 	
-DamageFlags.OngoingDamage = 2 	
-DamageFlags.Champion1 = 4 	
-DamageFlags.Champion2 = 8 	
-DamageFlags.Champion3 = 16 	
-DamageFlags.Champion4 = 32 	
-DamageFlags.IgnoreImmunities = 64 	
-DamageFlags.HalveBackRowDamage = 128 	
-DamageFlags.CameraShake = 256 	
-DamageFlags.NoLingeringEffects = 512 	
-DamageFlags.DamageSourceIceShards = 1024
+* DamageFlags.Impact = 1 	
+* DamageFlags.OngoingDamage = 2 	
+* DamageFlags.Champion1 = 4 	
+* DamageFlags.Champion2 = 8 	
+* DamageFlags.Champion3 = 16 	
+* DamageFlags.Champion4 = 32 	
+* DamageFlags.IgnoreImmunities = 64 	
+* DamageFlags.HalveBackRowDamage = 128 	
+* DamageFlags.CameraShake = 256 	
+* DamageFlags.NoLingeringEffects = 512 	
+* DamageFlags.DamageSourceIceShards = 1024
 
 ### Dungeon
-Dungeon.getMap(i) 	
-Dungeon.getMaxLevels() 	
+* Dungeon.getMap(i) 	
+* Dungeon.getMaxLevels() 	
 
 ### Editor
-Editor.isRunning()
+* Editor.isRunning()
 
 ### GameMode
-GameMode.advanceTime(amount) 	
-GameMode.completeGame(filename) 	
-GameMode.fadeIn(color, length) 	
-GameMode.fadeOut(color, length) 	
-GameMode.getTimeOfDay() 	
-GameMode.playStream(name) 	
-GameMode.playVideo(filename) 	
-GameMode.setCamera(camera) 	
-GameMode.setMaxStatistic(stat, max) 	
-GameMode.setStatistic(stat) 	
-GameMode.setTimeOfDay(time) 	
-GameMode.showImage(filename) 	
+* GameMode.advanceTime(amount) 	
+* GameMode.completeGame(filename) 	
+* GameMode.fadeIn(color, length) 	
+* GameMode.fadeOut(color, length) 	
+* GameMode.getTimeOfDay() 	
+* GameMode.playStream(name) 	
+* GameMode.playVideo(filename) 	
+* GameMode.setCamera(camera) 	
+* GameMode.setMaxStatistic(stat, max) 	
+* GameMode.setStatistic(stat) 	
+* GameMode.setTimeOfDay(time) 	
+* GameMode.showImage(filename) 	
 
 
 ### GameObject
@@ -152,37 +152,37 @@ GameObject is a container for Components. A GameObject has a position and orient
 * **:spawn(name)** 
 
 ### GraphicsContext
-GraphicsContext.button(id, x, y, width, height) 	
-GraphicsContext.color(r, g, b, a) 	
-GraphicsContext.drawImage(image, x, y) 	
-GraphicsContext.drawImage2(image, x, y, srcX, srcY, srcWidth, srcHeight, destWidth, destHeight) 	
-GraphicsContext.drawParagraph(text, x, y, width) 	
-GraphicsContext.drawRect(x, y, width, height) 	
-GraphicsContext.drawText(text, x, y) 	
-GraphicsContext.font(font) 	
-GraphicsContext.keyDown(key) 	
-GraphicsContext.mouseDown(button) 	
-GraphicsContext.width 	
-GraphicsContext.height 	
-GraphicsContext.mouseX 	
-GraphicsContext.mouseY 	
+* GraphicsContext.button(id, x, y, width, height) 	
+* GraphicsContext.color(r, g, b, a) 	
+* GraphicsContext.drawImage(image, x, y) 	
+* GraphicsContext.drawImage2(image, x, y, srcX, srcY, srcWidth, srcHeight, destWidth, destHeight) 	
+* GraphicsContext.drawParagraph(text, x, y, width) 	
+* GraphicsContext.drawRect(x, y, width, height) 	
+* GraphicsContext.drawText(text, x, y) 	
+* GraphicsContext.font(font) 	
+* GraphicsContext.keyDown(key) 	
+* GraphicsContext.mouseDown(button) 	
+* GraphicsContext.width 	
+* GraphicsContext.height 	
+* GraphicsContext.mouseX 	
+* GraphicsContext.mouseY 	
 
 ### ItemSlot
-ItemSlot.Weapon = 1 	
-ItemSlot.OffHand = 2 	
-ItemSlot.Head = 3 	
-ItemSlot.Chest = 4 	
-ItemSlot.Legs = 5 	
-ItemSlot.Feet = 6 	
-ItemSlot.Cloak = 7 	
-ItemSlot.Necklace = 8 	
-ItemSlot.Gloves = 9 	
-ItemSlot.Bracers = 10 	
-ItemSlot.Weapon2 = 11 	
-ItemSlot.OffHand2 = 12 	
-ItemSlot.BackpackFirst = 13 	
-ItemSlot.BackpackLast = 32 	
-ItemSlot.MaxSlots = 32 	
+* ItemSlot.Weapon = 1 	
+* ItemSlot.OffHand = 2 	
+* ItemSlot.Head = 3 	
+* ItemSlot.Chest = 4 	
+* ItemSlot.Legs = 5 	
+* ItemSlot.Feet = 6 	
+* ItemSlot.Cloak = 7 	
+* ItemSlot.Necklace = 8 	
+* ItemSlot.Gloves = 9 	
+* ItemSlot.Bracers = 10 	
+* ItemSlot.Weapon2 = 11 	
+* ItemSlot.OffHand2 = 12 	
+* ItemSlot.BackpackFirst = 13 	
+* ItemSlot.BackpackLast = 32 	
+* ItemSlot.MaxSlots = 32 	
 
 ### Map
 
@@ -224,6 +224,6 @@ Holds parameters of a rendering material. Materials can only be accessed from ma
 * **:setTexture(string, string)** 
 
 ### Time
-Time.currentTime() 	
-Time.deltaTime() 	
-Time.systemTime() 	
+* Time.currentTime() 	
+* Time.deltaTime() 	
+* Time.systemTime() 	
