@@ -1,3 +1,18 @@
+### Component
+
+Base-class for all Components. A Component always belongs to one and only one GameObject. Components can be enabled and disabled. A disabled component usually acts as it would not exist in the game.
+* **:addConnector(event, target, action)** 	
+* **:disable()** 	
+* **:enable()** 	
+* **:getConnector(i)** 	
+* **:getConnectorCount()** 	
+* **:getOffset()** 	
+* **:isEnabled()** 	
+* **:removeConnector(event, target, action)** 	
+* **:setOffset(offset)** 	
+* **:setRotationAngles(x, y, z)** 	
+* **.onInit(self)** 
+
 ### AmmoItemComponent (Component)
 
 Makes an item ammo for missile or firearm attack. The ammo types must match in the Ammo component and the attack component.
@@ -194,84 +209,6 @@ Implements cast spell actions for spell wands. When used, a spell stored in the 
 * **:setSkill(string)** 	
 * **:setSpell(string)** 	
 
-### Champion
-
-Champion’s attributes, skills, traits, conditions and other statistics can be accessed through this class.
-* **:addSkillPoints(amount)** 	
-* **:addStatModifier(name, amount)** 	
-* **:addTrait(name)** 	
-* **:attack(number, boolean)** 	
-* **:carriedItems()**
-* **:castSpell(number)** 	
-* **:consumeFood(amount)** 	
-* **:damage(dmg, damageType)** 	
-* **:gainExp(xp)** 	
-* **:getArmorSetPiecesEquipped(name)** 	
-* **:getBaseStat(name)** 	
-* **:getClass()** 	
-* **:getConditionValue(name)** 	
-* **:getCurrentStat(name)** 	
-* **:getDualClass()** 	
-* **:getEnabled()** 	
-* **:getEnergy()** 	
-* **:getEvasion()** 	
-* **:getExp()** 	
-* **:getFood()** 	
-* **:getHealth()** 	
-* **:getItem(slot)** 	
-* **:getLevel()** 	
-* **:getLoad()** 	
-* **:getMaxEnergy()** 	
-* **:getMaxHealth()** 	
-* **:getMaxLoad()** 	
-* **:getName()** 	
-* **:getOrdinal()** 	
-* **:getOtherHandItem(slot)** 	
-* **:getProtection()** 	
-* **:getRace()** 	
-* **:getResistance(element)** 	
-* **:getSex()** 	
-* **:getSkillLevel(name)** 	
-* **:getSkillPoints()** 	
-* **:hasCondition(name)** 	
-* **:hasTrait(name)** 	
-* **:insertItem(slot, item)** 	
-* **:isAlive()** 	
-* **:isArmorSetEquipped(name)** 	
-* **:isBodyPartWounded(slot)** 	
-* **:isDualWielding()** 	
-* **:isReadyToAttack(number)** 	
-* **:levelUp()** 	
-* **:modifyBaseStat(name, value)** 	
-* **:modifyFood(amount)** 	
-* **:playDamageSound()** 	
-* **:playHealingIndicator()** 	
-* **:playSound(name)** 	
-* **:regainEnergy(amount)** 	
-* **:regainHealth(amount)** 	
-* **:removeCondition(name)** 	
-* **:removeItem(item)** 	
-* **:removeItemFromSlot(slot)** 	
-* **:removeTrait(name)** 	
-* **:setBaseStat(name, value** 	
-* **:setClass(class)** 	
-* **:setCondition(name)** 	
-* **:setConditionValue(name, value)** 	
-* **:setEnabled(enabled)** 	
-* **:setEnergy(energy)** 	
-* **:setFood(food)** 	
-* **:setHealth(health)** 	
-* **:setName(name)** 	
-* **:setPortrait(filename)** 	
-* **:setRace(race)** 	
-* **:setSex(sex)** 	
-* **:setSkillPoints(points)** 	
-* **:showAttackResult(any, string)** 	
-* **:swapItems(slot**1, slot2) 	
-* **:swapWeaponSets()** 	
-* **:trainSkill(name, times)** 	
-* **:upgradeBaseStat(name, value)** 	
-
 ### ChestComponent (Component)
 
 Implements the chest opening and closing animations. A chest be optionally locked and it could be mimic.
@@ -309,28 +246,7 @@ A CloudSpell deals ongoing damage to party, monsters and obtacles in the same sq
 * **:setDuration(time)** 	
 * **:setSound(string)** 	
 
-### Component
-
-Base-class for all Components. A Component always belongs to one and only one GameObject. Components can be enabled and disabled. A disabled component usually acts as it would not exist in the game.
-* **:addConnector(event, target, action)** 	
-* **:disable()** 	
-* **:enable()** 	
-* **:getConnector(i)** 	
-* **:getConnectorCount()** 	
-* **:getOffset()** 	
-* **:isEnabled()** 	
-* **:removeConnector(event, target, action)** 	
-* **:setOffset(offset)** 	
-* **:setRotationAngles(x, y, z)** 	
-* **.onInit(self)** 	
-
-### Config
-* **.getKeyBinding(action)** 	
-* **.getRenderingQuality()** 	
-
-### Console
-* **.suppressWarnings(suppress)** 	
-* **.warn(msg)** 	
+	
 
 ### ContainerItemComponent (Component)
 
@@ -410,19 +326,6 @@ Implements the animation and behavior of healing crystals.
 
 ### CrystalShardItemComponent (Component)
 
-### DamageFlags
-DamageFlags.Impact = 1 	
-DamageFlags.OngoingDamage = 2 	
-DamageFlags.Champion1 = 4 	
-DamageFlags.Champion2 = 8 	
-DamageFlags.Champion3 = 16 	
-DamageFlags.Champion4 = 32 	
-DamageFlags.IgnoreImmunities = 64 	
-DamageFlags.HalveBackRowDamage = 128 	
-DamageFlags.CameraShake = 256 	
-DamageFlags.NoLingeringEffects = 512 	
-DamageFlags.DamageSourceIceShards = 1024 	
-
 ### DiggingToolComponent (Component)
 
 ### DoorComponent (Component)
@@ -472,16 +375,10 @@ Door component blocks movement and projectiles from passing between two adjacent
 * **.onClose(self)** 	
 * **.onAttackedByChampion(self, champion, weapon, attack, slot)** 	
 
-### Dungeon
-Dungeon.getMap(i) 	
-Dungeon.getMaxLevels() 	
 
 ### DynamicObstacleComponent (Component)
 
 ### EarthquakeComponent (Component)
-
-### Editor
-Editor.isRunning() 	
 
 ### EntangledMonsterComponent (Component)
 
@@ -633,47 +530,8 @@ Adds particle fog effect to the scene. The effect quite heavy on performance so 
 
 ### FrozenMonsterComponent (Component)
 
-### GameMode
-GameMode.advanceTime(amount) 	
-GameMode.completeGame(filename) 	
-GameMode.fadeIn(color, length) 	
-GameMode.fadeOut(color, length) 	
-GameMode.getTimeOfDay() 	
-GameMode.playStream(name) 	
-GameMode.playVideo(filename) 	
-GameMode.setCamera(camera) 	
-GameMode.setMaxStatistic(stat, max) 	
-GameMode.setStatistic(stat) 	
-GameMode.setTimeOfDay(time) 	
-GameMode.showImage(filename) 	
 
-### GameObject
-
-GameObject is a container for Components. A GameObject has a position and orientation in the world.
-* **:componentIterator()** 	
-* **:createComponent(string)** 	
-* **:destroy()** 	
-* **:destroyDelayed()** 	
-* **:getComponent(name)** 	
-* **:getElevation()** 	
-* **:getFullId()** 	
-* **:getPosition()** 	
-* **:getSubtileOffset()** 	
-* **:getWorldForward()** 	
-* **:getWorldPosition()** 	
-* **:getWorldPositionY()** 	
-* **:getWorldRotation()** 	
-* **:playSound(name)** 	
-* **:removeAllComponents()** 	
-* **:removeComponent(component)** 	
-* **:setPosition(x, y, facing, elevation, level)** 	
-* **:setSubtileOffset(x, y)** 	
-* **:setWorldPosition()** 	
-* **:setWorldPositionY(y)** 	
-* **:setWorldRotation(**…) 	
-* **:setWorldRotationAngles(x, y, z)** 	
-* **:setWorldRotationAnglesWithOrder(x, y, z, order)** 	
-* **:spawn(name)** 	
+	
 
 ### GoromorgBrainComponent (BrainComponent)
 
@@ -684,22 +542,6 @@ Implements AI for Goromorgs.
 Implements the Goromorg shield effect for monsters. The shielded monster is invulnerable to all damage. Instead the damage is directed to the shield. When the shield’s energy is depleted the shield is destroyed.
 * **:getEnergy()** 	
 * **:setEnergy(number)** 	
-
-### GraphicsContext
-GraphicsContext.button(id, x, y, width, height) 	
-GraphicsContext.color(r, g, b, a) 	
-GraphicsContext.drawImage(image, x, y) 	
-GraphicsContext.drawImage2(image, x, y, srcX, srcY, srcWidth, srcHeight, destWidth, destHeight) 	
-GraphicsContext.drawParagraph(text, x, y, width) 	
-GraphicsContext.drawRect(x, y, width, height) 	
-GraphicsContext.drawText(text, x, y) 	
-GraphicsContext.font(font) 	
-GraphicsContext.keyDown(key) 	
-GraphicsContext.mouseDown(button) 	
-GraphicsContext.width 	
-GraphicsContext.height 	
-GraphicsContext.mouseX 	
-GraphicsContext.mouseY 	
 
 ### GravityComponent (Component)
 
@@ -849,22 +691,7 @@ Makes the object an item that can be picked up, dropped, thrown and placed into 
 
 ### ItemConstrainBoxComponent (Component)
 
-### ItemSlot
-ItemSlot.Weapon = 1 	
-ItemSlot.OffHand = 2 	
-ItemSlot.Head = 3 	
-ItemSlot.Chest = 4 	
-ItemSlot.Legs = 5 	
-ItemSlot.Feet = 6 	
-ItemSlot.Cloak = 7 	
-ItemSlot.Necklace = 8 	
-ItemSlot.Gloves = 9 	
-ItemSlot.Bracers = 10 	
-ItemSlot.Weapon2 = 11 	
-ItemSlot.OffHand2 = 12 	
-ItemSlot.BackpackFirst = 13 	
-ItemSlot.BackpackLast = 32 	
-ItemSlot.MaxSlots = 32 	
+
 
 ### LadderComponent (Component)
 
@@ -949,32 +776,6 @@ A controller component that implements lock mechanics for an object. Requires Cl
 
 Implements AI for Magma Golems.
 
-### Map
-
-Contains all entities (also known as GameObjects) of a dungeon level. Map size is currently always 32 by 32.
-* **:allEntities()** 	
-* **:checkLineOfFire(number, number, number, number, number)** 	
-* **:checkLineOfSight(number, number, number, number, number)** 	
-* **:checkObstacle(GameObject, number)** 	
-* **:checkObstacle**2(GameObject, number, number, number, number)** 	
-* **:entitiesAt(number, number)** 	
-* **:getAdjacentLevel(number, number, number)** 	
-* **:getAutomapTile(number, number)** 	
-* **:getCeilingElevation(number, number)** 	
-* **:getElevation(number, number)** 	
-* **:getHeight()** 	
-* **:getLevelCoord()** 	
-* **:getModuleHeight()** 	
-* **:getName()** 	
-* **:getWidth()** 	
-* **:isBlocked(x, y, elevation)** 	
-* **:isObstacle(x, y, elevation)** 	
-* **:isVisited()** 	
-* **:isWall(x, y)** 	
-* **:mapToWorld(x, y)** 	
-* **:setAutomapTile(number, number, number)** 	
-* **:worldToMap(pos)** 	
-
 ### MapGraphicsComponent (Component)
 
 Adds custom graphics to the automap.
@@ -996,13 +797,6 @@ Adds custom graphics to the automap.
 Adds a marker with text on the automap.
 * **:getText()** 	
 * **:setText(string)** 	
-
-### MaterialEx
-
-Holds parameters of a rendering material. Materials can only be accessed from material definition’s onUpdate hooks.
-* **:setParam(string, number)** 	
-* **:setTexcoordScaleOffset(number, number, number, number)** 	
-* **:setTexture(string, string)** 	
 
 ### MeleeAttackComponent (ItemActionComponent)
 
@@ -1041,11 +835,6 @@ Implements melee attack action for items. Melee attacks can hit and damage a sin
 ### MeleeBrainComponent (BrainComponent)
 
 Implements AI for generic (stupid) melee monsters.
-
-### MersenneTwister
-* **.create(seed)** 	
-* **.random()** 	
-* **.randomInt(min, max)** 	
 
 ### MimicCameraAnimationComponent (Component)
 
@@ -1763,11 +1552,6 @@ A TileDamager damages party, monsters and obstacles in the same square when acti
 * **.onHitChampion(self, champion)** 	
 * **.onHitMonster(self, monster)** 	
 * **.onHitObstacle(self, obstacle)** 	
-
-### Time
-Time.currentTime() 	
-Time.deltaTime() 	
-Time.systemTime() 	
 
 ### TimerComponent (Component)
 
