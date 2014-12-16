@@ -81,12 +81,12 @@ Champion objects can only be accessed through PartyComponent methods, for exampl
 * **:upgradeBaseStat(name, value)** 	
 
 ### Config
-Config.getKeyBinding(action)** 	
-Config.getRenderingQuality()** 	
+Config.getKeyBinding(action)
+Config.getRenderingQuality()
 
 ### Console
-Console.suppressWarnings(suppress)** 	
-Console.warn(msg)** 	
+Console.suppressWarnings(suppress)
+Console.warn(msg)
 
 ### DamageFlags
 DamageFlags.Impact = 1 	
