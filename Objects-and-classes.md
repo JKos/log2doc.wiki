@@ -126,30 +126,30 @@ Champion objects can only be accessed through PartyComponent methods, for exampl
 ### GameObject
 
 GameObject is a container for Components. A GameObject has a position and orientation in the world.
-* **:componentIterator()** 	
-* **:createComponent(string)** 	
-* **:destroy()** 	
-* **:destroyDelayed()** 	
-* **:getComponent(name)** 	
-* **:getElevation()** 	
-* **:getFullId()** 	
-* **:getPosition()** 	
-* **:getSubtileOffset()** 	
-* **:getWorldForward()** 	
+* **:componentIterator()**
+* **:createComponent(string)**
+* **:destroy()**
+* **:destroyDelayed()**
+* **:getComponent(name)**
+* **:getElevation()**
+* **:getFullId()**
+* **:getPosition()**
+* **:getSubtileOffset()**
+* **:getWorldForward()**
 * **:getWorldPosition()** Returns a vector
-* **:getWorldPositionY()** 	
-* **:getWorldRotation()** 	
-* **:playSound(name)** 	
-* **:removeAllComponents()** 	
-* **:removeComponent(component)** 	
-* **:setPosition(x, y, facing, elevation, level)** 	
-* **:setSubtileOffset(x, y)** 	
-* **:setWorldPosition(vector)**
-* **:setWorldPositionY(y)** 	
-* **:setWorldRotation(**…) 	
-* **:setWorldRotationAngles(x, y, z)** 	
-* **:setWorldRotationAnglesWithOrder(x, y, z, order)** 	
-* **:spawn(name)** 
+* **:getWorldPositionY()**
+* **:getWorldRotation()**
+* **:playSound(name)**
+* **:removeAllComponents()**
+* **:removeComponent(component)**
+* **:setPosition(x, y, facing, elevation, level)**
+* **:setSubtileOffset(x, y)**
+* **:setWorldPosition(vec)**
+* **:setWorldPositionY(y)**
+* **:setWorldRotation(…)**
+* **:setWorldRotationAngles(x, y, z)**
+* **:setWorldRotationAnglesWithOrder(x, y, z, order)**
+* **:spawn(name)**
 
 ### GraphicsContext
 * GraphicsContext.button(id, x, y, width, height) 	
@@ -190,10 +190,10 @@ Contains all entities (also known as GameObjects) of a dungeon level. Map size i
 * **:allEntities()**
 * **:checkLineOfFire(number, number, number, number, number)**
 * **:checkLineOfSight(number, number, number, number, number)**
-* **:checkObstacle(GameObject, number)**
-* **:checkObstacle2(GameObject, number, number, number, number)**
+* **:checkObstacle(GameObject, facing)** Can return "door", "dynamic_obstacle", "obstacle", "wall" or nil
+* **:checkObstacle2(GameObject, x, y, facing, elevation)**
 * **:entitiesAt(x, y)**
-* **:getAdjacentLevel(number, number, number)**
+* **:getAdjacentLevel(x, y, z)** The coordinates are relative
 * **:getAutomapTile(x, y)**
 * **:getCeilingElevation(x, y)**
 * **:getElevation(x, y)**
@@ -208,7 +208,7 @@ Contains all entities (also known as GameObjects) of a dungeon level. Map size i
 * **:isWall(x, y)**
 * **:mapToWorld(x, y)**
 * **:setAutomapTile(x, y, automapNumber)** The automap number can be: 0=ground, 1=grassy_ground, 2=water, 3=wall, 4=rocky_wall, 5=trees or 6=chasm
-* **:worldToMap(pos)**
+* **:worldToMap(vec)**
 
 
 ### MersenneTwister
