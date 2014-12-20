@@ -136,7 +136,7 @@ GameObject is a container for Components. A GameObject has a position and orient
 * **:getPosition()** 	
 * **:getSubtileOffset()** 	
 * **:getWorldForward()** 	
-* **:getWorldPosition()** 	
+* **:getWorldPosition()** Returns a vector
 * **:getWorldPositionY()** 	
 * **:getWorldRotation()** 	
 * **:playSound(name)** 	
@@ -144,7 +144,7 @@ GameObject is a container for Components. A GameObject has a position and orient
 * **:removeComponent(component)** 	
 * **:setPosition(x, y, facing, elevation, level)** 	
 * **:setSubtileOffset(x, y)** 	
-* **:setWorldPosition()** 	
+* **:setWorldPosition(vector)**
 * **:setWorldPositionY(y)** 	
 * **:setWorldRotation(**…) 	
 * **:setWorldRotationAngles(x, y, z)** 	
