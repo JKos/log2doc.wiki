@@ -187,28 +187,28 @@ GameObject is a container for Components. A GameObject has a position and orient
 ### Map
 
 Contains all entities (also known as GameObjects) of a dungeon level. Map size is currently always 32 by 32.
-* **:allEntities()** 	
-* **:checkLineOfFire(number, number, number, number, number)** 	
-* **:checkLineOfSight(number, number, number, number, number)** 	
-* **:checkObstacle(GameObject, number)** 	
-* **:checkObstacle**2(GameObject, number, number, number, number)** 	
-* **:entitiesAt(number, number)** 	
-* **:getAdjacentLevel(number, number, number)** 	
-* **:getAutomapTile(number, number)** 	
-* **:getCeilingElevation(number, number)** 	
-* **:getElevation(number, number)** 	
-* **:getHeight()** 	
-* **:getLevelCoord()** 	
-* **:getModuleHeight()** 	
-* **:getName()** 	
-* **:getWidth()** 	
-* **:isBlocked(x, y, elevation)** 	
-* **:isObstacle(x, y, elevation)** 	
-* **:isVisited()** 	
-* **:isWall(x, y)** 	
-* **:mapToWorld(x, y)** 	
-* **:setAutomapTile(number, number, number)** 	
-* **:worldToMap(pos)** 	
+* **:allEntities()**
+* **:checkLineOfFire(number, number, number, number, number)**
+* **:checkLineOfSight(number, number, number, number, number)**
+* **:checkObstacle(GameObject, number)**
+* **:checkObstacle2(GameObject, number, number, number, number)**
+* **:entitiesAt(x, y)**
+* **:getAdjacentLevel(number, number, number)**
+* **:getAutomapTile(x, y)**
+* **:getCeilingElevation(x, y)**
+* **:getElevation(x, y)**
+* **:getHeight()**
+* **:getLevelCoord()**
+* **:getModuleHeight()**
+* **:getName()**
+* **:getWidth()**
+* **:isBlocked(x, y, elevation)**
+* **:isObstacle(x, y, elevation)**
+* **:isVisited()**
+* **:isWall(x, y)**
+* **:mapToWorld(x, y)**
+* **:setAutomapTile(x, y, automapNumber)** The automap number can be: 0=ground, 1=grassy_ground, 2=water, 3=wall, 4=rocky_wall, 5=trees or 6=chasm
+* **:worldToMap(pos)**
 
 
 ### MersenneTwister
