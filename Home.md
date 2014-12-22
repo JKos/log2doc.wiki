@@ -11,6 +11,7 @@ http://www.grimrock.net/modding/
 * [Asset Definitions](https://github.com/JKos/log2doc/wiki/Asset-Definitions)
 
 ## Predefined assets
+* [Conditions](https://github.com/JKos/log2doc/wiki/Conditions)
 * [Sounds](https://github.com/JKos/log2doc/wiki/Sounds)
 * [Traits](https://github.com/JKos/log2doc/wiki/Traits)
 
