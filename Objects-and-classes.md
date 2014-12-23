@@ -121,7 +121,7 @@ Champion objects can only be accessed through PartyComponent methods, for exampl
 * GameMode.setStatistic(stat) 	
 * GameMode.setTimeOfDay(time) 	
 * GameMode.showImage(filename) 	
-* GameMode.unlockAchievement("achievement")    This will unlock a Steam achievement for Grimrock 2.  The achievement name does not directly correspond to what it is called in Steam.  I doubt modders can or even should really use this function.  But I added it for completeness.
+* **GameMode.unlockAchievement("achievement")**  This will unlock a Steam achievement for Grimrock 2.  The achievement name does not directly correspond to what it is called in Steam.  I doubt modders can or even should really use this function.  But I added it for completeness.
 
 
 ### GameObject
