@@ -121,6 +121,7 @@ Champion objects can only be accessed through PartyComponent methods, for exampl
 * GameMode.setStatistic(stat) 	
 * GameMode.setTimeOfDay(time) 	
 * GameMode.showImage(filename) 	
+* GameMode.unlockAchievement("achievement")
 
 
 ### GameObject
