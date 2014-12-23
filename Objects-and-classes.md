@@ -119,7 +119,7 @@ Champion objects can only be accessed through PartyComponent methods, for exampl
 * GameMode.setCamera(camera) 	
 * GameMode.setMaxStatistic(stat, max) 	
 * GameMode.setStatistic(stat) 	
-* GameMode.setTimeOfDay(time) 	
+* **GameMode.setTimeOfDay(time)**   "time" is a decimal number between 0 and 1.99.  0 represents the break of dawn.  0.5 is noon.  1.0 is dusk.  1.5 is midnight.
 * GameMode.showImage(filename) 	
 * **GameMode.unlockAchievement("achievement")**  This will unlock a Steam achievement for Grimrock 2.  The achievement name does not directly correspond to what it is called in Steam.  I doubt modders can or even should really use this function.  But I added it for completeness.
 
