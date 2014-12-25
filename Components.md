@@ -1478,6 +1478,7 @@ A support for placing items. Altars, alcoves and chests are typically surfaces.
 * **:getSize()** 	
 * **:setDebugDraw(boolean)** 	
 * **:setSize(vec)** 	
+* **:contents()**  Returns a table of game objects that are on the surface
 * **.onInsertItem(self, item)** 	
 * **.onRemoveItem(self, item)** 	
 
