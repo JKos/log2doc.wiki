@@ -1478,7 +1478,7 @@ A support for placing items. Altars, alcoves and chests are typically surfaces.
 * **:getSize()** 	
 * **:setDebugDraw(boolean)** 	
 * **:setSize(vec)** 	
-* **:contents()**  Returns a table of game objects that are on the surface
+* **:contents()**  Returns an iterator function of iterate index and object (like ipairs).  Each object on the surface will be returned.  NOTE:  You must use the "go" reference to access the components (i.e.  ent.go.surface)
 * **.onInsertItem(self, item)** 	
 * **.onRemoveItem(self, item)** 	
 
