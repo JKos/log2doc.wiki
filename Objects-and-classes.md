@@ -1,22 +1,22 @@
-### Index
+# Index
 
-* [Champion](#champion)
-* [Config](#config)
-* [Console](#console)
-* [DamageFlags](#damageflags)
-* [Dungeon](#dungeon)
-* [Editor](#editor)
-* [GameMode](#gamemode)
-* [GameObject](#gameobject)
-* [GraphicsContext](#graphicscontext)
-* [ItemSlot](#itemslot)
-* [Map](#map)
-* [MersenneTwister](#mersennetwister)
-* [MaterialEx](#materialex)
-* [Time](#time)
+* [`Champion`](#champion)
+* [`Config`](#config)
+* [`Console`](#console)
+* [`DamageFlags`](#damageflags)
+* [`Dungeon`](#dungeon)
+* [`Editor`](#editor)
+* [`GameMode`](#gamemode)
+* [`GameObject`](#gameobject)
+* [`GraphicsContext`](#graphicscontext)
+* [`ItemSlot`](#itemslot)
+* [`Map`](#map)
+* [`MersenneTwister`](#mersennetwister)
+* [`MaterialEx`](#materialex)
+* [`Time`](#time)
 
 
-### Champion
+# Champion
 
 Champions' attributes, skills, traits, conditions and other statistics can be accessed through this class.
 `Champion` objects can only be accessed through `PartyComponent` methods, for example:
@@ -25,176 +25,176 @@ Champions' attributes, skills, traits, conditions and other statistics can be ac
 party.party:getChampion(1)
 ```
 
-#### Methods
+## Methods
 
-* `Champion:addSkillPoints(amount)`
-* `Champion:addStatModifier(name, amount)`
-* `Champion:addTrait(name)`
-* `Champion:attack(number, boolean)`
-* `Champion:carriedItems()`
-* `Champion:castSpell(number)`
-* `Champion:consumeFood(amount)`
-* `Champion:damage(dmg, damageType)`
-* `Champion:gainExp(xp)`
-* `Champion:getArmorSetPiecesEquipped(name)`
-* `Champion:getBaseStat(name)`
-* `Champion:getClass()`
-* `Champion:getConditionValue(name)`
-* `Champion:getCurrentStat(name)`
-* `Champion:getDualClass()`
-* `Champion:getEnabled()`
-* `Champion:getEnergy()`
-* `Champion:getEvasion()`
-* `Champion:getExp()`
-* `Champion:getFood()`
-* `Champion:getHealth()`
-* `Champion:getItem(slot)`
-* `Champion:getLevel()`
-* `Champion:getLoad()`
-* `Champion:getMaxEnergy()`
-* `Champion:getMaxHealth()`
-* `Champion:getMaxLoad()`
-* `Champion:getName()`
+* `Champion:addSkillPoints(amount)`  
+* `Champion:addStatModifier(name, amount)`  
+* `Champion:addTrait(name)`  
+* `Champion:attack(number, boolean)`  
+* `Champion:carriedItems()`  
+* `Champion:castSpell(number)`  
+* `Champion:consumeFood(amount)`  
+* `Champion:damage(dmg, damageType)`  
+* `Champion:gainExp(xp)`  
+* `Champion:getArmorSetPiecesEquipped(name)`  
+* `Champion:getBaseStat(name)`  
+* `Champion:getClass()`  
+* `Champion:getConditionValue(name)`  
+* `Champion:getCurrentStat(name)`  
+* `Champion:getDualClass()`  
+* `Champion:getEnabled()`  
+* `Champion:getEnergy()`  
+* `Champion:getEvasion()`  
+* `Champion:getExp()`  
+* `Champion:getFood()`  
+* `Champion:getHealth()`  
+* `Champion:getItem(slot)`  
+* `Champion:getLevel()`  
+* `Champion:getLoad()`  
+* `Champion:getMaxEnergy()`  
+* `Champion:getMaxHealth()`  
+* `Champion:getMaxLoad()`  
+* `Champion:getName()`  
 * `Champion:getOrdinal()`  
 Champions' position in the party can change when party formation is changed, however champions' ordinal number never changes.
-* `Champion:getOtherHandItem(slot)`
-* `Champion:getProtection()`
-* `Champion:getRace()`
-* `Champion:getResistance(element)`
-* `Champion:getSex()`
-* `Champion:getSkillLevel(name)`
-* `Champion:getSkillPoints()`
-* `Champion:hasCondition(name)`
-* `Champion:hasTrait(name)`
-* `Champion:insertItem(slot, item)`
-* `Champion:isAlive()`
-* `Champion:isArmorSetEquipped(name)`
-* `Champion:isBodyPartWounded(slot)`
-* `Champion:isDualWielding()`
-* `Champion:isReadyToAttack(number)`
-* `Champion:levelUp()`
-* `Champion:modifyBaseStat(name, value)`
-* `Champion:modifyFood(amount)`
-* `Champion:playDamageSound()`
-* `Champion:playHealingIndicator()`
-* `Champion:playSound(name)`
-* `Champion:regainEnergy(amount)`
-* `Champion:regainHealth(amount)`
-* `Champion:removeCondition(name)`
-* `Champion:removeItem(item)`
-* `Champion:removeItemFromSlot(slot)`
-* `Champion:removeTrait(name)`
-* `Champion:setBaseStat(name, value`
-* `Champion:setClass(class)`
+* `Champion:getOtherHandItem(slot)`  
+* `Champion:getProtection()`  
+* `Champion:getRace()`  
+* `Champion:getResistance(element)`  
+* `Champion:getSex()`  
+* `Champion:getSkillLevel(name)`  
+* `Champion:getSkillPoints()`  
+* `Champion:hasCondition(name)`  
+* `Champion:hasTrait(name)`  
+* `Champion:insertItem(slot, item)`  
+* `Champion:isAlive()`  
+* `Champion:isArmorSetEquipped(name)`  
+* `Champion:isBodyPartWounded(slot)`  
+* `Champion:isDualWielding()`  
+* `Champion:isReadyToAttack(number)`  
+* `Champion:levelUp()`  
+* `Champion:modifyBaseStat(name, value)`  
+* `Champion:modifyFood(amount)`  
+* `Champion:playDamageSound()`  
+* `Champion:playHealingIndicator()`  
+* `Champion:playSound(name)`  
+* `Champion:regainEnergy(amount)`  
+* `Champion:regainHealth(amount)`  
+* `Champion:removeCondition(name)`  
+* `Champion:removeItem(item)`  
+* `Champion:removeItemFromSlot(slot)`  
+* `Champion:removeTrait(name)`  
+* `Champion:setBaseStat(name, value`  
+* `Champion:setClass(class)`  
 * `Champion:setCondition(name)`  
 See the [Conditions page](https://github.com/JKos/log2doc/wiki/Conditions) for a list of conditions.
-* `Champion:setConditionValue(name, value)`
-* `Champion:setEnabled(enabled)`
-* `Champion:setEnergy(amount)`
-* `Champion:setFood(amount)`
-* `Champion:setHealth(amount)`
-* `Champion:setName(name)`
-* `Champion:setPortrait(filename)`
-* `Champion:setRace(race)`
-* `Champion:setSex(sex)`
-* `Champion:setSkillPoints(amount)`
-* `Champion:showAttackResult(any, string)`
-* `Champion:swapItems(slot1, slot2)`
-* `Champion:swapWeaponSets()`
-* `Champion:trainSkill(name, times)`
-* `Champion:upgradeBaseStat(name, value)`
+* `Champion:setConditionValue(name, value)`  
+* `Champion:setEnabled(enabled)`  
+* `Champion:setEnergy(amount)`  
+* `Champion:setFood(amount)`  
+* `Champion:setHealth(amount)`  
+* `Champion:setName(name)`  
+* `Champion:setPortrait(filename)`  
+* `Champion:setRace(race)`  
+* `Champion:setSex(sex)`  
+* `Champion:setSkillPoints(amount)`  
+* `Champion:showAttackResult(any, string)`  
+* `Champion:swapItems(slot1, slot2)`  
+* `Champion:swapWeaponSets()`  
+* `Champion:trainSkill(name, times)`  
+* `Champion:upgradeBaseStat(name, value)`  
 
 
-### Config
+# Config
 
-* `Config.getKeyBinding(action)`
-* `Config.getRenderingQuality()`
-
-
-### Console
-
-* `Console.suppressWarnings(suppress)`
-* `Console.warn(message)`
+* `Config.getKeyBinding(action)`  
+* `Config.getRenderingQuality()`  
 
 
-### DamageFlags
+# Console
 
-* `DamageFlags.Impact = 1`
-* `DamageFlags.OngoingDamage = 2`
-* `DamageFlags.Champion1 = 4`
-* `DamageFlags.Champion2 = 8`
-* `DamageFlags.Champion3 = 16`
-* `DamageFlags.Champion4 = 32`
-* `DamageFlags.IgnoreImmunities = 64`
-* `DamageFlags.HalveBackRowDamage = 128`
-* `DamageFlags.CameraShake = 256`
-* `DamageFlags.NoLingeringEffects = 512`
-* `DamageFlags.DamageSourceIceShards = 1024`
+* `Console.suppressWarnings(suppress)`  
+* `Console.warn(message)`  
 
 
-### Dungeon
+# DamageFlags
 
-* `Dungeon.getMap(index)`
-* `Dungeon.getMaxLevels()`
+* `DamageFlags.Impact = 1`  
+* `DamageFlags.OngoingDamage = 2`  
+* `DamageFlags.Champion1 = 4`  
+* `DamageFlags.Champion2 = 8`  
+* `DamageFlags.Champion3 = 16`  
+* `DamageFlags.Champion4 = 32`  
+* `DamageFlags.IgnoreImmunities = 64`  
+* `DamageFlags.HalveBackRowDamage = 128`  
+* `DamageFlags.CameraShake = 256`  
+* `DamageFlags.NoLingeringEffects = 512`  
+* `DamageFlags.DamageSourceIceShards = 1024`  
 
 
-### Editor
+# Dungeon
 
-* `Editor.isRunning()`
+* `Dungeon.getMap(index)`  
+* `Dungeon.getMaxLevels()`  
 
 
-### GameMode
+# Editor
 
-* `GameMode.advanceTime(amount)`
-* `GameMode.completeGame(filename)`
-* `GameMode.fadeIn(color, length)`
-* `GameMode.fadeOut(color, length)`
-* `GameMode.getTimeOfDay()`
-* `GameMode.playStream(name)`
-* `GameMode.playVideo(filename)`
-* `GameMode.setCamera(camera)`
-* `GameMode.setMaxStatistic(stat, max)`
-* `GameMode.setStatistic(stat)`
+* `Editor.isRunning()`  
+
+
+# GameMode
+
+* `GameMode.advanceTime(amount)`  
+* `GameMode.completeGame(filename)`  
+* `GameMode.fadeIn(color, length)`  
+* `GameMode.fadeOut(color, length)`  
+* `GameMode.getTimeOfDay()`  
+* `GameMode.playStream(name)`  
+* `GameMode.playVideo(filename)`  
+* `GameMode.setCamera(camera)`  
+* `GameMode.setMaxStatistic(stat, max)`  
+* `GameMode.setStatistic(stat)`  
 * `GameMode.setTimeOfDay(time)`  
 The time is a number between 0 and 1.99.  0 represents the break of dawn, 0.5 is noon, 1.0 is dusk, 1.5 is midnight.
-* `GameMode.showImage(filename)`
+* `GameMode.showImage(filename)`  
 * `GameMode.unlockAchievement(name)`  
 This will unlock a Steam achievement for Grimrock 2.  The achievement name does not directly correspond to what it is called in Steam.  (Added for completeness - modders shouldn't, and probably can't, use this function.)
 
 
-### GameObject
+# GameObject
 
 GameObject is a container for Components. A GameObject has a position and orientation in the world.
 
-* `GameObject:componentIterator()`
-* `GameObject:createComponent(string)`
-* `GameObject:destroy()`
-* `GameObject:destroyDelayed()`
-* `GameObject:getComponent(name)`
-* `GameObject:getElevation()`
-* `GameObject:getFullId()`
-* `GameObject:getPosition()`
-* `GameObject:getSubtileOffset()`
-* `GameObject:getWorldForward()`
+* `GameObject:componentIterator()`  
+* `GameObject:createComponent(string)`  
+* `GameObject:destroy()`  
+* `GameObject:destroyDelayed()`  
+* `GameObject:getComponent(name)`  
+* `GameObject:getElevation()`  
+* `GameObject:getFullId()`  
+* `GameObject:getPosition()`  
+* `GameObject:getSubtileOffset()`  
+* `GameObject:getWorldForward()`  
 * `GameObject:getWorldPosition()`  
 Returns a vector.
-* `GameObject:getWorldPositionY()`
-* `GameObject:getWorldRotation()`
-* `GameObject:playSound(name)`
-* `GameObject:removeAllComponents()`
-* `GameObject:removeComponent(component)`
-* `GameObject:setPosition(x, y, facing, elevation, level)`
-* `GameObject:setSubtileOffset(x, y)`
-* `GameObject:setWorldPosition(vec)`
-* `GameObject:setWorldPositionY(y)`
-* `GameObject:setWorldRotation(...)`
-* `GameObject:setWorldRotationAngles(x, y, z)`
-* `GameObject:setWorldRotationAnglesWithOrder(x, y, z, order)`
+* `GameObject:getWorldPositionY()`  
+* `GameObject:getWorldRotation()`  
+* `GameObject:playSound(name)`  
+* `GameObject:removeAllComponents()`  
+* `GameObject:removeComponent(component)`  
+* `GameObject:setPosition(x, y, facing, elevation, level)`  
+* `GameObject:setSubtileOffset(x, y)`  
+* `GameObject:setWorldPosition(vec)`  
+* `GameObject:setWorldPositionY(y)`  
+* `GameObject:setWorldRotation(...)`  
+* `GameObject:setWorldRotationAngles(x, y, z)`  
+* `GameObject:setWorldRotationAnglesWithOrder(x, y, z, order)`  
 * `GameObject:spawn(name)`  
 Spawns a new object with the same position and orientation as this object.
 
 
-### GraphicsContext
+# GraphicsContext
 
 * `GraphicsContext.button(id, x, y, width, height)`  
 Returns two values indicating if the mouse cursor is inside, outside, entering, or exiting a specific area on the screen.
@@ -206,86 +206,86 @@ Draws an image (without resizing) on the screen.
 Draws part of an image on the screen, scaling it as needed to make it fit inside a rectangle.
 * `GraphicsContext.drawParagraph(text, x, y, width)`  
 Draws a text which wraps at specified width.
-* `GraphicsContext.drawRect(x, y, width, height)`
-* `GraphicsContext.drawText(text, x, y)`
-* `GraphicsContext.font(font)`
-* `GraphicsContext.keyDown(key)`
+* `GraphicsContext.drawRect(x, y, width, height)`  
+* `GraphicsContext.drawText(text, x, y)`  
+* `GraphicsContext.font(font)`  
+* `GraphicsContext.keyDown(key)`  
 * `GraphicsContext.mouseDown(button)`  
 Button values: 0 (left), 1 (middle), 2 (right)
-* `GraphicsContext.width`
-* `GraphicsContext.height`
-* `GraphicsContext.mouseX`
-* `GraphicsContext.mouseY`
+* `GraphicsContext.width`  
+* `GraphicsContext.height`  
+* `GraphicsContext.mouseX`  
+* `GraphicsContext.mouseY`  
 
 
-### ItemSlot
+# ItemSlot
 
-* `ItemSlot.Weapon = 1`
-* `ItemSlot.OffHand = 2`
-* `ItemSlot.Head = 3`
-* `ItemSlot.Chest = 4`
-* `ItemSlot.Legs = 5`
-* `ItemSlot.Feet = 6`
-* `ItemSlot.Cloak = 7`
-* `ItemSlot.Necklace = 8`
-* `ItemSlot.Gloves = 9`
-* `ItemSlot.Bracers = 10`
-* `ItemSlot.Weapon2 = 11`
-* `ItemSlot.OffHand2 = 12`
-* `ItemSlot.BackpackFirst = 13`
-* `ItemSlot.BackpackLast = 32`
-* `ItemSlot.MaxSlots = 32`
+* `ItemSlot.Weapon = 1`  
+* `ItemSlot.OffHand = 2`  
+* `ItemSlot.Head = 3`  
+* `ItemSlot.Chest = 4`  
+* `ItemSlot.Legs = 5`  
+* `ItemSlot.Feet = 6`  
+* `ItemSlot.Cloak = 7`  
+* `ItemSlot.Necklace = 8`  
+* `ItemSlot.Gloves = 9`  
+* `ItemSlot.Bracers = 10`  
+* `ItemSlot.Weapon2 = 11`  
+* `ItemSlot.OffHand2 = 12`  
+* `ItemSlot.BackpackFirst = 13`  
+* `ItemSlot.BackpackLast = 32`  
+* `ItemSlot.MaxSlots = 32`  
 
 
-### Map
+# Map
 
 Contains all entities (also known as GameObjects) of a dungeon level. Map size is currently always 32 by 32.
 
 * `Map:allEntities()`  
 Returns values for iterating over all entities in the map like this: `for entity in Dungeon.getMap(1):allEntities() do ... end`
-* `Map:checkLineOfFire(number, number, number, number, number)`
-* `Map:checkLineOfSight(number, number, number, number, number)`
+* `Map:checkLineOfFire(number, number, number, number, number)`  
+* `Map:checkLineOfSight(number, number, number, number, number)`  
 * `Map:checkObstacle(GameObject, facing)`  
 Can return `"door"`, `"dynamic_obstacle"`, `"obstacle"`, `"wall"` or **nil**.
-* `Map:checkObstacle2(GameObject, x, y, facing, elevation)`
-* `Map:entitiesAt(x, y)`
+* `Map:checkObstacle2(GameObject, x, y, facing, elevation)`  
+* `Map:entitiesAt(x, y)`  
 * `Map:getAdjacentLevel(x, y, z)`  
 The coordinates are relative.
-* `Map:getAutomapTile(x, y)`
-* `Map:getCeilingElevation(x, y)`
-* `Map:getElevation(x, y)`
-* `Map:getHeight()`
-* `Map:getLevelCoord()`
-* `Map:getModuleHeight()`
-* `Map:getName()`
-* `Map:getWidth()`
-* `Map:isBlocked(x, y, elevation)`
-* `Map:isObstacle(x, y, elevation)`
-* `Map:isVisited()`
-* `Map:isWall(x, y)`
-* `Map:mapToWorld(x, y)`
+* `Map:getAutomapTile(x, y)`  
+* `Map:getCeilingElevation(x, y)`  
+* `Map:getElevation(x, y)`  
+* `Map:getHeight()`  
+* `Map:getLevelCoord()`  
+* `Map:getModuleHeight()`  
+* `Map:getName()`  
+* `Map:getWidth()`  
+* `Map:isBlocked(x, y, elevation)`  
+* `Map:isObstacle(x, y, elevation)`  
+* `Map:isVisited()`  
+* `Map:isWall(x, y)`  
+* `Map:mapToWorld(x, y)`  
 * `Map:setAutomapTile(x, y, tileNumber)`  
 The tile number can be 0 (ground), 1 (grassy_ground), 2 (water), 3 (wall), 4 (rocky_wall), 5 (trees) or 6 (chasm).
-* `Map:worldToMap(vec)`
+* `Map:worldToMap(vec)`  
 
 
-### MersenneTwister
+# MersenneTwister
 
-* `MersenneTwister.create(seed)`
-* `MersenneTwister.random()`
-* `MersenneTwister.randomInt(min, max)`
+* `MersenneTwister.create(seed)`  
+* `MersenneTwister.random()`  
+* `MersenneTwister.randomInt(min, max)`  
 
 
-### MaterialEx
+# MaterialEx
 
 Holds parameters of a rendering material. Materials can only be accessed from material definition’s `onUpdate` hooks.
 
-* `MaterialEx:setParam(string, number)`
-* `MaterialEx:setTexcoordScaleOffset(number, number, number, number)`
-* `MaterialEx:setTexture(string, string)`
+* `MaterialEx:setParam(string, number)`  
+* `MaterialEx:setTexcoordScaleOffset(number, number, number, number)`  
+* `MaterialEx:setTexture(string, string)`  
 
 
-### Time
-* `Time.currentTime()`
-* `Time.deltaTime()`
-* `Time.systemTime()`
+# Time
+* `Time.currentTime()`  
+* `Time.deltaTime()`  
+* `Time.systemTime()`  
