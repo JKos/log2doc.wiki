@@ -179,38 +179,38 @@ Base-class for all Components. A Component always belongs to one and only one Ga
 Makes an item ammo for missile or firearm attack. The ammo types must match in the Ammo component and the attack component.
 
 * `AmmoItemComponent:getAmmoType()`  
-Get ammunition type which must match with weapon’s ammo type
+Get ammunition type which must match with weapon's ammo type.
 * `AmmoItemComponent:getAttackPower()`  
-Get damage bonus to weapon’s base damage
+Get damage bonus to weapon's base damage.
 * `AmmoItemComponent:setAmmoType(string)`  
-Set ammunition type which must match with weapon’s ammo type
+Set ammunition type which must match with weapon's ammo type.
 * `AmmoItemComponent:setAttackPower(number)`  
-Set damage bonus to weapon’s base damage
+Set damage bonus to weapon's base damage.
 
 
 # AnimationComponent (Component)
 
 Adds animations to the 3D model attached to the same GameObject. The GameObject must have a Model component.
 
-* `AnimationComponent:crossfade(name`, length)
+* `AnimationComponent:crossfade(name, length)`
 * `AnimationComponent:getCurrentLevelOnly()`  
-Get whether animation component is updated only when party is on the same level
+Get whether animation component is updated only when party is on the same level.
 * `AnimationComponent:getLoop()`  
-Get looping for initial animation
+Get looping for initial animation.
 * `AnimationComponent:getMaxUpdateDistance()`  
-Get max update distance in squares
+Get max update distance in squares.
 * `AnimationComponent:getPlayOnInit()`  
-Get name of the initial animation to be played when the object is spawned
+Get name of the initial animation to be played when the object is spawned.
 * `AnimationComponent:play(name)`  
 * `AnimationComponent:sample()`  
 * `AnimationComponent:setCurrentLevelOnly(boolean)`  
-Set whether animation component is updated only when party is on the same level
+Set whether animation component is updated only when party is on the same level.
 * `AnimationComponent:setLoop(boolean)`  
-Set looping for initial animation
+Set looping for initial animation.
 * `AnimationComponent:setMaxUpdateDistance(number)`  
-Set max update distance in squares
+Set max update distance in squares.
 * `AnimationComponent:setPlayOnInit(string)`  
-Set name of the initial animation to be played when the object is spawned
+Set name of the initial animation to be played when the object is spawned.
 * `AnimationComponent:stop()`  
 * `AnimationComponent.onAnimationEvent(self, event)`  
 
@@ -225,7 +225,7 @@ Implements the behavior of altars in Elemental Shrines. The name of the class is
 
 # BlastComponent (Component)
 
-Spawns objects in 2 square radius area. Used to implement Magma Golem’s flame wave attack.
+Spawns objects in 2 square radius area. Used to implement Magma Golem's flame wave attack.
 
 * `BlastComponent:getDelay()`  
 * `BlastComponent:getEffect()`  
@@ -267,7 +267,7 @@ Implements boss fights. When activated, bossfight music starts and a progress ba
 
 # BrainComponent (Component)
 
-Base-class for all monster brains. You can either use one of the built in brains (e.g. TurleBrain) or implement a custom onThink hook. When the monster is ready to perform a new action, the brain’s onThink hook is called. The brain should respond by calling monster component’s performAction() method with a valid action name. The brain class itself contains many higher level behaviors such as fleeing and pursuit which can be used in place of performAction() to delegate decision making. If the brain can not decide what to do, Brain:wait() should be called. This will put the monster’s brain to sleep for a short time (typically 0.1s) to prevent extensive CPU usage.
+Base-class for all monster brains. You can either use one of the built in brains (e.g. `TurleBrain`) or implement a custom `onThink` hook. When the monster is ready to perform a new action, the brain's `onThink` hook is called. The brain should respond by calling monster component's `performAction()` method with a valid action name. The brain class itself contains many higher level behaviors such as fleeing and pursuit which can be used in place of `performAction()` to delegate decision making. If the brain can not decide what to do, `Brain:wait()` should be called. This will put the monster's brain to sleep for a short time (typically 0.1s) to prevent extensive CPU usage.
 
 ## Properties
 
@@ -304,13 +304,13 @@ Base-class for all monster brains. You can either use one of the built in brains
 * `BrainComponent:flee()`  
 * `BrainComponent:follow()`  
 * `BrainComponent:getAllAroundSight()`  
-Get whether the monster can see in any direction
+Get whether the monster can see in any direction.
 * `BrainComponent:getMorale()`  
 Get morale rating in range 0-100 (0 = coward, 100 = fearless)
 * `BrainComponent:getSeeInvisible()`  
-Get whether the monster can sense invisible things (such as invisible party members)
+Get whether the monster can sense invisible things (such as invisible party members).
 * `BrainComponent:getSight()`  
-Get maximum sight range in squares
+Get maximum sight range in squares.
 * `BrainComponent:goTo(string)`  
 * `BrainComponent:here(string)`  
 * `BrainComponent:isSafeTile(x, y)`  
@@ -320,19 +320,19 @@ Get maximum sight range in squares
 * `BrainComponent:moveTowardsParty()`  
 * `BrainComponent:openLockWith(string, string)`  
 * `BrainComponent:operate(string)`  
-* `BrainComponent:performAction(`…)
+* `BrainComponent:performAction(...)`
 * `BrainComponent:pickUpItem(string, boolean)`  
 * `BrainComponent:pursuit()`  
 * `BrainComponent:rangedAttack()`  
 * `BrainComponent:seek(number)`  
 * `BrainComponent:setAllAroundSight(boolean)`  
-Set whether the monster can see in any direction
+Set whether the monster can see in any direction.
 * `BrainComponent:setMorale(number)`  
 Set morale rating in range 0-100 (0 = coward, 100 = fearless)
 * `BrainComponent:setSeeInvisible(boolean)`  
-Set whether the monster can sense invisible things (such as invisible party members)
+Set whether the monster can sense invisible things (such as invisible party members).
 * `BrainComponent:setSight(number)`  
-Set maximum sight range in squares
+Set maximum sight range in squares.
 * `BrainComponent:startFleeing()`  
 * `BrainComponent:startGuarding()`  
 * `BrainComponent:stepTowards(string, number)`  
@@ -359,7 +359,7 @@ Set maximum sight range in squares
 
 # BurningMonsterComponent (Component)
 
-Implements the burning condition for monsters. A monster with the burning condition is dealt ongoing fire damage until the effect’s duration ends or the monster dies.
+Implements the burning condition for monsters. A monster with the burning condition is dealt ongoing fire damage until the effect's duration ends or the monster dies.
 
 * `BurningMonsterComponent:getCausedByChampion()`  
 * `BurningMonsterComponent:setCausedByChampion(number)`  
@@ -367,7 +367,7 @@ Implements the burning condition for monsters. A monster with the burning condit
 
 # ButtonComponent (Component)
 
-Implements wall button mechanics for an object. Requires Clickable and Animation component. When the object is clicked, the button component plays a sound, tells the animation component to play “press” animation clip and triggers its onActivate hook and connectors.
+Implements wall button mechanics for an object. Requires Clickable and Animation component. When the object is clicked, the button component plays a sound, tells the animation component to play `"press"` animation clip and triggers its onActivate hook and connectors.
 
 * `ButtonComponent:getDisableSelf()`  
 * `ButtonComponent:getSound()`  
@@ -428,15 +428,15 @@ Defines the click box of an object. onClick hook is called when the player click
 
 * `ClickableComponent:getDebugDraw()`  
 * `ClickableComponent:getFrontFacing()`  
-Get whether the party needs to face the clickable to use it (default false)
+Get whether the party needs to face the clickable to use it. (default: **false**)
 * `ClickableComponent:getMaxDistance()`  
-Get maximum distance in squares (default 0)
+Get maximum distance in squares. (default: 0)
 * `ClickableComponent:getSize()`  
 * `ClickableComponent:setDebugDraw(boolean)`  
 * `ClickableComponent:setFrontFacing(boolean)`  
-Set whether the party needs to face the clickable to use it (default false)
+Set whether the party needs to face the clickable to use it. (default: **false**)
 * `ClickableComponent:setMaxDistance(number)`  
-Set maximum distance in squares (default 0)
+Set maximum distance in squares. (default: 0)
 * `ClickableComponent:setSize(size)`  
 * `ClickableComponent.onClick(self)`  
 
@@ -511,7 +511,7 @@ Generic controller component which can be used to implement custom activate/deac
 
 # CounterComponent (Component)
 
-Counters start with an initial value and count down when activated. When counter’s value reaches zero, it calls its onActivate hook and triggers onActivate connectors.
+Counters start with an initial value and count down when activated. When counter's value reaches zero, it calls its onActivate hook and triggers onActivate connectors.
 
 * `CounterComponent:decrement()`  
 * `CounterComponent:getValue()`  
@@ -555,7 +555,7 @@ Implements the animation and behavior of healing crystals.
 
 # DoorComponent (Component)
 
-Door component blocks movement and projectiles from passing between two adjacent squares. Requires a Model component with a node named “gate”. The gate node is animated when the door is opened and closed. Doors can either open vertically (single doors) or horizontally (double doors).
+Door component blocks movement and projectiles from passing between two adjacent squares. Requires a Model component with a node named `"gate"`. The gate node is animated when the door is opened and closed. Doors can either open vertically (single doors) or horizontally (double doors).
 
 * `DoorComponent:close()`  
 * `DoorComponent:getCloseAcceleration()`  
@@ -564,7 +564,7 @@ Door component blocks movement and projectiles from passing between two adjacent
 * `DoorComponent:getDoorState()`  
 * `DoorComponent:getDoubleDoor()`  
 * `DoorComponent:getHitSound()`  
-Get sound to play when the door is hit
+Get sound to play when the door is hit.
 * `DoorComponent:getKillPillars()`  
 * `DoorComponent:getLockSound()`  
 * `DoorComponent:getMaxHeight()`  
@@ -573,9 +573,9 @@ Get sound to play when the door is hit
 * `DoorComponent:getOpeningDirection()`  
 * `DoorComponent:getPullChain()`  
 * `DoorComponent:getPullchainObject()`  
-Get custom pullchain object
+Get custom pullchain object.
 * `DoorComponent:getSecretDoor()`  
-Get secret doors are not visible on the map
+Get secret doors are not visible on the map.
 * `DoorComponent:getSparse()`  
 * `DoorComponent:isClosed()`  
 * `DoorComponent:isClosing()`  
@@ -589,7 +589,7 @@ Get secret doors are not visible on the map
 * `DoorComponent:setDoorState(state)`  
 * `DoorComponent:setDoubleDoor(boolean)`  
 * `DoorComponent:setHitSound(string)`  
-Set sound to play when the door is hit
+Set sound to play when the door is hit.
 * `DoorComponent:setKillPillars(boolean)`  
 * `DoorComponent:setLockSound(string)`  
 * `DoorComponent:setMaxHeight(number)`  
@@ -598,9 +598,9 @@ Set sound to play when the door is hit
 * `DoorComponent:setOpeningDirection(string)`  
 * `DoorComponent:setPullChain(enable)`  
 * `DoorComponent:setPullchainObject(string)`  
-Set custom pullchain object
+Set custom pullchain object.
 * `DoorComponent:setSecretDoor(boolean)`  
-Set secret doors are not visible on the map
+Set secret doors are not visible on the map.
 * `DoorComponent:setSparse(boolean)`  
 * `DoorComponent:toggle()`  
 * `DoorComponent.onOpen(self)`  
@@ -622,85 +622,85 @@ Set secret doors are not visible on the map
 Implemented various modifiers to stats of an Champion when the item is equipped. The traits of an item define where the item can be equipped.
 
 * `EquipmentItemComponent:getAccuracy()`  
-Get accuracy modifier
+Get accuracy modifier.
 * `EquipmentItemComponent:getCooldownRate()`  
-Get cooldown rate modifier
+Get cooldown rate modifier.
 * `EquipmentItemComponent:getCriticalChance()`  
-Get critical chance modifier
+Get critical chance modifier.
 * `EquipmentItemComponent:getDamage()`  
 * `EquipmentItemComponent:getDexterity()`  
-Get dexterity modifier
+Get dexterity modifier.
 * `EquipmentItemComponent:getEnergy()`  
-Get energy modifier
+Get energy modifier.
 * `EquipmentItemComponent:getEnergyRegenerationRate()`  
-Get energy regeneration rate modifier
+Get energy regeneration rate modifier.
 * `EquipmentItemComponent:getEvasion()`  
-Get evasion modifier
+Get evasion modifier.
 * `EquipmentItemComponent:getExpRate()`  
-Get experience rate modifier
+Get experience rate modifier.
 * `EquipmentItemComponent:getFoodRate()`  
-Get food consumption rate modifier
+Get food consumption rate modifier.
 * `EquipmentItemComponent:getHealth()`  
-Get health modifier
+Get health modifier.
 * `EquipmentItemComponent:getHealthRegenerationRate()`  
-Get health regeneration rate modifier
+Get health regeneration rate modifier.
 * `EquipmentItemComponent:getProtection()`  
-Get protection modifier
+Get protection modifier.
 * `EquipmentItemComponent:getResistCold()`  
-Get cold resistance modifier
+Get cold resistance modifier.
 * `EquipmentItemComponent:getResistFire()`  
-Get fire resistance modifier
+Get fire resistance modifier.
 * `EquipmentItemComponent:getResistPoison()`  
-Get poison resistance modifier
+Get poison resistance modifier.
 * `EquipmentItemComponent:getResistShock()`  
-Get shock resistance modifier
+Get shock resistance modifier.
 * `EquipmentItemComponent:getSlot()`  
 * `EquipmentItemComponent:getStrength()`  
-Get strength modifier
+Get strength modifier.
 * `EquipmentItemComponent:getVitality()`  
-Get vitality modifier
+Get vitality modifier.
 * `EquipmentItemComponent:getWillpower()`  
-Get willpower modifier
+Get willpower modifier.
 * `EquipmentItemComponent:setAccuracy(number)`  
-Set accuracy modifier
+Set accuracy modifier.
 * `EquipmentItemComponent:setCooldownRate(number)`  
-Set cooldown rate modifier
+Set cooldown rate modifier.
 * `EquipmentItemComponent:setCriticalChance(number)`  
-Set critical chance modifier
+Set critical chance modifier.
 * `EquipmentItemComponent:setDamage(number)`  
 * `EquipmentItemComponent:setDexterity(number)`  
-Set dexterity modifier
+Set dexterity modifier.
 * `EquipmentItemComponent:setEnergy(number)`  
-Set energy modifier
+Set energy modifier.
 * `EquipmentItemComponent:setEnergyRegenerationRate(number)`  
-Set energy regeneration rate modifier
+Set energy regeneration rate modifier.
 * `EquipmentItemComponent:setEvasion(number)`  
-Set evasion modifier
+Set evasion modifier.
 * `EquipmentItemComponent:setExpRate(number)`  
-Set experience rate modifier
+Set experience rate modifier.
 * `EquipmentItemComponent:setFoodRate(number)`  
-Set food consumption rate modifier
+Set food consumption rate modifier.
 * `EquipmentItemComponent:setHealth(number)`  
-Set health modifier
+Set health modifier.
 * `EquipmentItemComponent:setHealthRegenerationRate(number)`  
-Set health regeneration rate modifier
+Set health regeneration rate modifier.
 * `EquipmentItemComponent:setProtection(number)`  
-Set protection modifier
+Set protection modifier.
 * `EquipmentItemComponent:setResistCold(number)`  
-Set cold resistance modifier
+Set cold resistance modifier.
 * `EquipmentItemComponent:setResistFire(number)`  
-Set fire resistance modifier
+Set fire resistance modifier.
 * `EquipmentItemComponent:setResistPoison(number)`  
-Set poison resistance modifier
+Set poison resistance modifier.
 * `EquipmentItemComponent:setResistShock(number)`  
-Set shock resistance modifier
+Set shock resistance modifier.
 * `EquipmentItemComponent:setSlot(number)`  
 * `EquipmentItemComponent:setStrength(number)`  
-Set strength modifier
+Set strength modifier.
 * `EquipmentItemComponent:setVitality(number)`  
-Set vitality modifier
+Set vitality modifier.
 * `EquipmentItemComponent:setWillpower(number)`  
-Set willpower modifier
+Set willpower modifier.
 * `EquipmentItemComponent.onRecomputeStats(self, champion)`  
 * `EquipmentItemComponent.onComputeAccuracy(self, champion, weapon, attack, attackType)`  
 * `EquipmentItemComponent.onComputeCritChance(self, champion, weapon, attack, attackType)`  
@@ -724,47 +724,47 @@ Implements AI for Fire Elementals.
 Implements firearm attacks. Firearm attacks need ammo.
 
 * `FirearmAttackComponent:getAccuracy()`  
-Get optional accuracy bonus
+Get optional accuracy bonus.
 * `FirearmAttackComponent:getAmmo()`  
-Get type of ammo needed to fire the weapon (optional)
+Get type of ammo needed to fire the weapon. (optional)
 * `FirearmAttackComponent:getAttackPower()`  
-Get attack power of the attack
+Get attack power of the attack.
 * `FirearmAttackComponent:getAttackSound()`  
-Get name of the sound effect to play (default is “swipe”)
+Get name of the sound effect to play. (default: `"swipe"`)
 * `FirearmAttackComponent:getBaseDamageStat()`  
-Get base statistic used for computing damage modifier (default none)
+Get base statistic used for computing damage modifier. (default: none)
 * `FirearmAttackComponent:getClipSize()`  
-Get (optional) clip size for revolver like weapons
+Get (optional) clip size for revolver like weapons.
 * `FirearmAttackComponent:getDamageType()`  
-Get damage type of the attack: “physical” (default), “cold”, “fire”, “poison” or “shock”
+Get damage type of the attack: `"physical"` (default), `"cold"`, `"fire"`, `"poison"` or `"shock"`
 * `FirearmAttackComponent:getLoadedCount()`  
-Get (optional) how much ammo is currently loaded in the revolver
+Get (optional) how much ammo is currently loaded in the revolver.
 * `FirearmAttackComponent:getPierce()`  
-Get how many points of armor is bypassed by the attack
+Get how many points of armor is bypassed by the attack.
 * `FirearmAttackComponent:getRange()`  
-Get range in squares
+Get range in squares.
 * `FirearmAttackComponent:getRequiredLevel()`  
 * `FirearmAttackComponent:getSkill()`  
 * `FirearmAttackComponent:setAccuracy(number)`  
-Set optional accuracy bonus
+Set optional accuracy bonus.
 * `FirearmAttackComponent:setAmmo(string)`  
-Set type of ammo needed to fire the weapon (optional)
+Set type of ammo needed to fire the weapon. (optional)
 * `FirearmAttackComponent:setAttackPower(number)`  
-Set attack power of the attack
+Set attack power of the attack.
 * `FirearmAttackComponent:setAttackSound(string)`  
-Set name of the sound effect to play (default is “swipe”)
+Set name of the sound effect to play. (default: `"swipe"`)
 * `FirearmAttackComponent:setBaseDamageStat(number)`  
-Set base statistic used for computing damage modifier (default none)
+Set base statistic used for computing damage modifier. (default: none)
 * `FirearmAttackComponent:setClipSize(number)`  
-Set (optional) clip size for revolver like weapons
+Set (optional) clip size for revolver like weapons.
 * `FirearmAttackComponent:setDamageType(string)`  
-Set damage type of the attack: “physical” (default), “cold”, “fire”, “poison” or “shock”
+Set damage type of the attack: `"physical"` (default), `"cold"`, `"fire"`, `"poison"` or `"shock"`
 * `FirearmAttackComponent:setLoadedCount(number)`  
-Set (optional) how much ammo is currently loaded in the revolver
+Set (optional) how much ammo is currently loaded in the revolver.
 * `FirearmAttackComponent:setPierce(number)`  
-Set how many points of armor is bypassed by the attack
+Set how many points of armor is bypassed by the attack.
 * `FirearmAttackComponent:setRange(number)`  
-Set range in squares
+Set range in squares.
 * `FirearmAttackComponent:setRequiredLevel(number)`  
 * `FirearmAttackComponent:setSkill(string)`  
 * `FirearmAttackComponent.onBackfire(self, champion)`  
@@ -773,7 +773,7 @@ Set range in squares
 
 # FloorTriggerComponent (Component)
 
-A floor trigger reacts to objects placed into trigger’s square. A floor trigger can be in two states: activated and deactivated. When an object is placed on a deactivated trigger, it changes to activated state and fires its onActivate hooks and connectors. Similarly when an object is removed from the square of an activated trigger, the trigger changes into deactivated state and fires its onDeactivate hooks and connectors.
+A floor trigger reacts to objects placed into trigger's square. A floor trigger can be in two states: activated and deactivated. When an object is placed on a deactivated trigger, it changes to activated state and fires its onActivate hooks and connectors. Similarly when an object is removed from the square of an activated trigger, the trigger changes into deactivated state and fires its onDeactivate hooks and connectors.
 
 * `FloorTriggerComponent:getActivateSound()`  
 * `FloorTriggerComponent:getDeactivateSound()`  
@@ -806,7 +806,7 @@ Set whether the floor trigger is part of an actual pressure plate device (camera
 
 # FogParamsComponent (Component)
 
-Overrides fog parameters for indoor scenes. This component is used to make the fog green in Herder’s Den level in the main campaign. Only works indoors! The Sky component defines fog parameters for outdoor scenes.
+Overrides fog parameters for indoor scenes. This component is used to make the fog green in Herder's Den level in the main campaign. Only works indoors! The Sky component defines fog parameters for outdoor scenes.
 
 * `FogParamsComponent:getFogColor()`  
 * `FogParamsComponent:getFogMode()`  
@@ -847,7 +847,7 @@ Implements AI for Goromorgs.
 
 # GoromorgShieldComponent (Component)
 
-Implements the Goromorg shield effect for monsters. The shielded monster is invulnerable to all damage. Instead the damage is directed to the shield. When the shield’s energy is depleted the shield is destroyed.
+Implements the Goromorg shield effect for monsters. The shielded monster is invulnerable to all damage. Instead the damage is directed to the shield. When the shield's energy is depleted the shield is destroyed.
 
 * `GoromorgShieldComponent:getEnergy()`  
 * `GoromorgShieldComponent:setEnergy(number)`  
@@ -858,11 +858,11 @@ Implements the Goromorg shield effect for monsters. The shielded monster is invu
 Makes the object fall unless it is on ground or supported by a surface or a platform.
 
 * `GravityComponent:getDestroySelf()`  
-Get whether component should be destroyed when it impacts ground
+Get whether component should be destroyed when it impacts ground.
 * `GravityComponent:getFallingSpeed()`  
 * `GravityComponent:isFalling()`  
 * `GravityComponent:setDestroySelf(boolean)`  
-Set whether component should be destroyed when it impacts ground
+Set whether component should be destroyed when it impacts ground.
 * `GravityComponent:setFallingSpeed(speed)`  
 
 
@@ -874,13 +874,13 @@ Makes the object breakable. Typically used with Obstacle component to make break
 * `HealthComponent:getHealth()`  
 * `HealthComponent:getImmunities()`  
 * `HealthComponent:getInvulnerable()`  
-Get whether the object is invulnerable to all damage
+Get whether the object is invulnerable to all damage.
 * `HealthComponent:getSpawnOnDeath()`  
 * `HealthComponent:setDieSound(string)`  
 * `HealthComponent:setHealth(number)`  
 * `HealthComponent:setImmunities(table)`  
 * `HealthComponent:setInvulnerable(boolean)`  
-Set whether the object is invulnerable to all damage
+Set whether the object is invulnerable to all damage.
 * `HealthComponent:setSpawnOnDeath(string)`  
 * `HealthComponent.onDie(self)`  
 
@@ -921,10 +921,10 @@ Implements the Ice Shards spell.
 
 # ItemActionComponent (Component)
 
-Base-class for item actions (usually attacks). onAttack hook is called when the item’s action is performed by an champion.
+Base-class for item actions (usually attacks). onAttack hook is called when the item's action is performed by an champion.
 
 * `ItemActionComponent:getBuildup()`  
-Get power attack buildup time (default 1 second)
+Get power attack buildup time (default: 1 second)
 * `ItemActionComponent:getChainAction()`  
 * `ItemActionComponent:getChainActionDelay()`  
 * `ItemActionComponent:getCooldown()`  
@@ -934,12 +934,12 @@ Get power attack buildup time (default 1 second)
 * `ItemActionComponent:getRepeatCount()`  
 * `ItemActionComponent:getRepeatDelay()`  
 * `ItemActionComponent:getRequirements()`  
-Get list of skill requirements, e.g. { “two_handed”, 1, “axes”, 3 }
+Get list of skill requirements, e.g. `{"two_handed", 1, "axes", 3}`
 * `ItemActionComponent:getRequirementsText()`  
 * `ItemActionComponent:getUiName()`  
-Get power attack name
+Get power attack name.
 * `ItemActionComponent:setBuildup(number)`  
-Set power attack buildup time (default 1 second)
+Set power attack buildup time. (default: 1 second)
 * `ItemActionComponent:setChainAction(string)`  
 * `ItemActionComponent:setChainActionDelay(number)`  
 * `ItemActionComponent:setCooldown(number)`  
@@ -948,108 +948,108 @@ Set power attack buildup time (default 1 second)
 * `ItemActionComponent:setRepeatCount(number)`  
 * `ItemActionComponent:setRepeatDelay(number)`  
 * `ItemActionComponent:setRequirements(table)`  
-Set list of skill requirements, e.g. { “two_handed”, 1, “axes”, 3 }
+Set list of skill requirements, e.g. `{"two_handed", 1, "axes", 3}`
 * `ItemActionComponent:setUiName(string)`  
-Set power attack name
+Set power attack name.
 * `ItemActionComponent.onAttack(self, champion, slot, chainIndex)`  
 
 
 # ItemComponent (Component)
 
-Makes the object an item that can be picked up, dropped, thrown and placed into champions’ hands and inventory. Requires Model component.
+Makes the object an item that can be picked up, dropped, thrown and placed into champions' hands and inventory. Requires Model component.
 
 * `ItemComponent:addTrait(trait)`  
 * `ItemComponent:getAchievement()`  
-Get achievement unlocked when the item is first picked up
+Get achievement unlocked when the item is first picked up.
 * `ItemComponent:getArmorSet()`  
-Get the name of the armor set the item belongs to
+Get the name of the armor set the item belongs to.
 * `ItemComponent:getCharges()`  
 * `ItemComponent:getConvertToItemOnImpact()`  
 * `ItemComponent:getDescription()`  
-Get textual description of the item
+Get textual description of the item.
 * `ItemComponent:getFitContainer()`  
-Get whether the item fits inside containers such as sacks or wooden boxes (default true)
+Get whether the item fits inside containers such as sacks or wooden boxes. (default: **true**)
 * `ItemComponent:getFormattedName()`  
 * `ItemComponent:getFragile()`  
 * `ItemComponent:getFuel()`  
 * `ItemComponent:getGameEffect()`  
 * `ItemComponent:getGfxAtlas()`  
-Get filename of the icon texture
+Get filename of the icon texture.
 * `ItemComponent:getGfxIndex()`  
-Get index of icon in texture atlas
+Get index of icon in texture atlas.
 * `ItemComponent:getGfxIndexInHand()`  
-Get index of in-hand icon
+Get index of in-hand icon.
 * `ItemComponent:getGfxIndexPowerAttack()`  
-Get index of charging power attack icon
+Get index of charging power attack icon.
 * `ItemComponent:getImpactSound()`  
-Get sound which is played when projectile item hits wall or a wall is hit with melee attack
+Get sound which is played when projectile item hits wall or a wall is hit with melee attack.
 * `ItemComponent:getJammed()`  
 * `ItemComponent:getMultiple()`  
-Get minimum count of items for splitting stacks
+Get minimum count of items for splitting stacks.
 * `ItemComponent:getPrimaryAction()`  
-Get name of the component to trigger when item is clicked in the attack panel
+Get name of the component to trigger when item is clicked in the attack panel.
 * `ItemComponent:getProjectileRotationSpeed()`  
 * `ItemComponent:getProjectileRotationX()`  
 * `ItemComponent:getProjectileRotationY()`  
 * `ItemComponent:getProjectileRotationZ()`  
 * `ItemComponent:getSecondaryAction()`  
-Get name of the component to trigger when it’s secondary action is used
+Get name of the component to trigger when it's secondary action is used.
 * `ItemComponent:getSharpProjectile()`  
-Get whether the item sticks to monsters on impact when thrown
+Get whether the item sticks to monsters on impact when thrown.
 * `ItemComponent:getStackSize()`  
 * `ItemComponent:getStackable()`  
-Get whether the item is stackable
+Get whether the item is stackable.
 * `ItemComponent:getTotalWeight()`  
 * `ItemComponent:getUiName()`  
-Get the name shown to the player
+Get the name shown to the player.
 * `ItemComponent:getWeight()`  
-Get weight of the item in kilograms
+Get weight of the item in kilograms.
 * `ItemComponent:hasTrait(trait)`  
 * `ItemComponent:removeTrait(trait)`  
 * `ItemComponent:setAchievement(string)`  
-Set achievement unlocked when the item is first picked up
+Set achievement unlocked when the item is first picked up.
 * `ItemComponent:setArmorSet(string)`  
-Set the name of the armor set the item belongs to
+Set the name of the armor set the item belongs to.
 * `ItemComponent:setCharges(number)`  
 * `ItemComponent:setConvertToItemOnImpact(string)`  
 * `ItemComponent:setDescription(string)`  
-Set textual description of the item
+Set textual description of the item.
 * `ItemComponent:setFitContainer(boolean)`  
-Set whether the item fits inside containers such as sacks or wooden boxes (default true)
+Set whether the item fits inside containers such as sacks or wooden boxes. (default: **true**)
 * `ItemComponent:setFragile(boolean)`  
 * `ItemComponent:setFuel(number)`  
 * `ItemComponent:setGameEffect(string)`  
 * `ItemComponent:setGfxAtlas(string)`  
-Set filename of the icon texture
+Set filename of the icon texture.
 * `ItemComponent:setGfxIndex(number)`  
-Set index of icon in texture atlas
+Set index of icon in texture atlas.
 * `ItemComponent:setGfxIndexInHand(number)`  
-Set index of in-hand icon
+Set index of in-hand icon.
 * `ItemComponent:setGfxIndexPowerAttack(number)`  
-Set index of charging power attack icon
+Set index of charging power attack icon.
 * `ItemComponent:setImpactSound(string)`  
-Set sound which is played when projectile item hits wall or a wall is hit with melee attack
+Set sound which is played when projectile item hits wall or a wall is hit with melee attack.
 * `ItemComponent:setJammed(boolean)`  
 * `ItemComponent:setMultiple(number)`  
-Set minimum count of items for splitting stacks
+Set minimum count of items for splitting stacks.
 * `ItemComponent:setPrimaryAction(string)`  
-Set name of the component to trigger when item is clicked in the attack panel
+Set name of the component to trigger when item is clicked in the attack panel.
 * `ItemComponent:setProjectileRotationSpeed(number)`  
 * `ItemComponent:setProjectileRotationX(number)`  
 * `ItemComponent:setProjectileRotationY(number)`  
 * `ItemComponent:setProjectileRotationZ(number)`  
 * `ItemComponent:setSecondaryAction(string)`  
-Set name of the component to trigger when it’s secondary action is used
+Set name of the component to trigger when it's secondary action is used.
 * `ItemComponent:setSharpProjectile(boolean)`  
-Set whether the item sticks to monsters on impact when thrown
+Set whether the item sticks to monsters on impact when thrown.
 * `ItemComponent:setStackSize(count)`  
 * `ItemComponent:setStackable(boolean)`  
-Set whether the item is stackable
+Set whether the item is stackable.
 * `ItemComponent:setTraits(traits)`  
 * `ItemComponent:setUiName(string)`  
-Set the name shown to the player
+Set the name shown to the player.
 * `ItemComponent:setWeight(number)`  
-Set weight of the item in kilograms
+Set weight of the item in kilograms.
 * `ItemComponent:updateBoundingBox()`  
 * `ItemComponent.onThrowAttackHitMonster(self, monster)`  
 * `ItemComponent.onEquipItem(self, champion, slot)`  
@@ -1067,7 +1067,7 @@ Set weight of the item in kilograms
 
 # LeverComponent (Component)
 
-A controller component that implements lever mechanics for an object. The GameObject should have a Clickable and an Animation component with “activate” and “deactivate” animation clips attached to it.
+A controller component that implements lever mechanics for an object. The GameObject should have a Clickable and an Animation component with `"activate"` and `"deactivate"` animation clips attached to it.
 
 * `LeverComponent:getDisableSelf()`  
 * `LeverComponent:getSound()`  
@@ -1185,48 +1185,48 @@ Adds a marker with text on the automap.
 Implements melee attack action for items. Melee attacks can hit and damage a single target in front of the party.
 
 * `MeleeAttackComponent:getAccuracy()`  
-Get optional accuracy bonus
+Get optional accuracy bonus.
 * `MeleeAttackComponent:getAttackPower()`  
-Get attack power of the attack
+Get attack power of the attack.
 * `MeleeAttackComponent:getAttackSound()`  
-Get name of the sound effect to play (default “swipe”)
+Get name of the sound effect to play. (default: `"swipe"`)
 * `MeleeAttackComponent:getBaseDamageStat()`  
-Get base statistic used for computing damage modifier (default “strength”)
+Get base statistic used for computing damage modifier. (default: `"strength"`)
 * `MeleeAttackComponent:getCameraShake()`  
 * `MeleeAttackComponent:getCauseCondition()`  
 * `MeleeAttackComponent:getConditionChance()`  
 * `MeleeAttackComponent:getDamageType()`  
-Get damage type of the attack: “physical” (default), “cold”, “fire”, “poison” or “shock”
+Get damage type of the attack: `"physical"` (default), `"cold"`, `"fire"`, `"poison"` or `"shock"`
 * `MeleeAttackComponent:getPierce()`  
-Get how many points of armor is bypassed by the attack
+Get how many points of armor is bypassed by the attack.
 * `MeleeAttackComponent:getReachWeapon()`  
-Get a boolean flag, if enabled the weapon can be used to attack from the backrow
+Get a boolean flag, if enabled the weapon can be used to attack from the back row.
 * `MeleeAttackComponent:getRequiredLevel()`  
 * `MeleeAttackComponent:getSkill()`  
 * `MeleeAttackComponent:getSwipe()`  
-Get name of the swipe animation to play (default “horizontal”)
+Get name of the swipe animation to play. (default: `"horizontal"`)
 * `MeleeAttackComponent:getUnarmedAttack()`  
 * `MeleeAttackComponent:setAccuracy(number)`  
-Set optional accuracy bonus
+Set optional accuracy bonus.
 * `MeleeAttackComponent:setAttackPower(number)`  
-Set attack power of the attack
+Set attack power of the attack.
 * `MeleeAttackComponent:setAttackSound(string)`  
-Set name of the sound effect to play (default “swipe”)
+Set name of the sound effect to play. (default: `"swipe"`)
 * `MeleeAttackComponent:setBaseDamageStat(string)`  
-Set base statistic used for computing damage modifier (default “strength”)
+Set base statistic used for computing damage modifier (default: `"strength"`)
 * `MeleeAttackComponent:setCameraShake(boolean)`  
 * `MeleeAttackComponent:setCauseCondition(string)`  
 * `MeleeAttackComponent:setConditionChance(number)`  
 * `MeleeAttackComponent:setDamageType(string)`  
-Set damage type of the attack: “physical” (default), “cold”, “fire”, “poison” or “shock”
+Set damage type of the attack: `"physical"` (default), `"cold"`, `"fire"`, `"poison"` or `"shock"`
 * `MeleeAttackComponent:setPierce(number)`  
-Set how many points of armor is bypassed by the attack
+Set how many points of armor is bypassed by the attack.
 * `MeleeAttackComponent:setReachWeapon(boolean)`  
-Set a boolean flag, if enabled the weapon can be used to attack from the backrow
+Set a boolean flag, if enabled the weapon can be used to attack from the back row.
 * `MeleeAttackComponent:setRequiredLevel(number)`  
 * `MeleeAttackComponent:setSkill(string)`  
 * `MeleeAttackComponent:setSwipe(string)`  
-Set name of the swipe animation to play (default “horizontal”)
+Set name of the swipe animation to play. (default: `"horizontal"`)
 * `MeleeAttackComponent:setUnarmedAttack(boolean)`  
 * `MeleeAttackComponent.onPostAttack(self, champion, slot)`  
 * `MeleeAttackComponent.onHitMonster(self, monster, tside, damage, champion)`  
@@ -1242,7 +1242,7 @@ Implements AI for generic (stupid) melee monsters.
 
 # ModelComponent (Component)
 
-3D model for rendering. A single GameObject can have multiple Model components.
+3D model for rendering. A single `GameObject` can have multiple `Model` components.
 
 * `ModelComponent:getBoundBox()`  
 * `ModelComponent:getCastShadow()`  
@@ -1356,7 +1356,7 @@ Implements a monster attack action. A monster can have more than one attacks.
 
 # MonsterChargeComponent (Component)
 
-Implements a monster charge action. When the action is started, it first plays the “chargeBegin” animation after which it alternates between “chargeContinue1″ and “chargeContinue2″ animations until the charge ends. Each animation moves the monster forward by one square.
+Implements a monster charge action. When the action is started, it first plays the `"chargeBegin"` animation after which it alternates between `"chargeContinue1"` and `"chargeContinue2"` animations until the charge ends. Each animation moves the monster forward by one square.
 
 * `MonsterChargeComponent:getAttackPower()`  
 * `MonsterChargeComponent:getCooldown()`  
@@ -1387,7 +1387,7 @@ Makes the object a monster. Requires Model, Animation and a brain component. Mos
 * `MonsterComponent:getFootstepSound()`  
 * `MonsterComponent:getGroupSize()`  
 * `MonsterComponent:getHeadRotation()`  
-Get head node rotation for stun effect
+Get head node rotation for stun effect.
 * `MonsterComponent:getHealth()`  
 * `MonsterComponent:getHitEffect()`  
 * `MonsterComponent:getHitSound()`  
@@ -1432,7 +1432,7 @@ Get head node rotation for stun effect
 * `MonsterComponent:setFlying(boolean)`  
 * `MonsterComponent:setFootstepSound(string)`  
 * `MonsterComponent:setHeadRotation(vec)`  
-Set head node rotation for stun effect
+Set head node rotation for stun effect.
 * `MonsterComponent:setHealth(health)`  
 * `MonsterComponent:setHitEffect(string)`  
 * `MonsterComponent:setHitSound(string)`  
@@ -1568,32 +1568,32 @@ Implements AI for Mosquito Swarms.
 
 # ObstacleComponent (Component)
 
-Blocks movement for party and monsters. Optionally prevents placing items into obstacle’s square. Use the Health component to make the obstacle breakable.
+Blocks movement for party and monsters. Optionally prevents placing items into obstacle's square. Use the Health component to make the obstacle breakable.
 
 * `ObstacleComponent:getBlockItems()`  
-Get whether items can be dropped to obstacle’s square
+Get whether items can be dropped to obstacle's square.
 * `ObstacleComponent:getBlockMonsters()`  
-Get whether the obstacle blocks monster movement
+Get whether the obstacle blocks monster movement.
 * `ObstacleComponent:getBlockParty()`  
-Get whether the obstacle blocks party movement
+Get whether the obstacle blocks party movement.
 * `ObstacleComponent:getHitEffect()`  
-Get particle effect to play when obstacle is hit
+Get particle effect to play when obstacle is hit.
 * `ObstacleComponent:getHitSound()`  
-Get sound to play when obstacle is hit
+Get sound to play when obstacle is hit.
 * `ObstacleComponent:getRepelProjectiles()`  
-Get whether impacted projectiles should be pushed out of obstacle’s square
+Get whether impacted projectiles should be pushed out of obstacle's square.
 * `ObstacleComponent:setBlockItems(boolean)`  
-Set whether items can be dropped to obstacle’s square
+Set whether items can be dropped to obstacle's square.
 * `ObstacleComponent:setBlockMonsters(boolean)`  
-Set whether the obstacle blocks monster movement
+Set whether the obstacle blocks monster movement.
 * `ObstacleComponent:setBlockParty(boolean)`  
-Set whether the obstacle blocks party movement
+Set whether the obstacle blocks party movement.
 * `ObstacleComponent:setHitEffect(string)`  
-Set particle effect to play when obstacle is hit
+Set particle effect to play when obstacle is hit.
 * `ObstacleComponent:setHitSound(string)`  
-Set sound to play when obstacle is hit
+Set sound to play when obstacle is hit.
 * `ObstacleComponent:setRepelProjectiles(boolean)`  
-Set whether impacted projectiles should be pushed out of obstacle’s square
+Set whether impacted projectiles should be pushed out of obstacle's square.
 
 
 # OccluderComponent (Component)
@@ -1612,22 +1612,22 @@ Adds a particle effect to the GameObject. A single GameObject can have multiple 
 * `ParticleComponent:fadeOut(time)`  
 * `ParticleComponent:getDebugDraw()`  
 * `ParticleComponent:getDestroyObject()`  
-Get whether game object should be automatically destroyed when particle system is finished
+Get whether game object should be automatically destroyed when particle system is finished.
 * `ParticleComponent:getDestroySelf()`  
-Get whether particle component should be automatically destroyed when particle system is finished
+Get whether particle component should be automatically destroyed when particle system is finished.
 * `ParticleComponent:getDisableSelf()`  
-Get whether particle component should be automatically disabled when particle system is finished
+Get whether particle component should be automatically disabled when particle system is finished.
 * `ParticleComponent:getEmitterMesh()`  
 * `ParticleComponent:getParticleSystem()`  
 * `ParticleComponent:getSortOffset()`  
 * `ParticleComponent:restart()`  
 * `ParticleComponent:setDebugDraw(boolean)`  
 * `ParticleComponent:setDestroyObject(boolean)`  
-Set whether game object should be automatically destroyed when particle system is finished
+Set whether game object should be automatically destroyed when particle system is finished.
 * `ParticleComponent:setDestroySelf(boolean)`  
-Set whether particle component should be automatically destroyed when particle system is finished
+Set whether particle component should be automatically destroyed when particle system is finished.
 * `ParticleComponent:setDisableSelf(boolean)`  
-Set whether particle component should be automatically disabled when particle system is finished
+Set whether particle component should be automatically disabled when particle system is finished.
 * `ParticleComponent:setEmitterMesh(modelFile)`  
 * `ParticleComponent:setFadeOut(number)`  
 * `ParticleComponent:setParticleSystem(name)`  
@@ -1638,7 +1638,7 @@ Set whether particle component should be automatically disabled when particle sy
 
 # PartyComponent (Component)
 
-The singular party component that holds the four champions. Champion’s position in the party can change when party formation is changed. However champions can be identified with their ordinal number that never changes.
+The singular party component that holds the four champions. Champion's position in the party can change when party formation is changed. However champions can be identified with their ordinal number that never changes.
 
 * `PartyComponent:getChampion(index)`  
 * `PartyComponent:getChampionByOrdinal(ordinal)`  
@@ -1652,7 +1652,7 @@ The singular party component that holds the four champions. Champion’s positio
 * `PartyComponent:knockback(direction)`  
 * `PartyComponent:playScreenEffect(filename)`  
 * `PartyComponent:rest()`  
-* `PartyComponent:shakeCamera(`…, number)
+* `PartyComponent:shakeCamera(..., number)`
 * `PartyComponent:swapChampions(i, j)`  
 * `PartyComponent:wakeUp(restInterrupted)`  
 * `PartyComponent.onCastSpell(self, champion, spell)`  
@@ -1695,7 +1695,7 @@ Implements pit mechanics for an object. Non-flying monsters, items and party fal
 
 # PoisonedMonsterComponent (Component)
 
-Implements the poisoned condition for monsters. A monster with the poisoned condition is dealt ongoing poisoned damage until the effect’s duration ends or the monster dies.
+Implements the poisoned condition for monsters. A monster with the poisoned condition is dealt ongoing poisoned damage until the effect's duration ends or the monster dies.
 
 * `PoisonedMonsterComponent:getCausedByChampion()`  
 * `PoisonedMonsterComponent:setCausedByChampion(number)`  
@@ -1703,7 +1703,7 @@ Implements the poisoned condition for monsters. A monster with the poisoned cond
 
 # PortalComponent (Component)
 
-* `.onArrival(self)`  
+* `PortalComponent.onArrival(self)`  
 
 
 # ProjectileColliderComponent (Component)
@@ -1711,11 +1711,11 @@ Implements the poisoned condition for monsters. A monster with the poisoned cond
 Defines the collision box for projectile-object collisions. Walls, doors, monsters and the party are implicitly projectile colliders and do not need ProjectileCollider components.
 
 * `ProjectileColliderComponent:getCollisionGroup()`  
-Get collision group for filtering unwanted collisions (default 1)
+Get collision group for filtering unwanted collisions. (default: 1)
 * `ProjectileColliderComponent:getDebugDraw()`  
 * `ProjectileColliderComponent:getSize()`  
 * `ProjectileColliderComponent:setCollisionGroup(number)`  
-Set collision group for filtering unwanted collisions (default 1)
+Set collision group for filtering unwanted collisions. (default: 1)
 * `ProjectileColliderComponent:setDebugDraw(boolean)`  
 * `ProjectileColliderComponent:setSize(size)`  
 
@@ -1726,12 +1726,12 @@ Causes the object to fly towards its facing direction. When the projectile hits 
 
 * `ProjectileComponent:getAngularVelocity()`  
 * `ProjectileComponent:getAttackPower()`  
-Get piggy back data for projectile attacks and spells
+Get piggy back data for projectile attacks and spells.
 * `ProjectileComponent:getCastByChampion()`  
 * `ProjectileComponent:getCollisionMask()`  
-Get collision mask for filtering unwanted collisions (default 1)
+Get collision mask for filtering unwanted collisions. (default: 1)
 * `ProjectileComponent:getDestroyOnImpact()`  
-Get destroy game object on impact
+Get destroy game object on impact.
 * `ProjectileComponent:getFallingVelocity()`  
 * `ProjectileComponent:getGravity()`  
 * `ProjectileComponent:getHitEffect()`  
@@ -1741,12 +1741,12 @@ Get destroy game object on impact
 * `ProjectileComponent:pushForward()`  
 * `ProjectileComponent:setAngularVelocity(number)`  
 * `ProjectileComponent:setAttackPower(number)`  
-Set piggy back data for projectile attacks and spells
+Set piggy back data for projectile attacks and spells.
 * `ProjectileComponent:setCastByChampion(boolean)`  
 * `ProjectileComponent:setCollisionMask(number)`  
-Set collision mask for filtering unwanted collisions (default 1)
+Set collision mask for filtering unwanted collisions. (default: 1)
 * `ProjectileComponent:setDestroyOnImpact(boolean)`  
-Set destroy game object on impact
+Set destroy game object on impact.
 * `ProjectileComponent:setFallingVelocity(number)`  
 * `ProjectileComponent:setGravity(number)`  
 * `ProjectileComponent:setHitEffect(string)`  
@@ -1792,17 +1792,17 @@ Implements custom floor trigger for pushable blocks.
 
 # RangedAttackComponent (ItemActionComponent)
 
-Implements missile attack action for items. Missile attacks require ammo that must be held in champion’s other hand.
+Implements missile attack action for items. Missile attacks require ammo that must be held in champion's other hand.
 
 * `RangedAttackComponent:getAmmo()`  
 * `RangedAttackComponent:getAttackPower()`  
 * `RangedAttackComponent:getAttackSound()`  
 * `RangedAttackComponent:getBaseDamageStat()`  
-Get base statistic used for computing damage modifier (default “dexterity”)
+Get base statistic used for computing damage modifier. (default: `"dexterity"`)
 * `RangedAttackComponent:getDamageType()`  
-Get damage type of the attack: “physical” (default), “cold”, “fire”, “poison” or “shock”
+Get damage type of the attack: `"physical"` (default), `"cold"`, `"fire"`, `"poison"` or `"shock"`
 * `RangedAttackComponent:getProjectileItem()`  
-Get (optional) projectile item type that ammo is converted to when shot
+Get (optional) projectile item type that ammo is converted to when shot.
 * `RangedAttackComponent:getRequiredLevel()`  
 * `RangedAttackComponent:getSkill()`  
 * `RangedAttackComponent:getSwipe()`  
@@ -1810,11 +1810,11 @@ Get (optional) projectile item type that ammo is converted to when shot
 * `RangedAttackComponent:setAttackPower(number)`  
 * `RangedAttackComponent:setAttackSound(string)`  
 * `RangedAttackComponent:setBaseDamageStat(string)`  
-Set base statistic used for computing damage modifier (default “dexterity”)
+Set base statistic used for computing damage modifier. (default: `"dexterity"`)
 * `RangedAttackComponent:setDamageType(string)`  
-Set damage type of the attack: “physical” (default), “cold”, “fire”, “poison” or “shock”
+Set damage type of the attack: `"physical"` (default), `"cold"`, `"fire"`, `"poison"` or `"shock"`
 * `RangedAttackComponent:setProjectileItem(string)`  
-Set (optional) projectile item type that ammo is converted to when shot
+Set (optional) projectile item type that ammo is converted to when shot.
 * `RangedAttackComponent:setRequiredLevel(number)`  
 * `RangedAttackComponent:setSkill(string)`  
 * `RangedAttackComponent:setSwipe(string)`  
@@ -1853,27 +1853,27 @@ Custom Lua script component. The script code may be embedded inside the componen
 
 # ScrollItemComponent (Component)
 
-Displays a piece of text or an image in item’s tooltip.
+Displays a piece of text or an image in item's tooltip.
 
 * `ScrollItemComponent:getScrollImage()`  
-Get image shown when the scroll is examined
+Get image shown when the scroll is examined.
 * `ScrollItemComponent:getScrollText()`  
-Get text shown when the scroll is examined
+Get text shown when the scroll is examined.
 * `ScrollItemComponent:getTextAlignment()`  
-Get text alignment, “center” or “left”
+Get text alignment, `"center"` or `"left"`
 * `ScrollItemComponent:setScrollImage(string)`  
-Set image shown when the scroll is examined
+Set image shown when the scroll is examined.
 * `ScrollItemComponent:setScrollText(string)`  
-Set text shown when the scroll is examined
+Set text shown when the scroll is examined.
 * `ScrollItemComponent:setTextAlignment(string)`  
-Set text alignment, “center” or “left”
+Set text alignment, `"center"` or `"left"`
 
 
 # SecretComponent (Component)
 
-Implements secret mechanics for an object. When the secret component is activated, it playes the secret found sound and increments the “secrets_found” statistics. Each secret can be triggered only once.
+Implements secret mechanics for an object. When the secret component is activated, it playes the secret found sound and increments the `"secrets_found"` statistics. Each secret can be triggered only once.
 
-* `:activate()`  
+* `SecretComponent:activate()`  
 
 
 # SkeletonArcherBrainComponent (BrainComponent)
@@ -1927,7 +1927,7 @@ Implements AI for Slimes.
 
 # SocketComponent (Component)
 
-An attachment point for items. Wall hooks, sconces, statue’s hand could be sockets. A socket can hold a single item.
+An attachment point for items. Wall hooks, sconces, statue's hand could be sockets. A socket can hold a single item.
 
 * `SocketComponent:addItem(item)`  
 * `SocketComponent:count()`  
@@ -1959,7 +1959,7 @@ Dynamic sound source. A single GameObject can have multiple Sound components.
 
 # SpawnerComponent (Component)
 
-A Spawner dynamically spawns a new object when it’s activate method is called. After spawning an object the spawner goes into cooldown. After the cooldown time has elapsed, the spawner can be activated again.
+A Spawner dynamically spawns a new object when it's activate method is called. After spawning an object the spawner goes into cooldown. After the cooldown time has elapsed, the spawner can be activated again.
 
 * `SpawnerComponent:activate()`  
 * `SpawnerComponent:getCooldown()`  
@@ -1975,7 +1975,7 @@ A Spawner dynamically spawns a new object when it’s activate method is called.
 
 # SpellScrollItemComponent (Component)
 
-Displays the gesture and information about a spell in item’s tooltip.
+Displays the gesture and information about a spell in item's tooltip.
 
 * `SpellScrollItemComponent:getSpell()`  
 * `SpellScrollItemComponent:setSpell(string)`  
@@ -2005,7 +2005,8 @@ Transports the party and thrown items to another location in the game world. The
 A support for placing items. Altars, alcoves and chests are typically surfaces.
 
 * `SurfaceComponent:addItem(item)`  
-* `SurfaceComponent:contents()`  Returns an iterator function of iterate index and object (like ipairs).  Each object on the surface will be returned.  NOTE:  You must use the "go" reference to access the components (i.e.  ent.go.surface)
+* `SurfaceComponent:contents()`  
+Returns an iterator function of iterate index and object (like `ipairs`).  Each object on the surface will be returned.  NOTE: You must use the `go` property to access the components (i.e. `entity.go.surface`)
 * `SurfaceComponent:count()`  
 * `SurfaceComponent:getDebugDraw()`  
 * `SurfaceComponent:getSize()`  
@@ -2056,14 +2057,14 @@ Implements throw attack action for items. When thrown, a Projectile component is
 * `ThrowAttackComponent:getAttackPower()`  
 * `ThrowAttackComponent:getAttackSound()`  
 * `ThrowAttackComponent:getBaseDamageStat()`  
-Get base statistic used for computing damage modifier (default “strength”)
+Get base statistic used for computing damage modifier. (default: `"strength"`)
 * `ThrowAttackComponent:getRequiredLevel()`  
 * `ThrowAttackComponent:getSkill()`  
 * `ThrowAttackComponent:getSwipe()`  
 * `ThrowAttackComponent:setAttackPower(number)`  
 * `ThrowAttackComponent:setAttackSound(string)`  
 * `ThrowAttackComponent:setBaseDamageStat(string)`  
-Set base statistic used for computing damage modifier (default “strength”)
+Set base statistic used for computing damage modifier. (default: `"strength"`)
 * `ThrowAttackComponent:setRequiredLevel(number)`  
 * `ThrowAttackComponent:setSkill(string)`  
 * `ThrowAttackComponent:setSwipe(string)`  
@@ -2075,41 +2076,41 @@ Set base statistic used for computing damage modifier (default “strength”)
 A TileDamager damages party, monsters and obstacles in the same square when activated. TileDamagers can be one shot or cause damage as long as the target stays in the same space.
 
 * `TileDamagerComponent:getAttackPower()`  
-Get strength of the attack
+Get strength of the attack.
 * `TileDamagerComponent:getCameraShake()`  
-Get whether camera should be shaked when party is hit
+Get whether camera should be shaked when party is hit.
 * `TileDamagerComponent:getCastByChampion()`  
-Get champion ordinal if the spell was cast by a champion
+Get champion ordinal if the spell was cast by a champion.
 * `TileDamagerComponent:getDamageFlags()`  
-Get special damage flags
+Get special damage flags.
 * `TileDamagerComponent:getDamageType()`  
-Get damage type of the attack: “physical”, “fire”, “cold”, “shock”, or “poison”
+Get damage type of the attack: `"physical"`, `"fire"`, `"cold"`, `"shock"`, or `"poison"`
 * `TileDamagerComponent:getDestroyObject()`  
-Get whether the game object with burst spell component should be destroyed when component is triggered
+Get whether the game object with burst spell component should be destroyed when component is triggered.
 * `TileDamagerComponent:getRepeatCount()`  
 * `TileDamagerComponent:getRepeatDelay()`  
 * `TileDamagerComponent:getScreenEffect()`  
-Get name of the on-screen particle effect to play when party is hit
+Get name of the on-screen particle effect to play when party is hit.
 * `TileDamagerComponent:getSound()`  
-Get name of the sound effect to play
+Get name of the sound effect to play.
 * `TileDamagerComponent:setAttackPower(number)`  
-Set strength of the attack
+Set strength of the attack.
 * `TileDamagerComponent:setCameraShake(boolean)`  
-Set whether camera should be shaked when party is hit
+Set whether camera should be shaked when party is hit.
 * `TileDamagerComponent:setCastByChampion(number)`  
-Set champion ordinal if the spell was cast by a champion
+Set champion ordinal if the spell was cast by a champion.
 * `TileDamagerComponent:setDamageFlags(number)`  
-Set special damage flags
+Set special damage flags.
 * `TileDamagerComponent:setDamageType(string)`  
-Set damage type of the attack: “physical”, “fire”, “cold”, “shock”, or “poison”
+Set damage type of the attack: `"physical"`, `"fire"`, `"cold"`, `"shock"`, or `"poison"`
 * `TileDamagerComponent:setDestroyObject(number)`  
-Set whether the game object with burst spell component should be destroyed when component is triggered
+Set whether the game object with burst spell component should be destroyed when component is triggered.
 * `TileDamagerComponent:setRepeatCount(number)`  
 * `TileDamagerComponent:setRepeatDelay(number)`  
 * `TileDamagerComponent:setScreenEffect(string)`  
-Set name of the on-screen particle effect to play when party is hit
+Set name of the on-screen particle effect to play when party is hit.
 * `TileDamagerComponent:setSound()`  
-Set name of the sound effect to play
+Set name of the sound effect to play.
 * `TileDamagerComponent.onHitChampion(self, champion)`  
 * `TileDamagerComponent.onHitMonster(self, monster)`  
 * `TileDamagerComponent.onHitObstacle(self, obstacle)`  
@@ -2138,13 +2139,13 @@ Timer component triggers its onActivate hook periodically. The timer inverval or
 Implements the animation and behavior of tiny critters such as beach crabs.
 
 * `TinyCritterControllerComponent:getSpeed()`  
-Get speed
+Get speed.
 * `TinyCritterControllerComponent:getStrafing()`  
-Get strafing (true or false)
+Get strafing (**true** or **false**)
 * `TinyCritterControllerComponent:setSpeed(number)`  
-Set speed
+Set speed.
 * `TinyCritterControllerComponent:setStrafing(boolean)`  
-Set strafing (true or false)
+Set strafing (**true** or **false**)
 
 
 # ToadBrainComponent (BrainComponent)
@@ -2165,9 +2166,9 @@ Controller for torch holders. Requires Socket, Light, Sound and Particle compone
 Makes an item a torch that burns until it runs out of fuel.
 
 * `TorchItemComponent:getFuel()`  
-Get fuel for torches and other light sources
+Get fuel for torches and other light sources.
 * `TorchItemComponent:setFuel(number)`  
-Set fuel for torches and other light sources
+Set fuel for torches and other light sources.
 
 
 # TricksterBrainComponent (BrainComponent)
@@ -2214,14 +2215,14 @@ Makes an item Usable by right-clicking on it.
 Get nutrition value, i.e. how much food is restored when item is consumed (range 0-1000)
 * `UsableItemComponent:getRequirements()`  
 * `UsableItemComponent:getSound()`  
-Get sound to play when item is consumed
+Get sound to play when item is consumed.
 * `UsableItemComponent:setCanBeUsedByDeadChampion(boolean)`  
 * `UsableItemComponent:setEmptyItem(string)`  
 * `UsableItemComponent:setNutritionValue(number)`  
 Set nutrition value, i.e. how much food is restored when item is consumed (range 0-1000)
 * `UsableItemComponent:setRequirements(table)`  
 * `UsableItemComponent:setSound(string)`  
-Set sound to play when item is consumed
+Set sound to play when item is consumed.
 * `UsableItemComponent.onUseItem(self, champion)`  
 
 
@@ -2244,7 +2245,7 @@ Displays a piece of text in the center of the screen when the object is clicked 
 
 # WallTriggerComponent (Component)
 
-A wall trigger is activated when a projectile hits a wall in the wall trigger’s square. The wall needs to have same facing as the wall trigger. When activated the wall trigger fires its onActivate hooks and connectors.
+A wall trigger is activated when a projectile hits a wall in the wall trigger's square. The wall needs to have same facing as the wall trigger. When activated the wall trigger fires its onActivate hooks and connectors.
 
 * `WallTriggerComponent:getEntityType()`  
 * `WallTriggerComponent:setEntityType(string)`  
