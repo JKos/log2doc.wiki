@@ -1,1697 +1,2298 @@
-### Component
+# Index
+
+* [`Component`](#component)
+* [`AmmoItemComponent`](#ammoitemcomponent-component)
+* [`AnimationComponent`](#animationcomponent-component)
+* [`BeaconFurnaceControllerComponent`](#beaconfurnacecontrollercomponent-component)
+* [`BlastComponent`](#blastcomponent-component)
+* [`BlindedMonsterComponent`](#blindedmonstercomponent-component)
+* [`BombItemComponent`](#bombitemcomponent-component)
+* [`BossFightComponent`](#bossfightcomponent-component)
+* [`BrainComponent`](#braincomponent-component)
+* [`BurningMonsterComponent`](#burningmonstercomponent-component)
+* [`ButtonComponent`](#buttoncomponent-component)
+* [`CameraComponent`](#cameracomponent-component)
+* [`CastSpellComponent`](#castspellcomponent-itemactioncomponent)
+* [`ChestComponent`](#chestcomponent-component)
+* [`ClickableComponent`](#clickablecomponent-component)
+* [`CloudSpellComponent`](#cloudspellcomponent-component)
+* [`ContainerItemComponent`](#containeritemcomponent-component)
+* [`ControllerComponent`](#controllercomponent-component)
+* [`CounterComponent`](#countercomponent-component)
+* [`CrabBrainComponent`](#crabbraincomponent-braincomponent)
+* [`CraftPotionComponent`](#craftpotioncomponent-component)
+* [`CrowControllerComponent`](#crowcontrollercomponent-component)
+* [`CrowernAttackComponent`](#crowernattackcomponent-component)
+* [`CrystalComponent`](#crystalcomponent-component)
+* [`CrystalShardItemComponent`](#crystalsharditemcomponent-component)
+* [`DiggingToolComponent`](#diggingtoolcomponent-component)
+* [`DoorComponent`](#doorcomponent-component)
+* [`DynamicObstacleComponent`](#dynamicobstaclecomponent-component)
+* [`EarthquakeComponent`](#earthquakecomponent-component)
+* [`EntangledMonsterComponent`](#entangledmonstercomponent-component)
+* [`EquipmentItemComponent`](#equipmentitemcomponent-component)
+* [`ExitComponent`](#exitcomponent-component)
+* [`EyctopusBrainComponent`](#eyctopusbraincomponent-braincomponent)
+* [`FireElementalBrainComponent`](#fireelementalbraincomponent-braincomponent)
+* [`FirearmAttackComponent`](#firearmattackcomponent-itemactioncomponent)
+* [`FloorTriggerComponent`](#floortriggercomponent-component)
+* [`FogParamsComponent`](#fogparamscomponent-component)
+* [`FogParticlesComponent`](#fogparticlescomponent-component)
+* [`ForceFieldComponent`](#forcefieldcomponent-component)
+* [`FrozenMonsterComponent`](#frozenmonstercomponent-component)
+* [`GoromorgBrainComponent`](#goromorgbraincomponent-braincomponent)
+* [`GoromorgShieldComponent`](#goromorgshieldcomponent-component)
+* [`GravityComponent`](#gravitycomponent-component)
+* [`HealthComponent`](#healthcomponent-component)
+* [`HeightmapComponent`](#heightmapcomponent-component)
+* [`HerderBigBrainComponent`](#herderbigbraincomponent-braincomponent)
+* [`HerderSmallBrainComponent`](#herdersmallbraincomponent-braincomponent)
+* [`IceGuardianBrainComponent`](#iceguardianbraincomponent-braincomponent)
+* [`IceLizardBrainComponent`](#icelizardbraincomponent-braincomponent)
+* [`IceShardsComponent`](#iceshardscomponent-component)
+* [`ItemActionComponent`](#itemactioncomponent-component)
+* [`ItemComponent`](#itemcomponent-component)
+* [`ItemConstrainBoxComponent`](#itemconstrainboxcomponent-component)
+* [`LadderComponent`](#laddercomponent-component)
+* [`LensFlareComponent`](#lensflarecomponent-component)
+* [`LeverComponent`](#levercomponent-component)
+* [`LightComponent`](#lightcomponent-component)
+* [`LindwormBrainComponent`](#lindwormbraincomponent-braincomponent)
+* [`LindwormChargeComponent`](#lindwormchargecomponent-component)
+* [`LindwormFlyComponent`](#lindwormflycomponent-component)
+* [`LockComponent`](#lockcomponent-component)
+* [`MagmaGolemBrainComponent`](#magmagolembraincomponent-braincomponent)
+* [`MapGraphicsComponent`](#mapgraphicscomponent-component)
+* [`MapMarkerComponent`](#mapmarkercomponent-component)
+* [`MeleeAttackComponent`](#meleeattackcomponent-itemactioncomponent)
+* [`MeleeBrainComponent`](#meleebraincomponent-braincomponent)
+* [`MimicCameraAnimationComponent`](#mimiccameraanimationcomponent-component)
+* [`ModelComponent`](#modelcomponent-component)
+* [`MonsterActionComponent`](#monsteractioncomponent-component)
+* [`MonsterAttackComponent`](#monsterattackcomponent-monsteractioncomponent)
+* [`MonsterChangeAltitudeComponent`](#monsterchangealtitudecomponent-component)
+* [`MonsterChargeComponent`](#monsterchargecomponent-component)
+* [`MonsterComponent`](#monstercomponent-component)
+* [`MonsterDropItemComponent`](#monsterdropitemcomponent-component)
+* [`MonsterGroupComponent`](#monstergroupcomponent-component)
+* [`MonsterJumpComponent`](#monsterjumpcomponent-component)
+* [`MonsterKnockbackComponent`](#monsterknockbackcomponent-component)
+* [`MonsterLightCullerComponent`](#monsterlightcullercomponent-component)
+* [`MonsterMoveAttackComponent`](#monstermoveattackcomponent-component)
+* [`MonsterMoveComponent`](#monstermovecomponent-component)
+* [`MonsterOperateDeviceComponent`](#monsteroperatedevicecomponent-component)
+* [`MonsterPickUpItemComponent`](#monsterpickupitemcomponent-component)
+* [`MonsterStealWeaponComponent`](#monsterstealweaponcomponent-component)
+* [`MonsterTurnComponent`](#monsterturncomponent-component)
+* [`MonsterWarpComponent`](#monsterwarpcomponent-component)
+* [`MosquitoSwarmBrainComponent`](#mosquitoswarmbraincomponent-braincomponent)
+* [`NullComponent`](#nullcomponent-component)
+* [`ObstacleComponent`](#obstaclecomponent-component)
+* [`OccluderComponent`](#occludercomponent-component)
+* [`OgreBrainComponent`](#ogrebraincomponent-braincomponent)
+* [`ParticleComponent`](#particlecomponent-component)
+* [`PartyComponent`](#partycomponent-component)
+* [`PitComponent`](#pitcomponent-component)
+* [`PlatformComponent`](#platformcomponent-component)
+* [`PoisonCloudAttackComponent`](#poisoncloudattackcomponent-component)
+* [`PoisonedMonsterComponent`](#poisonedmonstercomponent-component)
+* [`PortalComponent`](#portalcomponent-component)
+* [`ProjectileColliderComponent`](#projectilecollidercomponent-component)
+* [`ProjectileComponent`](#projectilecomponent-component)
+* [`ProjectileImpactComponent`](#projectileimpactcomponent-component)
+* [`PullChainComponent`](#pullchaincomponent-component)
+* [`PushableBlockComponent`](#pushableblockcomponent-component)
+* [`PushableBlockFloorComponent`](#pushableblockfloorcomponent-component)
+* [`RangedAttackComponent`](#rangedattackcomponent-itemactioncomponent)
+* [`RangedBrainComponent`](#rangedbraincomponent-braincomponent)
+* [`RatlingBossBrainComponent`](#ratlingbossbraincomponent-braincomponent)
+* [`ReloadFirearmComponent`](#reloadfirearmcomponent-component)
+* [`RopeToolComponent`](#ropetoolcomponent-component)
+* [`RunePanelComponent`](#runepanelcomponent-component)
+* [`ScriptComponent`](#scriptcomponent-component)
+* [`ScriptControllerComponent`](#scriptcontrollercomponent-component)
+* [`ScrollItemComponent`](#scrollitemcomponent-component)
+* [`SecretComponent`](#secretcomponent-component)
+* [`SkeletonArcherBrainComponent`](#skeletonarcherbraincomponent-braincomponent)
+* [`SkeletonCommanderBrainComponent`](#skeletoncommanderbraincomponent-braincomponent)
+* [`SkyComponent`](#skycomponent-component)
+* [`SleepingMonsterComponent`](#sleepingmonstercomponent-component)
+* [`SlimeBrainComponent`](#slimebraincomponent-braincomponent)
+* [`SmallFishControllerComponent`](#smallfishcontrollercomponent-component)
+* [`SocketComponent`](#socketcomponent-component)
+* [`SoundComponent`](#soundcomponent-component)
+* [`SpawnerComponent`](#spawnercomponent-component)
+* [`SpellScrollItemComponent`](#spellscrollitemcomponent-component)
+* [`StairsComponent`](#stairscomponent-component)
+* [`StatisticsComponent`](#statisticscomponent-component)
+* [`StonePhilosopherControllerComponent`](#stonephilosophercontrollercomponent-component)
+* [`StunnedMonsterComponent`](#stunnedmonstercomponent-component)
+* [`SurfaceComponent`](#surfacecomponent-component)
+* [`SwarmBrainComponent`](#swarmbraincomponent-braincomponent)
+* [`TeleporterComponent`](#teleportercomponent-component)
+* [`TentacleBrainComponent`](#tentaclebraincomponent-braincomponent)
+* [`TentacleHideComponent`](#tentaclehidecomponent-component)
+* [`ThornWallComponent`](#thornwallcomponent-component)
+* [`ThrowAttackComponent`](#throwattackcomponent-itemactioncomponent)
+* [`TileDamagerComponent`](#tiledamagercomponent-component)
+* [`TimerComponent`](#timercomponent-component)
+* [`TinyCritterControllerComponent`](#tinycrittercontrollercomponent-component)
+* [`ToadBrainComponent`](#toadbraincomponent-braincomponent)
+* [`TorchHolderControllerComponent`](#torchholdercontrollercomponent-component)
+* [`TorchItemComponent`](#torchitemcomponent-component)
+* [`TricksterBrainComponent`](#tricksterbraincomponent-braincomponent)
+* [`TurtleBrainComponent`](#turtlebraincomponent-braincomponent)
+* [`TwigrootBrainComponent`](#twigrootbraincomponent-braincomponent)
+* [`UggardianBrainComponent`](#uggardianbraincomponent-braincomponent)
+* [`UggardianFlamesComponent`](#uggardianflamescomponent-component)
+* [`UsableItemComponent`](#usableitemcomponent-component)
+* [`ViperRootBrainComponent`](#viperrootbraincomponent-braincomponent)
+* [`WallTextComponent`](#walltextcomponent-component)
+* [`WallTriggerComponent`](#walltriggercomponent-component)
+* [`WargBrainComponent`](#wargbraincomponent-braincomponent)
+* [`WaterSurfaceComponent`](#watersurfacecomponent-component)
+* [`WaterSurfaceMeshComponent`](#watersurfacemeshcomponent-component)
+* [`WizardBrainComponent`](#wizardbraincomponent-braincomponent)
+* [`XeloroidBrainComponent`](#xeloroidbraincomponent-braincomponent)
+* [`ZarchtonBrainComponent`](#zarchtonbraincomponent-braincomponent)
+
+
+# Component
 
 Base-class for all Components. A Component always belongs to one and only one GameObject. Components can be enabled and disabled. A disabled component usually acts as it would not exist in the game.
-* **:addConnector(event, target, action)** 	
-* **:disable()** 	
-* **:enable()** 	
-* **:getConnector(i)** 	
-* **:getConnectorCount()** 	
-* **:getOffset()** 	
-* **:isEnabled()** 	
-* **:removeConnector(event, target, action)** 	
-* **:setOffset(offset)** 	
-* **:setRotationAngles(x, y, z)** 	
-* **.onInit(self)** 
 
-### AmmoItemComponent (Component)
+* `Component:addConnector(event, target, action)`  
+* `Component:disable()`  
+* `Component:enable()`  
+* `Component:getConnector(i)`  
+* `Component:getConnectorCount()`  
+* `Component:getOffset()`  
+* `Component:isEnabled()`  
+* `Component:removeConnector(event, target, action)`  
+* `Component:setOffset(offset)`  
+* `Component:setRotationAngles(x, y, z)`  
+* `Component.onInit(self)`  
+
+
+# AmmoItemComponent (Component)
 
 Makes an item ammo for missile or firearm attack. The ammo types must match in the Ammo component and the attack component.
 
-* **:getAmmoType()** 	Get ammunition type which must match with weapon’s ammo type
-* **:getAttackPower()** 	Get damage bonus to weapon’s base damage
-* **:setAmmoType(string)** 	Set ammunition type which must match with weapon’s ammo type
-* **:setAttackPower(number)** 	Set damage bonus to weapon’s base damage
+* `AmmoItemComponent:getAmmoType()`  
+Get ammunition type which must match with weapon’s ammo type
+* `AmmoItemComponent:getAttackPower()`  
+Get damage bonus to weapon’s base damage
+* `AmmoItemComponent:setAmmoType(string)`  
+Set ammunition type which must match with weapon’s ammo type
+* `AmmoItemComponent:setAttackPower(number)`  
+Set damage bonus to weapon’s base damage
 
-### AnimationComponent (Component)
+
+# AnimationComponent (Component)
 
 Adds animations to the 3D model attached to the same GameObject. The GameObject must have a Model component.
 
-* **:crossfade(name**, length) 	
-* **:getCurrentLevelOnly()** 	Get whether animation component is updated only when party is on the same level
-* **:getLoop()** 	Get looping for initial animation
-* **:getMaxUpdateDistance()** 	Get max update distance in squares
-* **:getPlayOnInit()** 	Get name of the initial animation to be played when the object is spawned
-* **:play(name)** 	
-* **:sample()** 	
-* **:setCurrentLevelOnly(boolean)** 	Set whether animation component is updated only when party is on the same level
-* **:setLoop(boolean)** 	Set looping for initial animation
-* **:setMaxUpdateDistance(number)** 	Set max update distance in squares
-* **:setPlayOnInit(string)** 	Set name of the initial animation to be played when the object is spawned
-* **:stop()** 	
-* **.onAnimationEvent(self, event)** 	
+* `AnimationComponent:crossfade(name`, length)
+* `AnimationComponent:getCurrentLevelOnly()`  
+Get whether animation component is updated only when party is on the same level
+* `AnimationComponent:getLoop()`  
+Get looping for initial animation
+* `AnimationComponent:getMaxUpdateDistance()`  
+Get max update distance in squares
+* `AnimationComponent:getPlayOnInit()`  
+Get name of the initial animation to be played when the object is spawned
+* `AnimationComponent:play(name)`  
+* `AnimationComponent:sample()`  
+* `AnimationComponent:setCurrentLevelOnly(boolean)`  
+Set whether animation component is updated only when party is on the same level
+* `AnimationComponent:setLoop(boolean)`  
+Set looping for initial animation
+* `AnimationComponent:setMaxUpdateDistance(number)`  
+Set max update distance in squares
+* `AnimationComponent:setPlayOnInit(string)`  
+Set name of the initial animation to be played when the object is spawned
+* `AnimationComponent:stop()`  
+* `AnimationComponent.onAnimationEvent(self, event)`  
 
-### BeaconFurnaceControllerComponent (Component)
+
+# BeaconFurnaceControllerComponent (Component)
 
 Implements the behavior of altars in Elemental Shrines. The name of the class is weird because of historical reasons.
-* **:getElement()** 	
-* **:setElement(string)** 	
 
-### BlastComponent (Component)
+* `BeaconFurnaceControllerComponent:getElement()`  
+* `BeaconFurnaceControllerComponent:setElement(string)`  
+
+
+# BlastComponent (Component)
 
 Spawns objects in 2 square radius area. Used to implement Magma Golem’s flame wave attack.
-* **:getDelay()** 	
-* **:getEffect()** 	
-* **:setDelay(number)** 	
-* **:setEffect(string)** 	
 
-### BlindedMonsterComponent (Component)
+* `BlastComponent:getDelay()`  
+* `BlastComponent:getEffect()`  
+* `BlastComponent:setDelay(number)`  
+* `BlastComponent:setEffect(string)`  
 
-### BombItemComponent (Component)
+
+# BlindedMonsterComponent (Component)
+
+
+# BombItemComponent (Component)
 
 Makes a thrown item explode when it hits something.
-* **:getBombPower()** 	
-* **:getBombType()** 	
-* **:setBombPower(number)** 	
-* **:setBombType(string)** 	
 
-### BossFightComponent (Component)
+* `BombItemComponent:getBombPower()`  
+* `BombItemComponent:getBombType()`  
+* `BombItemComponent:setBombPower(number)`  
+* `BombItemComponent:setBombType(string)`  
+
+
+# BossFightComponent (Component)
 
 Implements boss fights. When activated, bossfight music starts and a progress bar is displayed at the top of the screen. The boss fight ends automatically when all monsters taking part in it are destroyed or it can be manually deactivated.
-* **:activate()** 	
-* **:addMonster(monster)** 	
-* **:deactivate()** 	
-* **:getAchievement()** 	
-* **:getAutoDeactivate()** 	
-* **:getBossName()** 	
-* **:getMusic()** 	
-* **:recomputeTotal()** 	
-* **:removeMonster(monster)** 	
-* **:setAchievement(string)** 	
-* **:setAutoDeactivate(boolean)** 	
-* **:setBossName(string)** 	
-* **:setMusic(string)** 	
 
-### BrainComponent (Component)
+* `BossFightComponent:activate()`  
+* `BossFightComponent:addMonster(monster)`  
+* `BossFightComponent:deactivate()`  
+* `BossFightComponent:getAchievement()`  
+* `BossFightComponent:getAutoDeactivate()`  
+* `BossFightComponent:getBossName()`  
+* `BossFightComponent:getMusic()`  
+* `BossFightComponent:recomputeTotal()`  
+* `BossFightComponent:removeMonster(monster)`  
+* `BossFightComponent:setAchievement(string)`  
+* `BossFightComponent:setAutoDeactivate(boolean)`  
+* `BossFightComponent:setBossName(string)`  
+* `BossFightComponent:setMusic(string)`  
+
+
+# BrainComponent (Component)
 
 Base-class for all monster brains. You can either use one of the built in brains (e.g. TurleBrain) or implement a custom onThink hook. When the monster is ready to perform a new action, the brain’s onThink hook is called. The brain should respond by calling monster component’s performAction() method with a valid action name. The brain class itself contains many higher level behaviors such as fleeing and pursuit which can be used in place of performAction() to delegate decision making. If the brain can not decide what to do, Brain:wait() should be called. This will put the monster’s brain to sleep for a short time (typically 0.1s) to prevent extensive CPU usage.
-#### Properties
 
-* blockedLeft
-* blockedRight
-* blockedBack
-* blockedFront
-* seesParty
-* partyDiagonal
-* partyAdjacent
-* partyRight
-* partyLeft
-* partyStraightBehind
-* partyStraightAhead
-* partyBehind
-* partyAhead
-* partyOnLevel
-* partyLastSeen
-* partyDistY
-* partyDistX
-* partyY
-* partyX
+## Properties
 
-#### Methods
+* `BrainComponent.blockedLeft`  
+* `BrainComponent.blockedRight`  
+* `BrainComponent.blockedBack`  
+* `BrainComponent.blockedFront`  
+* `BrainComponent.seesParty`  
+* `BrainComponent.partyDiagonal`  
+* `BrainComponent.partyAdjacent`  
+* `BrainComponent.partyRight`  
+* `BrainComponent.partyLeft`  
+* `BrainComponent.partyStraightBehind`  
+* `BrainComponent.partyStraightAhead`  
+* `BrainComponent.partyBehind`  
+* `BrainComponent.partyAhead`  
+* `BrainComponent.partyOnLevel`  
+* `BrainComponent.partyLastSeen`  
+* `BrainComponent.partyDistY`  
+* `BrainComponent.partyDistX`  
+* `BrainComponent.partyY`  
+* `BrainComponent.partyX`  
 
-* **:alert()** 	
-* **:carrying(string)** 	
-* **:changeAltitude()** 	
-* **:charge()** 	
-* **:circleStrafeHesitate()** 	
-* **:circleStrafeStall()** 	
-* **:dropItem(string)** 	
-* **:dropItemOn(string, string)**	
-* **:flee()** 	
-* **:follow()** 	
-* **:getAllAroundSight()** 	Get whether the monster can see in any direction
-* **:getMorale()** 	Get morale rating in range 0-100 (0 = coward, 100 = fearless)
-* **:getSeeInvisible()** 	Get whether the monster can sense invisible things (such as invisible party members)
-* **:getSight()** 	Get maximum sight range in squares
-* **:goTo(string)** 	
-* **:here(string)** 	
-* **:isSafeTile(x, y)** 	
-* **:meleeAttack()** 	
-* **:moveBackward()** 	
-* **:moveForward()** 	
-* **:moveTowardsParty()** 	
-* **:openLockWith(string, string)** 	
-* **:operate(string)** 	
-* **:performAction(**…) 	
-* **:pickUpItem(string, boolean)** 	
-* **:pursuit()** 	
-* **:rangedAttack()** 	
-* **:seek(number)** 	
-* **:setAllAroundSight(boolean)** 	Set whether the monster can see in any direction
-* **:setMorale(number)** 	Set morale rating in range 0-100 (0 = coward, 100 = fearless)
-* **:setSeeInvisible(boolean)** 	Set whether the monster can sense invisible things (such as invisible party members)
-* **:setSight(number)** 	Set maximum sight range in squares
-* **:startFleeing()** 	
-* **:startGuarding()** 	
-* **:stepTowards(string, number)** 	
-* **:stopFleeing()** 	
-* **:stopGuarding()** 	
-* **:strafeLeft()** 	
-* **:strafeRight()** 	
-* **:turnAround()** 	
-* **:turnAroundAttack()** 	
-* **:turnAttack()** 	
-* **:turnAttackLeft()** 	
-* **:turnAttackRight()** 	
-* **:turnLeft()** 	
-* **:turnRight()** 	
-* **:turnTowardsDirection()** 	
-* **:turnTowardsParty()** 	
-* **:turnTowardsTarget()** 	
-* **:wait()** 	
-* **:wander()** 	
-* **:wanderIfPartyNotDetected()** 	
-* **.onThink(self)** 	
-* **.onBloodied(self)** 	
+## Methods
 
-### BurningMonsterComponent (Component)
+* `BrainComponent:alert()`  
+* `BrainComponent:carrying(string)`  
+* `BrainComponent:changeAltitude()`  
+* `BrainComponent:charge()`  
+* `BrainComponent:circleStrafeHesitate()`  
+* `BrainComponent:circleStrafeStall()`  
+* `BrainComponent:dropItem(string)`  
+* `BrainComponent:dropItemOn(string, string)`  
+* `BrainComponent:flee()`  
+* `BrainComponent:follow()`  
+* `BrainComponent:getAllAroundSight()`  
+Get whether the monster can see in any direction
+* `BrainComponent:getMorale()`  
+Get morale rating in range 0-100 (0 = coward, 100 = fearless)
+* `BrainComponent:getSeeInvisible()`  
+Get whether the monster can sense invisible things (such as invisible party members)
+* `BrainComponent:getSight()`  
+Get maximum sight range in squares
+* `BrainComponent:goTo(string)`  
+* `BrainComponent:here(string)`  
+* `BrainComponent:isSafeTile(x, y)`  
+* `BrainComponent:meleeAttack()`  
+* `BrainComponent:moveBackward()`  
+* `BrainComponent:moveForward()`  
+* `BrainComponent:moveTowardsParty()`  
+* `BrainComponent:openLockWith(string, string)`  
+* `BrainComponent:operate(string)`  
+* `BrainComponent:performAction(`…)
+* `BrainComponent:pickUpItem(string, boolean)`  
+* `BrainComponent:pursuit()`  
+* `BrainComponent:rangedAttack()`  
+* `BrainComponent:seek(number)`  
+* `BrainComponent:setAllAroundSight(boolean)`  
+Set whether the monster can see in any direction
+* `BrainComponent:setMorale(number)`  
+Set morale rating in range 0-100 (0 = coward, 100 = fearless)
+* `BrainComponent:setSeeInvisible(boolean)`  
+Set whether the monster can sense invisible things (such as invisible party members)
+* `BrainComponent:setSight(number)`  
+Set maximum sight range in squares
+* `BrainComponent:startFleeing()`  
+* `BrainComponent:startGuarding()`  
+* `BrainComponent:stepTowards(string, number)`  
+* `BrainComponent:stopFleeing()`  
+* `BrainComponent:stopGuarding()`  
+* `BrainComponent:strafeLeft()`  
+* `BrainComponent:strafeRight()`  
+* `BrainComponent:turnAround()`  
+* `BrainComponent:turnAroundAttack()`  
+* `BrainComponent:turnAttack()`  
+* `BrainComponent:turnAttackLeft()`  
+* `BrainComponent:turnAttackRight()`  
+* `BrainComponent:turnLeft()`  
+* `BrainComponent:turnRight()`  
+* `BrainComponent:turnTowardsDirection()`  
+* `BrainComponent:turnTowardsParty()`  
+* `BrainComponent:turnTowardsTarget()`  
+* `BrainComponent:wait()`  
+* `BrainComponent:wander()`  
+* `BrainComponent:wanderIfPartyNotDetected()`  
+* `BrainComponent.onThink(self)`  
+* `BrainComponent.onBloodied(self)`  
+
+
+# BurningMonsterComponent (Component)
 
 Implements the burning condition for monsters. A monster with the burning condition is dealt ongoing fire damage until the effect’s duration ends or the monster dies.
-* **:getCausedByChampion()** 	
-* **:setCausedByChampion(number)** 	
 
-### ButtonComponent (Component)
+* `BurningMonsterComponent:getCausedByChampion()`  
+* `BurningMonsterComponent:setCausedByChampion(number)`  
+
+
+# ButtonComponent (Component)
 
 Implements wall button mechanics for an object. Requires Clickable and Animation component. When the object is clicked, the button component plays a sound, tells the animation component to play “press” animation clip and triggers its onActivate hook and connectors.
-* **:getDisableSelf()** 	
-* **:getSound()** 	
-* **:setDisableSelf(boolean)** 	
-* **:setSound(string)** 	
-* **.onActivate(self)** 	
 
-### CameraComponent (Component)
+* `ButtonComponent:getDisableSelf()`  
+* `ButtonComponent:getSound()`  
+* `ButtonComponent:setDisableSelf(boolean)`  
+* `ButtonComponent:setSound(string)`  
+* `ButtonComponent.onActivate(self)`  
+
+
+# CameraComponent (Component)
 
 Custom camera component for rendering from arbitrary view point.
-* **.onUpdate(self)** 	
+
+* `CameraComponent.onUpdate(self)`  
+
 
 CameraShakeComponent (Component)
 
-### CastSpellComponent (ItemActionComponent)
+
+# CastSpellComponent (ItemActionComponent)
 
 Implements cast spell actions for spell wands. When used, a spell stored in the wand is cast. Optionally the wand may have limited number of charges.
-* **:deplete()** 	
-* **:getCharges()** 	
-* **:getEmptyGfxIndex()** 	
-* **:getEmptyItem()** 	
-* **:getFullGfxIndex()** 	
-* **:getMaxCharges()** 	
-* **:getPower()** 	
-* **:getRequiredLevel()** 	
-* **:getSkill()** 	
-* **:getSpell()** 	
-* **:recharge()** 	
-* **:setCharges(number)** 	
-* **:setEmptyGfxIndex(number)** 	
-* **:setEmptyItem(string)** 	
-* **:setFullGfxIndex(number)** 	
-* **:setMaxCharges(number)** 	
-* **:setPower(number)** 	
-* **:setRequiredLevel(number)** 	
-* **:setSkill(string)** 	
-* **:setSpell(string)** 	
 
-### ChestComponent (Component)
+* `CastSpellComponent:deplete()`  
+* `CastSpellComponent:getCharges()`  
+* `CastSpellComponent:getEmptyGfxIndex()`  
+* `CastSpellComponent:getEmptyItem()`  
+* `CastSpellComponent:getFullGfxIndex()`  
+* `CastSpellComponent:getMaxCharges()`  
+* `CastSpellComponent:getPower()`  
+* `CastSpellComponent:getRequiredLevel()`  
+* `CastSpellComponent:getSkill()`  
+* `CastSpellComponent:getSpell()`  
+* `CastSpellComponent:recharge()`  
+* `CastSpellComponent:setCharges(number)`  
+* `CastSpellComponent:setEmptyGfxIndex(number)`  
+* `CastSpellComponent:setEmptyItem(string)`  
+* `CastSpellComponent:setFullGfxIndex(number)`  
+* `CastSpellComponent:setMaxCharges(number)`  
+* `CastSpellComponent:setPower(number)`  
+* `CastSpellComponent:setRequiredLevel(number)`  
+* `CastSpellComponent:setSkill(string)`  
+* `CastSpellComponent:setSpell(string)`  
+
+
+# ChestComponent (Component)
 
 Implements the chest opening and closing animations. A chest be optionally locked and it could be mimic.
-* **:getLocked()** 	
-* **:getMimic()** 	
-* **:setLocked(locked)** 	
-* **:setMimic(boolean)** 	
 
-### ClickableComponent (Component)
+* `ChestComponent:getLocked()`  
+* `ChestComponent:getMimic()`  
+* `ChestComponent:setLocked(locked)`  
+* `ChestComponent:setMimic(boolean)`  
+
+
+# ClickableComponent (Component)
 
 Defines the click box of an object. onClick hook is called when the player clicks on the object. A GameObject can have any number of Clickables.
-* **:getDebugDraw()** 	
-* **:getFrontFacing()** 	Get whether the party needs to face the clickable to use it (default false)
-* **:getMaxDistance()** 	Get maximum distance in squares (default 0)
-* **:getSize()** 	
-* **:setDebugDraw(boolean)** 	
-* **:setFrontFacing(boolean)** 	Set whether the party needs to face the clickable to use it (default false)
-* **:setMaxDistance(number)** 	Set maximum distance in squares (default 0)
-* **:setSize(size)** 	
-* **.onClick(self)** 	
 
-### CloudSpellComponent (Component)
+* `ClickableComponent:getDebugDraw()`  
+* `ClickableComponent:getFrontFacing()`  
+Get whether the party needs to face the clickable to use it (default false)
+* `ClickableComponent:getMaxDistance()`  
+Get maximum distance in squares (default 0)
+* `ClickableComponent:getSize()`  
+* `ClickableComponent:setDebugDraw(boolean)`  
+* `ClickableComponent:setFrontFacing(boolean)`  
+Set whether the party needs to face the clickable to use it (default false)
+* `ClickableComponent:setMaxDistance(number)`  
+Set maximum distance in squares (default 0)
+* `ClickableComponent:setSize(size)`  
+* `ClickableComponent.onClick(self)`  
+
+
+# CloudSpellComponent (Component)
 
 A CloudSpell deals ongoing damage to party, monsters and obtacles in the same square. The component is automatically destroyed when its duration runs out.
-* **:getAttackPower()** 	
-* **:getCastByChampion()** 	
-* **:getDamageInterval()** 	
-* **:getDamageType()** 	
-* **:getDuration()** 	
-* **:getSound()** 	
-* **:setAttackPower(number)** 	
-* **:setCastByChampion(number)** 	
-* **:setDamageInterval(number)** 	
-* **:setDamageType(string)** 	
-* **:setDuration(time)** 	
-* **:setSound(string)** 	
 
-	
+* `CloudSpellComponent:getAttackPower()`  
+* `CloudSpellComponent:getCastByChampion()`  
+* `CloudSpellComponent:getDamageInterval()`  
+* `CloudSpellComponent:getDamageType()`  
+* `CloudSpellComponent:getDuration()`  
+* `CloudSpellComponent:getSound()`  
+* `CloudSpellComponent:setAttackPower(number)`  
+* `CloudSpellComponent:setCastByChampion(number)`  
+* `CloudSpellComponent:setDamageInterval(number)`  
+* `CloudSpellComponent:setDamageType(string)`  
+* `CloudSpellComponent:setDuration(time)`  
+* `CloudSpellComponent:setSound(string)`  
 
-### ContainerItemComponent (Component)
+
+# ContainerItemComponent (Component)
 
 Makes an item a container for other items.
-* **:addItem(item)** 	
-* **:getCapacity()** 	
-* **:getContainerType()** 	
-* **:getItem(slot)** 	
-* **:getItemCount()** 	
-* **:insertItem(slot, item)** 	
-* **:removeItem(item)** 	
-* **:removeItemFromSlot(slot)** 	
-* **:setContainerType(string)** 	
-* **.onInsertItem(self, item, slot)** 	
-* **.onRemoveItem(self, item, slot)** 	
 
-### ControllerComponent (Component)
+* `ContainerItemComponent:addItem(item)`  
+* `ContainerItemComponent:getCapacity()`  
+* `ContainerItemComponent:getContainerType()`  
+* `ContainerItemComponent:getItem(slot)`  
+* `ContainerItemComponent:getItemCount()`  
+* `ContainerItemComponent:insertItem(slot, item)`  
+* `ContainerItemComponent:removeItem(item)`  
+* `ContainerItemComponent:removeItemFromSlot(slot)`  
+* `ContainerItemComponent:setContainerType(string)`  
+* `ContainerItemComponent.onInsertItem(self, item, slot)`  
+* `ContainerItemComponent.onRemoveItem(self, item, slot)`  
+
+
+# ControllerComponent (Component)
 
 Generic controller component which can be used to implement custom activate/deactivate/toggle, open/close, increment/decrement or start/stop semantics for an object. For example, if you add onActivate and onDeactivate hooks to the Controller, the controller can act as target for activate and deactivate events in the Dungeon Editor.
-* **:activate()** 	
-* **:close()** 	
-* **:deactivate()** 	
-* **:decrement()** 	
-* **:getInitialState()** 	
-* **:increment()** 	
-* **:open()** 	
-* **:pause()** 	
-* **:reset()** 	
-* **:setInitialState(string)** 	
-* **:start()** 	
-* **:stop()** 	
-* **:toggle()** 	
-* **.onInitialActivate(self)** 	
-* **.onInitialDeactivate(self)** 	
-* **.onInitialOpen(self)** 	
-* **.onInitialClose(self)** 	
-* **.onActivate(self)** 	
-* **.onDeactivate(self)** 	
-* **.onToggle(self)** 	
-* **.onOpen(self)** 	
-* **.onClose(self)** 	
-* **.onIncrement(self)** 	
-* **.onDecrement(self)** 	
-* **.onStart(self)** 	
-* **.onStop(self)** 	
-* **.onPause(self)** 	
 
-### CounterComponent (Component)
+* `ControllerComponent:activate()`  
+* `ControllerComponent:close()`  
+* `ControllerComponent:deactivate()`  
+* `ControllerComponent:decrement()`  
+* `ControllerComponent:getInitialState()`  
+* `ControllerComponent:increment()`  
+* `ControllerComponent:open()`  
+* `ControllerComponent:pause()`  
+* `ControllerComponent:reset()`  
+* `ControllerComponent:setInitialState(string)`  
+* `ControllerComponent:start()`  
+* `ControllerComponent:stop()`  
+* `ControllerComponent:toggle()`  
+* `ControllerComponent.onInitialActivate(self)`  
+* `ControllerComponent.onInitialDeactivate(self)`  
+* `ControllerComponent.onInitialOpen(self)`  
+* `ControllerComponent.onInitialClose(self)`  
+* `ControllerComponent.onActivate(self)`  
+* `ControllerComponent.onDeactivate(self)`  
+* `ControllerComponent.onToggle(self)`  
+* `ControllerComponent.onOpen(self)`  
+* `ControllerComponent.onClose(self)`  
+* `ControllerComponent.onIncrement(self)`  
+* `ControllerComponent.onDecrement(self)`  
+* `ControllerComponent.onStart(self)`  
+* `ControllerComponent.onStop(self)`  
+* `ControllerComponent.onPause(self)`  
+
+
+# CounterComponent (Component)
 
 Counters start with an initial value and count down when activated. When counter’s value reaches zero, it calls its onActivate hook and triggers onActivate connectors.
-* **:decrement()** 	
-* **:getValue()** 	
-* **:increment()** 	
-* **:reset()** 	
-* **:setInitialValue(number)** 	
-* **:setValue(value)** 	
-* **.onActivate(self)** 	
-* **.onDeactivate(self)** 	
 
-### CrabBrainComponent (BrainComponent)
+* `CounterComponent:decrement()`  
+* `CounterComponent:getValue()`  
+* `CounterComponent:increment()`  
+* `CounterComponent:reset()`  
+* `CounterComponent:setInitialValue(number)`  
+* `CounterComponent:setValue(value)`  
+* `CounterComponent.onActivate(self)`  
+* `CounterComponent.onDeactivate(self)`  
+
+
+# CrabBrainComponent (BrainComponent)
 
 Implements AI for Cave Crabs.
 
-### CraftPotionComponent (Component)
 
-### CrowControllerComponent (Component)
+# CraftPotionComponent (Component)
 
-### CrowernAttackComponent (Component)
 
-### CrystalComponent (Component)
+# CrowControllerComponent (Component)
+
+
+# CrowernAttackComponent (Component)
+
+
+# CrystalComponent (Component)
 
 Implements the animation and behavior of healing crystals.
-* **:activate()** 	
-* **:deactivate()** 	
-* **:getCooldown()** 	
-* **:setCooldown(number)** 	
 
-### CrystalShardItemComponent (Component)
+* `CrystalComponent:activate()`  
+* `CrystalComponent:deactivate()`  
+* `CrystalComponent:getCooldown()`  
+* `CrystalComponent:setCooldown(number)`  
 
-### DiggingToolComponent (Component)
 
-### DoorComponent (Component)
+# CrystalShardItemComponent (Component)
+
+
+# DiggingToolComponent (Component)
+
+
+# DoorComponent (Component)
 
 Door component blocks movement and projectiles from passing between two adjacent squares. Requires a Model component with a node named “gate”. The gate node is animated when the door is opened and closed. Doors can either open vertically (single doors) or horizontally (double doors).
-* **:close()** 	
-* **:getCloseAcceleration()** 	
-* **:getCloseSound()** 	
-* **:getCloseVelocity()** 	
-* **:getDoorState()** 	
-* **:getDoubleDoor()** 	
-* **:getHitSound()** 	Get sound to play when the door is hit
-* **:getKillPillars()** 	
-* **:getLockSound()** 	
-* **:getMaxHeight()** 	
-* **:getOpenSound()** 	
-* **:getOpenVelocity()** 	
-* **:getOpeningDirection()** 	
-* **:getPullChain()** 	
-* **:getPullchainObject()** 	Get custom pullchain object
-* **:getSecretDoor()** 	Get secret doors are not visible on the map
-* **:getSparse()** 	
-* **:isClosed()** 	
-* **:isClosing()** 	
-* **:isOpen()** 	
-* **:isOpening()** 	
-* **:isPassable()** 	
-* **:open()** 	
-* **:setCloseAcceleration(number)** 	
-* **:setCloseSound(string)** 	
-* **:setCloseVelocity(number)** 	
-* **:setDoorState(state)** 	
-* **:setDoubleDoor(boolean)** 	
-* **:setHitSound(string)** 	Set sound to play when the door is hit
-* **:setKillPillars(boolean)** 	
-* **:setLockSound(string)** 	
-* **:setMaxHeight(number)** 	
-* **:setOpenSound(string)** 	
-* **:setOpenVelocity(number)** 	
-* **:setOpeningDirection(string)** 	
-* **:setPullChain(enable)** 	
-* **:setPullchainObject(string)** 	Set custom pullchain object
-* **:setSecretDoor(boolean)** 	Set secret doors are not visible on the map
-* **:setSparse(boolean)** 	
-* **:toggle()** 	
-* **.onOpen(self)** 	
-* **.onClose(self)** 	
-* **.onAttackedByChampion(self, champion, weapon, attack, slot)** 	
+
+* `DoorComponent:close()`  
+* `DoorComponent:getCloseAcceleration()`  
+* `DoorComponent:getCloseSound()`  
+* `DoorComponent:getCloseVelocity()`  
+* `DoorComponent:getDoorState()`  
+* `DoorComponent:getDoubleDoor()`  
+* `DoorComponent:getHitSound()`  
+Get sound to play when the door is hit
+* `DoorComponent:getKillPillars()`  
+* `DoorComponent:getLockSound()`  
+* `DoorComponent:getMaxHeight()`  
+* `DoorComponent:getOpenSound()`  
+* `DoorComponent:getOpenVelocity()`  
+* `DoorComponent:getOpeningDirection()`  
+* `DoorComponent:getPullChain()`  
+* `DoorComponent:getPullchainObject()`  
+Get custom pullchain object
+* `DoorComponent:getSecretDoor()`  
+Get secret doors are not visible on the map
+* `DoorComponent:getSparse()`  
+* `DoorComponent:isClosed()`  
+* `DoorComponent:isClosing()`  
+* `DoorComponent:isOpen()`  
+* `DoorComponent:isOpening()`  
+* `DoorComponent:isPassable()`  
+* `DoorComponent:open()`  
+* `DoorComponent:setCloseAcceleration(number)`  
+* `DoorComponent:setCloseSound(string)`  
+* `DoorComponent:setCloseVelocity(number)`  
+* `DoorComponent:setDoorState(state)`  
+* `DoorComponent:setDoubleDoor(boolean)`  
+* `DoorComponent:setHitSound(string)`  
+Set sound to play when the door is hit
+* `DoorComponent:setKillPillars(boolean)`  
+* `DoorComponent:setLockSound(string)`  
+* `DoorComponent:setMaxHeight(number)`  
+* `DoorComponent:setOpenSound(string)`  
+* `DoorComponent:setOpenVelocity(number)`  
+* `DoorComponent:setOpeningDirection(string)`  
+* `DoorComponent:setPullChain(enable)`  
+* `DoorComponent:setPullchainObject(string)`  
+Set custom pullchain object
+* `DoorComponent:setSecretDoor(boolean)`  
+Set secret doors are not visible on the map
+* `DoorComponent:setSparse(boolean)`  
+* `DoorComponent:toggle()`  
+* `DoorComponent.onOpen(self)`  
+* `DoorComponent.onClose(self)`  
+* `DoorComponent.onAttackedByChampion(self, champion, weapon, attack, slot)`  
 
 
-### DynamicObstacleComponent (Component)
+# DynamicObstacleComponent (Component)
 
-### EarthquakeComponent (Component)
 
-### EntangledMonsterComponent (Component)
+# EarthquakeComponent (Component)
 
-### EquipmentItemComponent (Component)
+
+# EntangledMonsterComponent (Component)
+
+
+# EquipmentItemComponent (Component)
 
 Implemented various modifiers to stats of an Champion when the item is equipped. The traits of an item define where the item can be equipped.
-* **:getAccuracy()** 	Get accuracy modifier
-* **:getCooldownRate()** 	Get cooldown rate modifier
-* **:getCriticalChance()** 	Get critical chance modifier
-* **:getDamage()** 	
-* **:getDexterity()** 	Get dexterity modifier
-* **:getEnergy()** 	Get energy modifier
-* **:getEnergyRegenerationRate()** 	Get energy regeneration rate modifier
-* **:getEvasion()** 	Get evasion modifier
-* **:getExpRate()** 	Get experience rate modifier
-* **:getFoodRate()** 	Get food consumption rate modifier
-* **:getHealth()** 	Get health modifier
-* **:getHealthRegenerationRate()** 	Get health regeneration rate modifier
-* **:getProtection()** 	Get protection modifier
-* **:getResistCold()** 	Get cold resistance modifier
-* **:getResistFire()** 	Get fire resistance modifier
-* **:getResistPoison()** 	Get poison resistance modifier
-* **:getResistShock()** 	Get shock resistance modifier
-* **:getSlot()** 	
-* **:getStrength()** 	Get strength modifier
-* **:getVitality()** 	Get vitality modifier
-* **:getWillpower()** 	Get willpower modifier
-* **:setAccuracy(number)** 	Set accuracy modifier
-* **:setCooldownRate(number)** 	Set cooldown rate modifier
-* **:setCriticalChance(number)** 	Set critical chance modifier
-* **:setDamage(number)** 	
-* **:setDexterity(number)** 	Set dexterity modifier
-* **:setEnergy(number)** 	Set energy modifier
-* **:setEnergyRegenerationRate(number)** 	Set energy regeneration rate modifier
-* **:setEvasion(number)** 	Set evasion modifier
-* **:setExpRate(number)** 	Set experience rate modifier
-* **:setFoodRate(number)** 	Set food consumption rate modifier
-* **:setHealth(number)** 	Set health modifier
-* **:setHealthRegenerationRate(number)** 	Set health regeneration rate modifier
-* **:setProtection(number)** 	Set protection modifier
-* **:setResistCold(number)** 	Set cold resistance modifier
-* **:setResistFire(number)** 	Set fire resistance modifier
-* **:setResistPoison(number)** 	Set poison resistance modifier
-* **:setResistShock(number)** 	Set shock resistance modifier
-* **:setSlot(number)** 	
-* **:setStrength(number)** 	Set strength modifier
-* **:setVitality(number)** 	Set vitality modifier
-* **:setWillpower(number)** 	Set willpower modifier
-* **.onRecomputeStats(self, champion)** 	
-* **.onComputeAccuracy(self, champion, weapon, attack, attackType)** 	
-* **.onComputeCritChance(self, champion, weapon, attack, attackType)** 	
 
-### ExitComponent (Component)
+* `EquipmentItemComponent:getAccuracy()`  
+Get accuracy modifier
+* `EquipmentItemComponent:getCooldownRate()`  
+Get cooldown rate modifier
+* `EquipmentItemComponent:getCriticalChance()`  
+Get critical chance modifier
+* `EquipmentItemComponent:getDamage()`  
+* `EquipmentItemComponent:getDexterity()`  
+Get dexterity modifier
+* `EquipmentItemComponent:getEnergy()`  
+Get energy modifier
+* `EquipmentItemComponent:getEnergyRegenerationRate()`  
+Get energy regeneration rate modifier
+* `EquipmentItemComponent:getEvasion()`  
+Get evasion modifier
+* `EquipmentItemComponent:getExpRate()`  
+Get experience rate modifier
+* `EquipmentItemComponent:getFoodRate()`  
+Get food consumption rate modifier
+* `EquipmentItemComponent:getHealth()`  
+Get health modifier
+* `EquipmentItemComponent:getHealthRegenerationRate()`  
+Get health regeneration rate modifier
+* `EquipmentItemComponent:getProtection()`  
+Get protection modifier
+* `EquipmentItemComponent:getResistCold()`  
+Get cold resistance modifier
+* `EquipmentItemComponent:getResistFire()`  
+Get fire resistance modifier
+* `EquipmentItemComponent:getResistPoison()`  
+Get poison resistance modifier
+* `EquipmentItemComponent:getResistShock()`  
+Get shock resistance modifier
+* `EquipmentItemComponent:getSlot()`  
+* `EquipmentItemComponent:getStrength()`  
+Get strength modifier
+* `EquipmentItemComponent:getVitality()`  
+Get vitality modifier
+* `EquipmentItemComponent:getWillpower()`  
+Get willpower modifier
+* `EquipmentItemComponent:setAccuracy(number)`  
+Set accuracy modifier
+* `EquipmentItemComponent:setCooldownRate(number)`  
+Set cooldown rate modifier
+* `EquipmentItemComponent:setCriticalChance(number)`  
+Set critical chance modifier
+* `EquipmentItemComponent:setDamage(number)`  
+* `EquipmentItemComponent:setDexterity(number)`  
+Set dexterity modifier
+* `EquipmentItemComponent:setEnergy(number)`  
+Set energy modifier
+* `EquipmentItemComponent:setEnergyRegenerationRate(number)`  
+Set energy regeneration rate modifier
+* `EquipmentItemComponent:setEvasion(number)`  
+Set evasion modifier
+* `EquipmentItemComponent:setExpRate(number)`  
+Set experience rate modifier
+* `EquipmentItemComponent:setFoodRate(number)`  
+Set food consumption rate modifier
+* `EquipmentItemComponent:setHealth(number)`  
+Set health modifier
+* `EquipmentItemComponent:setHealthRegenerationRate(number)`  
+Set health regeneration rate modifier
+* `EquipmentItemComponent:setProtection(number)`  
+Set protection modifier
+* `EquipmentItemComponent:setResistCold(number)`  
+Set cold resistance modifier
+* `EquipmentItemComponent:setResistFire(number)`  
+Set fire resistance modifier
+* `EquipmentItemComponent:setResistPoison(number)`  
+Set poison resistance modifier
+* `EquipmentItemComponent:setResistShock(number)`  
+Set shock resistance modifier
+* `EquipmentItemComponent:setSlot(number)`  
+* `EquipmentItemComponent:setStrength(number)`  
+Set strength modifier
+* `EquipmentItemComponent:setVitality(number)`  
+Set vitality modifier
+* `EquipmentItemComponent:setWillpower(number)`  
+Set willpower modifier
+* `EquipmentItemComponent.onRecomputeStats(self, champion)`  
+* `EquipmentItemComponent.onComputeAccuracy(self, champion, weapon, attack, attackType)`  
+* `EquipmentItemComponent.onComputeCritChance(self, champion, weapon, attack, attackType)`  
 
-### EyctopusBrainComponent (BrainComponent)
+
+# ExitComponent (Component)
+
+
+# EyctopusBrainComponent (BrainComponent)
 
 Implements AI for Eyctopuses.
 
-### FireElementalBrainComponent (BrainComponent)
+
+# FireElementalBrainComponent (BrainComponent)
 
 Implements AI for Fire Elementals.
 
-### FirearmAttackComponent (ItemActionComponent)
+
+# FirearmAttackComponent (ItemActionComponent)
 
 Implements firearm attacks. Firearm attacks need ammo.
-* **:getAccuracy()** 	Get optional accuracy bonus
-* **:getAmmo()** 	Get type of ammo needed to fire the weapon (optional)
-* **:getAttackPower()** 	Get attack power of the attack
-* **:getAttackSound()** 	Get name of the sound effect to play (default is “swipe”)
-* **:getBaseDamageStat()** 	Get base statistic used for computing damage modifier (default none)
-* **:getClipSize()** 	Get (optional) clip size for revolver like weapons
-* **:getDamageType()** 	Get damage type of the attack: “physical” (default), “cold”, “fire”, “poison” or “shock”
-* **:getLoadedCount()** 	Get (optional) how much ammo is currently loaded in the revolver
-* **:getPierce()** 	Get how many points of armor is bypassed by the attack
-* **:getRange()** 	Get range in squares
-* **:getRequiredLevel()** 	
-* **:getSkill()** 	
-* **:setAccuracy(number)** 	Set optional accuracy bonus
-* **:setAmmo(string)** 	Set type of ammo needed to fire the weapon (optional)
-* **:setAttackPower(number)** 	Set attack power of the attack
-* **:setAttackSound(string)** 	Set name of the sound effect to play (default is “swipe”)
-* **:setBaseDamageStat(number)** 	Set base statistic used for computing damage modifier (default none)
-* **:setClipSize(number)** 	Set (optional) clip size for revolver like weapons
-* **:setDamageType(string)** 	Set damage type of the attack: “physical” (default), “cold”, “fire”, “poison” or “shock”
-* **:setLoadedCount(number)** 	Set (optional) how much ammo is currently loaded in the revolver
-* **:setPierce(number)** 	Set how many points of armor is bypassed by the attack
-* **:setRange(number)** 	Set range in squares
-* **:setRequiredLevel(number)** 	
-* **:setSkill(string)** 	
-* **.onBackfire(self, champion)** 	
-* **.onPostAttack(self, champion, slot)** 	
 
-### FloorTriggerComponent (Component)
+* `FirearmAttackComponent:getAccuracy()`  
+Get optional accuracy bonus
+* `FirearmAttackComponent:getAmmo()`  
+Get type of ammo needed to fire the weapon (optional)
+* `FirearmAttackComponent:getAttackPower()`  
+Get attack power of the attack
+* `FirearmAttackComponent:getAttackSound()`  
+Get name of the sound effect to play (default is “swipe”)
+* `FirearmAttackComponent:getBaseDamageStat()`  
+Get base statistic used for computing damage modifier (default none)
+* `FirearmAttackComponent:getClipSize()`  
+Get (optional) clip size for revolver like weapons
+* `FirearmAttackComponent:getDamageType()`  
+Get damage type of the attack: “physical” (default), “cold”, “fire”, “poison” or “shock”
+* `FirearmAttackComponent:getLoadedCount()`  
+Get (optional) how much ammo is currently loaded in the revolver
+* `FirearmAttackComponent:getPierce()`  
+Get how many points of armor is bypassed by the attack
+* `FirearmAttackComponent:getRange()`  
+Get range in squares
+* `FirearmAttackComponent:getRequiredLevel()`  
+* `FirearmAttackComponent:getSkill()`  
+* `FirearmAttackComponent:setAccuracy(number)`  
+Set optional accuracy bonus
+* `FirearmAttackComponent:setAmmo(string)`  
+Set type of ammo needed to fire the weapon (optional)
+* `FirearmAttackComponent:setAttackPower(number)`  
+Set attack power of the attack
+* `FirearmAttackComponent:setAttackSound(string)`  
+Set name of the sound effect to play (default is “swipe”)
+* `FirearmAttackComponent:setBaseDamageStat(number)`  
+Set base statistic used for computing damage modifier (default none)
+* `FirearmAttackComponent:setClipSize(number)`  
+Set (optional) clip size for revolver like weapons
+* `FirearmAttackComponent:setDamageType(string)`  
+Set damage type of the attack: “physical” (default), “cold”, “fire”, “poison” or “shock”
+* `FirearmAttackComponent:setLoadedCount(number)`  
+Set (optional) how much ammo is currently loaded in the revolver
+* `FirearmAttackComponent:setPierce(number)`  
+Set how many points of armor is bypassed by the attack
+* `FirearmAttackComponent:setRange(number)`  
+Set range in squares
+* `FirearmAttackComponent:setRequiredLevel(number)`  
+* `FirearmAttackComponent:setSkill(string)`  
+* `FirearmAttackComponent.onBackfire(self, champion)`  
+* `FirearmAttackComponent.onPostAttack(self, champion, slot)`  
+
+
+# FloorTriggerComponent (Component)
 
 A floor trigger reacts to objects placed into trigger’s square. A floor trigger can be in two states: activated and deactivated. When an object is placed on a deactivated trigger, it changes to activated state and fires its onActivate hooks and connectors. Similarly when an object is removed from the square of an activated trigger, the trigger changes into deactivated state and fires its onDeactivate hooks and connectors.
-* **:getActivateSound()** 	
-* **:getDeactivateSound()** 	
-* **:getDisableSelf()** 	
-* **:getPressurePlate()** 	Get whether the floor trigger is part of an actual pressure plate device (camera is tilted down when standing on pressure plates, etc.)
-* **:getTriggeredByDigging()** 	
-* **:getTriggeredByEntityType()** 	
-* **:getTriggeredByItem()** 	
-* **:getTriggeredByMonster()** 	
-* **:getTriggeredByParty()** 	
-* **:getTriggeredByPushableBlock()** 	
-* **:isActivated()** 	
-* **:isDeactivated()** 	
-* **:setActivateSound(string)** 	
-* **:setDeactivateSound(string)** 	
-* **:setDisableSelf(boolean)** 	
-* **:setPressurePlate(boolean)** 	Set whether the floor trigger is part of an actual pressure plate device (camera is tilted down when standing on pressure plates, etc.)
-* **:setTriggeredByDigging(boolean)** 	
-* **:setTriggeredByEntityType(string)** 	
-* **:setTriggeredByItem(boolean)** 	
-* **:setTriggeredByMonster(boolean)** 	
-* **:setTriggeredByParty(boolean)** 	
-* **:setTriggeredByPushableBlock(boolean)** 	
-* **.onActivate(self)** 	
-* **.onDeactivate(self)** 	
-* **.onToggle(self)** 	
 
-### FogParamsComponent (Component)
+* `FloorTriggerComponent:getActivateSound()`  
+* `FloorTriggerComponent:getDeactivateSound()`  
+* `FloorTriggerComponent:getDisableSelf()`  
+* `FloorTriggerComponent:getPressurePlate()`  
+Get whether the floor trigger is part of an actual pressure plate device (camera is tilted down when standing on pressure plates, etc.)
+* `FloorTriggerComponent:getTriggeredByDigging()`  
+* `FloorTriggerComponent:getTriggeredByEntityType()`  
+* `FloorTriggerComponent:getTriggeredByItem()`  
+* `FloorTriggerComponent:getTriggeredByMonster()`  
+* `FloorTriggerComponent:getTriggeredByParty()`  
+* `FloorTriggerComponent:getTriggeredByPushableBlock()`  
+* `FloorTriggerComponent:isActivated()`  
+* `FloorTriggerComponent:isDeactivated()`  
+* `FloorTriggerComponent:setActivateSound(string)`  
+* `FloorTriggerComponent:setDeactivateSound(string)`  
+* `FloorTriggerComponent:setDisableSelf(boolean)`  
+* `FloorTriggerComponent:setPressurePlate(boolean)`  
+Set whether the floor trigger is part of an actual pressure plate device (camera is tilted down when standing on pressure plates, etc.)
+* `FloorTriggerComponent:setTriggeredByDigging(boolean)`  
+* `FloorTriggerComponent:setTriggeredByEntityType(string)`  
+* `FloorTriggerComponent:setTriggeredByItem(boolean)`  
+* `FloorTriggerComponent:setTriggeredByMonster(boolean)`  
+* `FloorTriggerComponent:setTriggeredByParty(boolean)`  
+* `FloorTriggerComponent:setTriggeredByPushableBlock(boolean)`  
+* `FloorTriggerComponent.onActivate(self)`  
+* `FloorTriggerComponent.onDeactivate(self)`  
+* `FloorTriggerComponent.onToggle(self)`  
+
+
+# FogParamsComponent (Component)
 
 Overrides fog parameters for indoor scenes. This component is used to make the fog green in Herder’s Den level in the main campaign. Only works indoors! The Sky component defines fog parameters for outdoor scenes.
-* **:getFogColor()** 	
-* **:getFogMode()** 	
-* **:getFogRange()** 	
-* **:setFogColor(vec)** 	
-* **:setFogMode(string)** 	
-* **:setFogRange(table)** 	
 
-### FogParticlesComponent (Component)
+* `FogParamsComponent:getFogColor()`  
+* `FogParamsComponent:getFogMode()`  
+* `FogParamsComponent:getFogRange()`  
+* `FogParamsComponent:setFogColor(vec)`  
+* `FogParamsComponent:setFogMode(string)`  
+* `FogParamsComponent:setFogRange(table)`  
+
+
+# FogParticlesComponent (Component)
 
 Adds particle fog effect to the scene. The effect quite heavy on performance so use it wisely.
-* **:getColor**1() 	
-* **:getColor**2() 	
-* **:getColor**3() 	
-* **:getOpacity()** 	
-* **:getParticleSize()** 	
-* **:getTexture()** 	
-* **:setColor**1(vec) 	
-* **:setColor**2(vec) 	
-* **:setColor**3(vec) 	
-* **:setOpacity(number)** 	
-* **:setParticleSize(number)** 	
-* **:setTexture(texture)** 	
 
-### ForceFieldComponent (Component)
-
-### FrozenMonsterComponent (Component)
+* `FogParticlesComponent:getColor1()`  
+* `FogParticlesComponent:getColor2()`  
+* `FogParticlesComponent:getColor3()`  
+* `FogParticlesComponent:getOpacity()`  
+* `FogParticlesComponent:getParticleSize()`  
+* `FogParticlesComponent:getTexture()`  
+* `FogParticlesComponent:setColor1(vec)`  
+* `FogParticlesComponent:setColor2(vec)`  
+* `FogParticlesComponent:setColor3(vec)`  
+* `FogParticlesComponent:setOpacity(number)`  
+* `FogParticlesComponent:setParticleSize(number)`  
+* `FogParticlesComponent:setTexture(texture)`  
 
 
-	
+# ForceFieldComponent (Component)
 
-### GoromorgBrainComponent (BrainComponent)
+
+# FrozenMonsterComponent (Component)
+
+
+# GoromorgBrainComponent (BrainComponent)
 
 Implements AI for Goromorgs.
 
-### GoromorgShieldComponent (Component)
+
+# GoromorgShieldComponent (Component)
 
 Implements the Goromorg shield effect for monsters. The shielded monster is invulnerable to all damage. Instead the damage is directed to the shield. When the shield’s energy is depleted the shield is destroyed.
-* **:getEnergy()** 	
-* **:setEnergy(number)** 	
 
-### GravityComponent (Component)
+* `GoromorgShieldComponent:getEnergy()`  
+* `GoromorgShieldComponent:setEnergy(number)`  
+
+
+# GravityComponent (Component)
 
 Makes the object fall unless it is on ground or supported by a surface or a platform.
-* **:getDestroySelf()** 	Get whether component should be destroyed when it impacts ground
-* **:getFallingSpeed()** 	
-* **:isFalling()** 	
-* **:setDestroySelf(boolean)** 	Set whether component should be destroyed when it impacts ground
-* **:setFallingSpeed(speed)** 	
 
-### HealthComponent (Component)
+* `GravityComponent:getDestroySelf()`  
+Get whether component should be destroyed when it impacts ground
+* `GravityComponent:getFallingSpeed()`  
+* `GravityComponent:isFalling()`  
+* `GravityComponent:setDestroySelf(boolean)`  
+Set whether component should be destroyed when it impacts ground
+* `GravityComponent:setFallingSpeed(speed)`  
+
+
+# HealthComponent (Component)
 
 Makes the object breakable. Typically used with Obstacle component to make breakable obstacles. When the health value reaches zero, the object is destroyed.
-* **:getDieSound()** 	
-* **:getHealth()** 	
-* **:getImmunities()** 	
-* **:getInvulnerable()** 	Get whether the object is invulnerable to all damage
-* **:getSpawnOnDeath()** 	
-* **:setDieSound(string)** 	
-* **:setHealth(number)** 	
-* **:setImmunities(table)** 	
-* **:setInvulnerable(boolean)** 	Set whether the object is invulnerable to all damage
-* **:setSpawnOnDeath(string)** 	
-* **.onDie(self)** 	
 
-### HeightmapComponent (Component)
+* `HealthComponent:getDieSound()`  
+* `HealthComponent:getHealth()`  
+* `HealthComponent:getImmunities()`  
+* `HealthComponent:getInvulnerable()`  
+Get whether the object is invulnerable to all damage
+* `HealthComponent:getSpawnOnDeath()`  
+* `HealthComponent:setDieSound(string)`  
+* `HealthComponent:setHealth(number)`  
+* `HealthComponent:setImmunities(table)`  
+* `HealthComponent:setInvulnerable(boolean)`  
+Set whether the object is invulnerable to all damage
+* `HealthComponent:setSpawnOnDeath(string)`  
+* `HealthComponent.onDie(self)`  
 
-### HerderBigBrainComponent (BrainComponent)
+
+# HeightmapComponent (Component)
+
+
+# HerderBigBrainComponent (BrainComponent)
 
 Implements AI for Big Herders.
 
-### HerderSmallBrainComponent (BrainComponent)
+
+# HerderSmallBrainComponent (BrainComponent)
 
 Implements AI for Small Herders.
 
-### IceGuardianBrainComponent (BrainComponent)
+
+# IceGuardianBrainComponent (BrainComponent)
 
 Implements AI for Ice Guardians.
 
-### IceLizardBrainComponent (BrainComponent)
+
+# IceLizardBrainComponent (BrainComponent)
 
 Implements AI for Ice Lizards.
 
-### IceShardsComponent (Component)
+
+# IceShardsComponent (Component)
 
 Implements the Ice Shards spell.
-* **:getDelay()** 	
-* **:getRange()** 	
-* **:grantTemporaryImmunity(GameObject, number)** 	
-* **:setDelay(number)** 	
-* **:setRange(number)** 	
 
-### ItemActionComponent (Component)
+* `IceShardsComponent:getDelay()`  
+* `IceShardsComponent:getRange()`  
+* `IceShardsComponent:grantTemporaryImmunity(GameObject, number)`  
+* `IceShardsComponent:setDelay(number)`  
+* `IceShardsComponent:setRange(number)`  
+
+
+# ItemActionComponent (Component)
 
 Base-class for item actions (usually attacks). onAttack hook is called when the item’s action is performed by an champion.
-* **:getBuildup()** 	Get power attack buildup time (default 1 second)
-* **:getChainAction()** 	
-* **:getChainActionDelay()** 	
-* **:getCooldown()** 	
-* **:getEnergyCost()** 	
-* **:getGameEffect()** 	
-* **:getNextChainAction()** 	
-* **:getRepeatCount()** 	
-* **:getRepeatDelay()** 	
-* **:getRequirements()** 	Get list of skill requirements, e.g. { “two_handed”, 1, “axes”, 3 }
-* **:getRequirementsText()** 	
-* **:getUiName()** 	Get power attack name
-* **:setBuildup(number)** 	Set power attack buildup time (default 1 second)
-* **:setChainAction(string)** 	
-* **:setChainActionDelay(number)** 	
-* **:setCooldown(number)** 	
-* **:setEnergyCost(number)** 	
-* **:setGameEffect(string)** 	
-* **:setRepeatCount(number)** 	
-* **:setRepeatDelay(number)** 	
-* **:setRequirements(table)** 	Set list of skill requirements, e.g. { “two_handed”, 1, “axes”, 3 }
-* **:setUiName(string)** 	Set power attack name
-* **.onAttack(self, champion, slot, chainIndex)** 	
 
-### ItemComponent (Component)
+* `ItemActionComponent:getBuildup()`  
+Get power attack buildup time (default 1 second)
+* `ItemActionComponent:getChainAction()`  
+* `ItemActionComponent:getChainActionDelay()`  
+* `ItemActionComponent:getCooldown()`  
+* `ItemActionComponent:getEnergyCost()`  
+* `ItemActionComponent:getGameEffect()`  
+* `ItemActionComponent:getNextChainAction()`  
+* `ItemActionComponent:getRepeatCount()`  
+* `ItemActionComponent:getRepeatDelay()`  
+* `ItemActionComponent:getRequirements()`  
+Get list of skill requirements, e.g. { “two_handed”, 1, “axes”, 3 }
+* `ItemActionComponent:getRequirementsText()`  
+* `ItemActionComponent:getUiName()`  
+Get power attack name
+* `ItemActionComponent:setBuildup(number)`  
+Set power attack buildup time (default 1 second)
+* `ItemActionComponent:setChainAction(string)`  
+* `ItemActionComponent:setChainActionDelay(number)`  
+* `ItemActionComponent:setCooldown(number)`  
+* `ItemActionComponent:setEnergyCost(number)`  
+* `ItemActionComponent:setGameEffect(string)`  
+* `ItemActionComponent:setRepeatCount(number)`  
+* `ItemActionComponent:setRepeatDelay(number)`  
+* `ItemActionComponent:setRequirements(table)`  
+Set list of skill requirements, e.g. { “two_handed”, 1, “axes”, 3 }
+* `ItemActionComponent:setUiName(string)`  
+Set power attack name
+* `ItemActionComponent.onAttack(self, champion, slot, chainIndex)`  
+
+
+# ItemComponent (Component)
 
 Makes the object an item that can be picked up, dropped, thrown and placed into champions’ hands and inventory. Requires Model component.
-* **:addTrait(trait)** 	
-* **:getAchievement()** 	Get achievement unlocked when the item is first picked up
-* **:getArmorSet()** 	Get the name of the armor set the item belongs to
-* **:getCharges()** 	
-* **:getConvertToItemOnImpact()** 	
-* **:getDescription()** 	Get textual description of the item
-* **:getFitContainer()** 	Get whether the item fits inside containers such as sacks or wooden boxes (default true)
-* **:getFormattedName()** 	
-* **:getFragile()** 	
-* **:getFuel()** 	
-* **:getGameEffect()** 	
-* **:getGfxAtlas()** 	Get filename of the icon texture
-* **:getGfxIndex()** 	Get index of icon in texture atlas
-* **:getGfxIndexInHand()** 	Get index of in-hand icon
-* **:getGfxIndexPowerAttack()** 	Get index of charging power attack icon
-* **:getImpactSound()** 	Get sound which is played when projectile item hits wall or a wall is hit with melee attack
-* **:getJammed()** 	
-* **:getMultiple()** 	Get minimum count of items for splitting stacks
-* **:getPrimaryAction()** 	Get name of the component to trigger when item is clicked in the attack panel
-* **:getProjectileRotationSpeed()** 	
-* **:getProjectileRotationX()** 	
-* **:getProjectileRotationY()** 	
-* **:getProjectileRotationZ()** 	
-* **:getSecondaryAction()** 	Get name of the component to trigger when it’s secondary action is used
-* **:getSharpProjectile()** 	Get whether the item sticks to monsters on impact when thrown
-* **:getStackSize()** 	
-* **:getStackable()** 	Get whether the item is stackable
-* **:getTotalWeight()** 	
-* **:getUiName()** 	Get the name shown to the player
-* **:getWeight()** 	Get weight of the item in kilograms
-* **:hasTrait(trait)** 	
-* **:removeTrait(trait)** 	
-* **:setAchievement(string)** 	Set achievement unlocked when the item is first picked up
-* **:setArmorSet(string)** 	Set the name of the armor set the item belongs to
-* **:setCharges(number)** 	
-* **:setConvertToItemOnImpact(string)** 	
-* **:setDescription(string)** 	Set textual description of the item
-* **:setFitContainer(boolean)** 	Set whether the item fits inside containers such as sacks or wooden boxes (default true)
-* **:setFragile(boolean)** 	
-* **:setFuel(number)** 	
-* **:setGameEffect(string)** 	
-* **:setGfxAtlas(string)** 	Set filename of the icon texture
-* **:setGfxIndex(number)** 	Set index of icon in texture atlas
-* **:setGfxIndexInHand(number)** 	Set index of in-hand icon
-* **:setGfxIndexPowerAttack(number)** 	Set index of charging power attack icon
-* **:setImpactSound(string)** 	Set sound which is played when projectile item hits wall or a wall is hit with melee attack
-* **:setJammed(boolean)** 	
-* **:setMultiple(number)** 	Set minimum count of items for splitting stacks
-* **:setPrimaryAction(string)** 	Set name of the component to trigger when item is clicked in the attack panel
-* **:setProjectileRotationSpeed(number)** 	
-* **:setProjectileRotationX(number)** 	
-* **:setProjectileRotationY(number)** 	
-* **:setProjectileRotationZ(number)** 	
-* **:setSecondaryAction(string)** 	Set name of the component to trigger when it’s secondary action is used
-* **:setSharpProjectile(boolean)** 	Set whether the item sticks to monsters on impact when thrown
-* **:setStackSize(count)** 	
-* **:setStackable(boolean)** 	Set whether the item is stackable
-* **:setTraits(traits)** 	
-* **:setUiName(string)** 	Set the name shown to the player
-* **:setWeight(number)** 	Set weight of the item in kilograms
-* **:updateBoundingBox()** 	
-* **.onThrowAttackHitMonster(self, monster)** 	
-* **.onEquipItem(self, champion, slot)** 	
-* **.onUnequipItem(self, champion, slot)** 	
 
-### ItemConstrainBoxComponent (Component)
+* `ItemComponent:addTrait(trait)`  
+* `ItemComponent:getAchievement()`  
+Get achievement unlocked when the item is first picked up
+* `ItemComponent:getArmorSet()`  
+Get the name of the armor set the item belongs to
+* `ItemComponent:getCharges()`  
+* `ItemComponent:getConvertToItemOnImpact()`  
+* `ItemComponent:getDescription()`  
+Get textual description of the item
+* `ItemComponent:getFitContainer()`  
+Get whether the item fits inside containers such as sacks or wooden boxes (default true)
+* `ItemComponent:getFormattedName()`  
+* `ItemComponent:getFragile()`  
+* `ItemComponent:getFuel()`  
+* `ItemComponent:getGameEffect()`  
+* `ItemComponent:getGfxAtlas()`  
+Get filename of the icon texture
+* `ItemComponent:getGfxIndex()`  
+Get index of icon in texture atlas
+* `ItemComponent:getGfxIndexInHand()`  
+Get index of in-hand icon
+* `ItemComponent:getGfxIndexPowerAttack()`  
+Get index of charging power attack icon
+* `ItemComponent:getImpactSound()`  
+Get sound which is played when projectile item hits wall or a wall is hit with melee attack
+* `ItemComponent:getJammed()`  
+* `ItemComponent:getMultiple()`  
+Get minimum count of items for splitting stacks
+* `ItemComponent:getPrimaryAction()`  
+Get name of the component to trigger when item is clicked in the attack panel
+* `ItemComponent:getProjectileRotationSpeed()`  
+* `ItemComponent:getProjectileRotationX()`  
+* `ItemComponent:getProjectileRotationY()`  
+* `ItemComponent:getProjectileRotationZ()`  
+* `ItemComponent:getSecondaryAction()`  
+Get name of the component to trigger when it’s secondary action is used
+* `ItemComponent:getSharpProjectile()`  
+Get whether the item sticks to monsters on impact when thrown
+* `ItemComponent:getStackSize()`  
+* `ItemComponent:getStackable()`  
+Get whether the item is stackable
+* `ItemComponent:getTotalWeight()`  
+* `ItemComponent:getUiName()`  
+Get the name shown to the player
+* `ItemComponent:getWeight()`  
+Get weight of the item in kilograms
+* `ItemComponent:hasTrait(trait)`  
+* `ItemComponent:removeTrait(trait)`  
+* `ItemComponent:setAchievement(string)`  
+Set achievement unlocked when the item is first picked up
+* `ItemComponent:setArmorSet(string)`  
+Set the name of the armor set the item belongs to
+* `ItemComponent:setCharges(number)`  
+* `ItemComponent:setConvertToItemOnImpact(string)`  
+* `ItemComponent:setDescription(string)`  
+Set textual description of the item
+* `ItemComponent:setFitContainer(boolean)`  
+Set whether the item fits inside containers such as sacks or wooden boxes (default true)
+* `ItemComponent:setFragile(boolean)`  
+* `ItemComponent:setFuel(number)`  
+* `ItemComponent:setGameEffect(string)`  
+* `ItemComponent:setGfxAtlas(string)`  
+Set filename of the icon texture
+* `ItemComponent:setGfxIndex(number)`  
+Set index of icon in texture atlas
+* `ItemComponent:setGfxIndexInHand(number)`  
+Set index of in-hand icon
+* `ItemComponent:setGfxIndexPowerAttack(number)`  
+Set index of charging power attack icon
+* `ItemComponent:setImpactSound(string)`  
+Set sound which is played when projectile item hits wall or a wall is hit with melee attack
+* `ItemComponent:setJammed(boolean)`  
+* `ItemComponent:setMultiple(number)`  
+Set minimum count of items for splitting stacks
+* `ItemComponent:setPrimaryAction(string)`  
+Set name of the component to trigger when item is clicked in the attack panel
+* `ItemComponent:setProjectileRotationSpeed(number)`  
+* `ItemComponent:setProjectileRotationX(number)`  
+* `ItemComponent:setProjectileRotationY(number)`  
+* `ItemComponent:setProjectileRotationZ(number)`  
+* `ItemComponent:setSecondaryAction(string)`  
+Set name of the component to trigger when it’s secondary action is used
+* `ItemComponent:setSharpProjectile(boolean)`  
+Set whether the item sticks to monsters on impact when thrown
+* `ItemComponent:setStackSize(count)`  
+* `ItemComponent:setStackable(boolean)`  
+Set whether the item is stackable
+* `ItemComponent:setTraits(traits)`  
+* `ItemComponent:setUiName(string)`  
+Set the name shown to the player
+* `ItemComponent:setWeight(number)`  
+Set weight of the item in kilograms
+* `ItemComponent:updateBoundingBox()`  
+* `ItemComponent.onThrowAttackHitMonster(self, monster)`  
+* `ItemComponent.onEquipItem(self, champion, slot)`  
+* `ItemComponent.onUnequipItem(self, champion, slot)`  
 
 
+# ItemConstrainBoxComponent (Component)
 
-### LadderComponent (Component)
 
-### LensFlareComponent (Component)
+# LadderComponent (Component)
 
-### LeverComponent (Component)
+
+# LensFlareComponent (Component)
+
+
+# LeverComponent (Component)
 
 A controller component that implements lever mechanics for an object. The GameObject should have a Clickable and an Animation component with “activate” and “deactivate” animation clips attached to it.
-* **:getDisableSelf()** 	
-* **:getSound()** 	
-* **:isActivated()** 	
-* **:isDeactivated()** 	
-* **:setDisableSelf(boolean)** 	
-* **:setSound(string)** 	
-* **:setState(state)** 	
-* **:toggle()** 	
-* **.onActivate(self)** 	
-* **.onDeactivate(self)** 	
-* **.onToggle(self)** 	
 
-### LightComponent (Component)
+* `LeverComponent:getDisableSelf()`  
+* `LeverComponent:getSound()`  
+* `LeverComponent:isActivated()`  
+* `LeverComponent:isDeactivated()`  
+* `LeverComponent:setDisableSelf(boolean)`  
+* `LeverComponent:setSound(string)`  
+* `LeverComponent:setState(state)`  
+* `LeverComponent:toggle()`  
+* `LeverComponent.onActivate(self)`  
+* `LeverComponent.onDeactivate(self)`  
+* `LeverComponent.onToggle(self)`  
+
+
+# LightComponent (Component)
 
 Dynamic light source for rendering. A single GameObject can have multiple Light components.
-* **:fadeIn(time)** 	
-* **:fadeOut(time)** 	
-* **:getBrightness()** 	
-* **:getCastShadow()** 	
-* **:getClipDistance()** 	
-* **:getColor()** 	
-* **:getColor**2() 	
-* **:getColor**3() 	
-* **:getDebugDraw()** 	
-* **:getDestroyObject()** 	
-* **:getDirection()** 	
-* **:getDisableSelf()** 	
-* **:getFadeOut()** 	
-* **:getRange()** 	
-* **:getShadowMapSize()** 	
-* **:getSpotAngle()** 	
-* **:getSpotSharpness()** 	
-* **:getStaticShadowDistance()** 	
-* **:getStaticShadows()** 	
-* **:getType()** 	
-* **:setBrightness(brightness)** 	
-* **:setCastShadow(castShadow)** 	
-* **:setClipDistance(face, distance)** 	
-* **:setColor(color)** 	
-* **:setColor**2(color) 	
-* **:setColor**3(color) 	
-* **:setDebugDraw(debugDraw)** 	
-* **:setDestroyObject(boolean)** 	
-* **:setDirection(direction)** 	
-* **:setDisableSelf(boolean)** 	
-* **:setFadeOut(time)** 	
-* **:setRange(range)** 	
-* **:setShadowMapSize(size)** 	
-* **:setSpotAngle(angle)** 	
-* **:setSpotSharpness(sharpness)** 	
-* **:setStaticShadowDistance(number)** 	
-* **:setStaticShadows(boolean)** 	
-* **:setType(type)** 	
-* **.onUpdate(self)** 	
 
-### LindwormBrainComponent (BrainComponent)
+* `LightComponent:fadeIn(time)`  
+* `LightComponent:fadeOut(time)`  
+* `LightComponent:getBrightness()`  
+* `LightComponent:getCastShadow()`  
+* `LightComponent:getClipDistance()`  
+* `LightComponent:getColor()`  
+* `LightComponent:getColor2()`  
+* `LightComponent:getColor3()`  
+* `LightComponent:getDebugDraw()`  
+* `LightComponent:getDestroyObject()`  
+* `LightComponent:getDirection()`  
+* `LightComponent:getDisableSelf()`  
+* `LightComponent:getFadeOut()`  
+* `LightComponent:getRange()`  
+* `LightComponent:getShadowMapSize()`  
+* `LightComponent:getSpotAngle()`  
+* `LightComponent:getSpotSharpness()`  
+* `LightComponent:getStaticShadowDistance()`  
+* `LightComponent:getStaticShadows()`  
+* `LightComponent:getType()`  
+* `LightComponent:setBrightness(brightness)`  
+* `LightComponent:setCastShadow(castShadow)`  
+* `LightComponent:setClipDistance(face, distance)`  
+* `LightComponent:setColor(color)`  
+* `LightComponent:setColor2(color)`  
+* `LightComponent:setColor3(color)`  
+* `LightComponent:setDebugDraw(debugDraw)`  
+* `LightComponent:setDestroyObject(boolean)`  
+* `LightComponent:setDirection(direction)`  
+* `LightComponent:setDisableSelf(boolean)`  
+* `LightComponent:setFadeOut(time)`  
+* `LightComponent:setRange(range)`  
+* `LightComponent:setShadowMapSize(size)`  
+* `LightComponent:setSpotAngle(angle)`  
+* `LightComponent:setSpotSharpness(sharpness)`  
+* `LightComponent:setStaticShadowDistance(number)`  
+* `LightComponent:setStaticShadows(boolean)`  
+* `LightComponent:setType(type)`  
+* `LightComponent.onUpdate(self)`  
+
+
+# LindwormBrainComponent (BrainComponent)
 
 Implements AI for the Lindworm.
 
-### LindwormChargeComponent (Component)
 
-### LindwormFlyComponent (Component)
+# LindwormChargeComponent (Component)
 
-### LockComponent (Component)
+
+# LindwormFlyComponent (Component)
+
+
+# LockComponent (Component)
 
 A controller component that implements lock mechanics for an object. Requires Clickable component.
-* **:getOpenedBy()** 	
-* **:getSound()** 	
-* **:setOpenedBy(string)** 	
-* **:setSound(string)** 	
-* **.onActivate(self)** 	
 
-### MagmaGolemBrainComponent (BrainComponent)
+* `LockComponent:getOpenedBy()`  
+* `LockComponent:getSound()`  
+* `LockComponent:setOpenedBy(string)`  
+* `LockComponent:setSound(string)`  
+* `LockComponent.onActivate(self)`  
+
+
+# MagmaGolemBrainComponent (BrainComponent)
 
 Implements AI for Magma Golems.
 
-### MapGraphicsComponent (Component)
+
+# MapGraphicsComponent (Component)
 
 Adds custom graphics to the automap.
-* **:getImage()** 	
-* **:getOffset**0() 	
-* **:getOffset**1() 	
-* **:getOffset**2() 	
-* **:getOffset**3() 	
-* **:getRotate()** 	
-* **:setImage(image)** 	
-* **:setOffset**0(vec) 	
-* **:setOffset**1(vec) 	
-* **:setOffset**2(vec) 	
-* **:setOffset**3(vec) 	
-* **:setRotate(boolean)** 	
 
-### MapMarkerComponent (Component)
+* `MapGraphicsComponent:getImage()`  
+* `MapGraphicsComponent:getOffset0()`  
+* `MapGraphicsComponent:getOffset1()`  
+* `MapGraphicsComponent:getOffset2()`  
+* `MapGraphicsComponent:getOffset3()`  
+* `MapGraphicsComponent:getRotate()`  
+* `MapGraphicsComponent:setImage(image)`  
+* `MapGraphicsComponent:setOffset0(vec)`  
+* `MapGraphicsComponent:setOffset1(vec)`  
+* `MapGraphicsComponent:setOffset2(vec)`  
+* `MapGraphicsComponent:setOffset3(vec)`  
+* `MapGraphicsComponent:setRotate(boolean)`  
+
+
+# MapMarkerComponent (Component)
 
 Adds a marker with text on the automap.
-* **:getText()** 	
-* **:setText(string)** 	
 
-### MeleeAttackComponent (ItemActionComponent)
+* `MapMarkerComponent:getText()`  
+* `MapMarkerComponent:setText(string)`  
+
+
+# MeleeAttackComponent (ItemActionComponent)
 
 Implements melee attack action for items. Melee attacks can hit and damage a single target in front of the party.
-* **:getAccuracy()** 	Get optional accuracy bonus
-* **:getAttackPower()** 	Get attack power of the attack
-* **:getAttackSound()** 	Get name of the sound effect to play (default “swipe”)
-* **:getBaseDamageStat()** 	Get base statistic used for computing damage modifier (default “strength”)
-* **:getCameraShake()** 	
-* **:getCauseCondition()** 	
-* **:getConditionChance()** 	
-* **:getDamageType()** 	Get damage type of the attack: “physical” (default), “cold”, “fire”, “poison” or “shock”
-* **:getPierce()** 	Get how many points of armor is bypassed by the attack
-* **:getReachWeapon()** 	Get a boolean flag, if enabled the weapon can be used to attack from the backrow
-* **:getRequiredLevel()** 	
-* **:getSkill()** 	
-* **:getSwipe()** 	Get name of the swipe animation to play (default “horizontal”)
-* **:getUnarmedAttack()** 	
-* **:setAccuracy(number)** 	Set optional accuracy bonus
-* **:setAttackPower(number)** 	Set attack power of the attack
-* **:setAttackSound(string)** 	Set name of the sound effect to play (default “swipe”)
-* **:setBaseDamageStat(string)** 	Set base statistic used for computing damage modifier (default “strength”)
-* **:setCameraShake(boolean)** 	
-* **:setCauseCondition(string)** 	
-* **:setConditionChance(number)** 	
-* **:setDamageType(string)** 	Set damage type of the attack: “physical” (default), “cold”, “fire”, “poison” or “shock”
-* **:setPierce(number)** 	Set how many points of armor is bypassed by the attack
-* **:setReachWeapon(boolean)** 	Set a boolean flag, if enabled the weapon can be used to attack from the backrow
-* **:setRequiredLevel(number)** 	
-* **:setSkill(string)** 	
-* **:setSwipe(string)** 	Set name of the swipe animation to play (default “horizontal”)
-* **:setUnarmedAttack(boolean)** 	
-* **.onPostAttack(self, champion, slot)** 	
-* **.onHitMonster(self, monster, tside, damage, champion)** 	
 
-### MeleeBrainComponent (BrainComponent)
+* `MeleeAttackComponent:getAccuracy()`  
+Get optional accuracy bonus
+* `MeleeAttackComponent:getAttackPower()`  
+Get attack power of the attack
+* `MeleeAttackComponent:getAttackSound()`  
+Get name of the sound effect to play (default “swipe”)
+* `MeleeAttackComponent:getBaseDamageStat()`  
+Get base statistic used for computing damage modifier (default “strength”)
+* `MeleeAttackComponent:getCameraShake()`  
+* `MeleeAttackComponent:getCauseCondition()`  
+* `MeleeAttackComponent:getConditionChance()`  
+* `MeleeAttackComponent:getDamageType()`  
+Get damage type of the attack: “physical” (default), “cold”, “fire”, “poison” or “shock”
+* `MeleeAttackComponent:getPierce()`  
+Get how many points of armor is bypassed by the attack
+* `MeleeAttackComponent:getReachWeapon()`  
+Get a boolean flag, if enabled the weapon can be used to attack from the backrow
+* `MeleeAttackComponent:getRequiredLevel()`  
+* `MeleeAttackComponent:getSkill()`  
+* `MeleeAttackComponent:getSwipe()`  
+Get name of the swipe animation to play (default “horizontal”)
+* `MeleeAttackComponent:getUnarmedAttack()`  
+* `MeleeAttackComponent:setAccuracy(number)`  
+Set optional accuracy bonus
+* `MeleeAttackComponent:setAttackPower(number)`  
+Set attack power of the attack
+* `MeleeAttackComponent:setAttackSound(string)`  
+Set name of the sound effect to play (default “swipe”)
+* `MeleeAttackComponent:setBaseDamageStat(string)`  
+Set base statistic used for computing damage modifier (default “strength”)
+* `MeleeAttackComponent:setCameraShake(boolean)`  
+* `MeleeAttackComponent:setCauseCondition(string)`  
+* `MeleeAttackComponent:setConditionChance(number)`  
+* `MeleeAttackComponent:setDamageType(string)`  
+Set damage type of the attack: “physical” (default), “cold”, “fire”, “poison” or “shock”
+* `MeleeAttackComponent:setPierce(number)`  
+Set how many points of armor is bypassed by the attack
+* `MeleeAttackComponent:setReachWeapon(boolean)`  
+Set a boolean flag, if enabled the weapon can be used to attack from the backrow
+* `MeleeAttackComponent:setRequiredLevel(number)`  
+* `MeleeAttackComponent:setSkill(string)`  
+* `MeleeAttackComponent:setSwipe(string)`  
+Set name of the swipe animation to play (default “horizontal”)
+* `MeleeAttackComponent:setUnarmedAttack(boolean)`  
+* `MeleeAttackComponent.onPostAttack(self, champion, slot)`  
+* `MeleeAttackComponent.onHitMonster(self, monster, tside, damage, champion)`  
+
+
+# MeleeBrainComponent (BrainComponent)
 
 Implements AI for generic (stupid) melee monsters.
 
-### MimicCameraAnimationComponent (Component)
 
-### ModelComponent (Component)
+# MimicCameraAnimationComponent (Component)
+
+
+# ModelComponent (Component)
 
 3D model for rendering. A single GameObject can have multiple Model components.
-* **:getBoundBox()** 	
-* **:getCastShadow()** 	
-* **:getDebugDraw()** 	
-* **:getDissolveEnd()** 	
-* **:getDissolveStart()** 	
-* **:getEmissiveColor()** 	
-* **:getMaterial()** 	
-* **:getMaterialOverrides()** 	
-* **:getModel()** 	
-* **:getReflection()** 	
-* **:getRenderHack()** 	
-* **:getShadowLod()** 	
-* **:getSortOffset()** 	
-* **:getStaticShadow()** 	
-* **:getStoreSourceData()** 	
-* **:setBoundBox(desc)** 	
-* **:setCastShadow(enable)** 	
-* **:setDebugDraw(debugDraw)** 	
-* **:setDissolveEnd(number)** 	
-* **:setDissolveStart(number)** 	
-* **:setEmissiveColor(color)** 	
-* **:setMaterial(material)** 	
-* **:setMaterialOverrides(map)** 	
-* **:setModel(filename)** 	
-* **:setReflection(boolean)** 	
-* **:setRenderHack(hack)** 	
-* **:setShadowLod(number)** 	
-* **:setSortOffset(offset)** 	
-* **:setStaticShadow(enable)** 	
-* **:setStoreSourceData(boolean)** 	
-* **:updateLods()** 	
 
-### MonsterActionComponent (Component)
+* `ModelComponent:getBoundBox()`  
+* `ModelComponent:getCastShadow()`  
+* `ModelComponent:getDebugDraw()`  
+* `ModelComponent:getDissolveEnd()`  
+* `ModelComponent:getDissolveStart()`  
+* `ModelComponent:getEmissiveColor()`  
+* `ModelComponent:getMaterial()`  
+* `ModelComponent:getMaterialOverrides()`  
+* `ModelComponent:getModel()`  
+* `ModelComponent:getReflection()`  
+* `ModelComponent:getRenderHack()`  
+* `ModelComponent:getShadowLod()`  
+* `ModelComponent:getSortOffset()`  
+* `ModelComponent:getStaticShadow()`  
+* `ModelComponent:getStoreSourceData()`  
+* `ModelComponent:setBoundBox(desc)`  
+* `ModelComponent:setCastShadow(enable)`  
+* `ModelComponent:setDebugDraw(debugDraw)`  
+* `ModelComponent:setDissolveEnd(number)`  
+* `ModelComponent:setDissolveStart(number)`  
+* `ModelComponent:setEmissiveColor(color)`  
+* `ModelComponent:setMaterial(material)`  
+* `ModelComponent:setMaterialOverrides(map)`  
+* `ModelComponent:setModel(filename)`  
+* `ModelComponent:setReflection(boolean)`  
+* `ModelComponent:setRenderHack(hack)`  
+* `ModelComponent:setShadowLod(number)`  
+* `ModelComponent:setSortOffset(offset)`  
+* `ModelComponent:setStaticShadow(enable)`  
+* `ModelComponent:setStoreSourceData(boolean)`  
+* `ModelComponent:updateLods()`  
+
+
+# MonsterActionComponent (Component)
 
 Implements a custom monster action. An action is always connected with an animation that controls when the action starts and ends. onBeginAction and onEndAction hooks are called when the action is started and ended. onAnimationEvent hook is called when an animation event is triggered.
-* **:getAnimation()** 	
-* **:getCooldown()** 	
-* **:setAnimation(string)** 	
-* **:setCooldown(number)** 	
-* **.onBeginAction(self)** 	
-* **.onEndAction(self)** 	
-* **.onAnimationEvent(self, event)** 	
 
-### MonsterAttackComponent (MonsterActionComponent)
+* `MonsterActionComponent:getAnimation()`  
+* `MonsterActionComponent:getCooldown()`  
+* `MonsterActionComponent:setAnimation(string)`  
+* `MonsterActionComponent:setCooldown(number)`  
+* `MonsterActionComponent.onBeginAction(self)`  
+* `MonsterActionComponent.onEndAction(self)`  
+* `MonsterActionComponent.onAnimationEvent(self, event)`  
+
+
+# MonsterAttackComponent (MonsterActionComponent)
 
 Implements a monster attack action. A monster can have more than one attacks.
-* **:getAccuracy()** 	
-* **:getAnimationSpeed()** 	
-* **:getAnimations()** 	
-* **:getAttackFromBehindAnimation()** 	
-* **:getAttackPower()** 	
-* **:getAttackType()** 	
-* **:getCameraShake()** 	
-* **:getCameraShakeDuration()** 	
-* **:getCameraShakeIntensity()** 	
-* **:getCauseCondition()** 	
-* **:getChangeFacing()** 	
-* **:getConditionChance()** 	
-* **:getDirection()** 	
-* **:getImpactSound()** 	
-* **:getKnockback()** 	
-* **:getMaxDistance()** 	
-* **:getMinDistance()** 	
-* **:getProjectileHeight()** 	
-* **:getProjectileOriginNode()** 	
-* **:getReach()** 	
-* **:getRepeatChance()** 	
-* **:getScreenEffect()** 	
-* **:getShootProjectile()** 	
-* **:getSound()** 	
-* **:getTurnToAttackDirection()** 	
-* **:resetCooldown()** 	
-* **:setAccuracy(number)** 	
-* **:setAnimationSpeed(number)** 	
-* **:setAnimations(anims)** 	
-* **:setAttackFromBehindAnimation(string)** 	
-* **:setAttackPower(number)** 	
-* **:setAttackType(string)** 	
-* **:setCameraShake(boolean)** 	
-* **:setCameraShakeDuration(number)** 	
-* **:setCameraShakeIntensity(number)** 	
-* **:setCauseCondition(table)** 	
-* **:setChangeFacing(number)** 	
-* **:setConditionChance(number)** 	
-* **:setDirection(number)** 	
-* **:setImpactSound(string)** 	
-* **:setKnockback(boolean)** 	
-* **:setMaxDistance(number)** 	
-* **:setMinDistance(number)** 	
-* **:setProjectileHeight(number)** 	
-* **:setProjectileOriginNode(string)** 	
-* **:setReach(number)** 	
-* **:setRepeatChance(number)** 	
-* **:setScreenEffect(string)** 	
-* **:setShootProjectile(string)** 	
-* **:setSound(string)** 	
-* **:setTurnToAttackDirection(boolean)** 	
-* **:startCooldown()** 	
-* **.onAttack(self)** 	
-* **.onAttackHit(self, champion)** 	
-* **.onDealDamage(self, champion, damage)** 	
 
-### MonsterChangeAltitudeComponent (Component)
+* `MonsterAttackComponent:getAccuracy()`  
+* `MonsterAttackComponent:getAnimationSpeed()`  
+* `MonsterAttackComponent:getAnimations()`  
+* `MonsterAttackComponent:getAttackFromBehindAnimation()`  
+* `MonsterAttackComponent:getAttackPower()`  
+* `MonsterAttackComponent:getAttackType()`  
+* `MonsterAttackComponent:getCameraShake()`  
+* `MonsterAttackComponent:getCameraShakeDuration()`  
+* `MonsterAttackComponent:getCameraShakeIntensity()`  
+* `MonsterAttackComponent:getCauseCondition()`  
+* `MonsterAttackComponent:getChangeFacing()`  
+* `MonsterAttackComponent:getConditionChance()`  
+* `MonsterAttackComponent:getDirection()`  
+* `MonsterAttackComponent:getImpactSound()`  
+* `MonsterAttackComponent:getKnockback()`  
+* `MonsterAttackComponent:getMaxDistance()`  
+* `MonsterAttackComponent:getMinDistance()`  
+* `MonsterAttackComponent:getProjectileHeight()`  
+* `MonsterAttackComponent:getProjectileOriginNode()`  
+* `MonsterAttackComponent:getReach()`  
+* `MonsterAttackComponent:getRepeatChance()`  
+* `MonsterAttackComponent:getScreenEffect()`  
+* `MonsterAttackComponent:getShootProjectile()`  
+* `MonsterAttackComponent:getSound()`  
+* `MonsterAttackComponent:getTurnToAttackDirection()`  
+* `MonsterAttackComponent:resetCooldown()`  
+* `MonsterAttackComponent:setAccuracy(number)`  
+* `MonsterAttackComponent:setAnimationSpeed(number)`  
+* `MonsterAttackComponent:setAnimations(anims)`  
+* `MonsterAttackComponent:setAttackFromBehindAnimation(string)`  
+* `MonsterAttackComponent:setAttackPower(number)`  
+* `MonsterAttackComponent:setAttackType(string)`  
+* `MonsterAttackComponent:setCameraShake(boolean)`  
+* `MonsterAttackComponent:setCameraShakeDuration(number)`  
+* `MonsterAttackComponent:setCameraShakeIntensity(number)`  
+* `MonsterAttackComponent:setCauseCondition(table)`  
+* `MonsterAttackComponent:setChangeFacing(number)`  
+* `MonsterAttackComponent:setConditionChance(number)`  
+* `MonsterAttackComponent:setDirection(number)`  
+* `MonsterAttackComponent:setImpactSound(string)`  
+* `MonsterAttackComponent:setKnockback(boolean)`  
+* `MonsterAttackComponent:setMaxDistance(number)`  
+* `MonsterAttackComponent:setMinDistance(number)`  
+* `MonsterAttackComponent:setProjectileHeight(number)`  
+* `MonsterAttackComponent:setProjectileOriginNode(string)`  
+* `MonsterAttackComponent:setReach(number)`  
+* `MonsterAttackComponent:setRepeatChance(number)`  
+* `MonsterAttackComponent:setScreenEffect(string)`  
+* `MonsterAttackComponent:setShootProjectile(string)`  
+* `MonsterAttackComponent:setSound(string)`  
+* `MonsterAttackComponent:setTurnToAttackDirection(boolean)`  
+* `MonsterAttackComponent:startCooldown()`  
+* `MonsterAttackComponent.onAttack(self)`  
+* `MonsterAttackComponent.onAttackHit(self, champion)`  
+* `MonsterAttackComponent.onDealDamage(self, champion, damage)`  
 
-### MonsterChargeComponent (Component)
+
+# MonsterChangeAltitudeComponent (Component)
+
+
+# MonsterChargeComponent (Component)
 
 Implements a monster charge action. When the action is started, it first plays the “chargeBegin” animation after which it alternates between “chargeContinue1″ and “chargeContinue2″ animations until the charge ends. Each animation moves the monster forward by one square.
-* **:getAttackPower()** 	
-* **:getCooldown()** 	
-* **:getSound()** 	
-* **:setAttackPower(number)** 	
-* **:setCooldown(number)** 	
-* **:setSound(string)** 	
 
-### MonsterComponent (Component)
+* `MonsterChargeComponent:getAttackPower()`  
+* `MonsterChargeComponent:getCooldown()`  
+* `MonsterChargeComponent:getSound()`  
+* `MonsterChargeComponent:setAttackPower(number)`  
+* `MonsterChargeComponent:setCooldown(number)`  
+* `MonsterChargeComponent:setSound(string)`  
+
+
+# MonsterComponent (Component)
 
 Makes the object a monster. Requires Model, Animation and a brain component. Most monsters (depending on the brain) also require MonsterMove, MonsterTurn and MonsterAttack components.
-* **:addItem(item)** 	
-* **:addTrait(trait)** 	
-* **:attack()** 	
-* **:die()** 	
-* **:dropAllItems()** 	
-* **:getCapsuleHeight()** 	
-* **:getCapsuleRadius()** 	
-* **:getCollisionRadius()** 	
-* **:getCurrentAction()** 	
-* **:getDeathEffect()** 	
-* **:getDieSound()** 	
-* **:getEvasion()** 	
-* **:getExp()** 	
-* **:getFlying()** 	
-* **:getFootstepSound()** 	
-* **:getGroupSize()** 	
-* **:getHeadRotation()** 	Get head node rotation for stun effect
-* **:getHealth()** 	
-* **:getHitEffect()** 	
-* **:getHitSound()** 	
-* **:getIdleAnimation()** 	
-* **:getImmunities()** 	
-* **:getLevel()** 	
-* **:getLootDrop()** 	
-* **:getMaxHealth()** 	
-* **:getMeshName()** 	
-* **:getMonsterFlag(string)** 	
-* **:getProtection()** 	
-* **:getResistance()** 	
-* **:getShape()** 	
-* **:getSwarm()** 	
-* **:hasTrait(trait)** 	
-* **:isAlive()** 	
-* **:isChangingAltitude()** 	
-* **:isFalling()** 	
-* **:isGroupLeader()** 	
-* **:isIdle()** 	
-* **:isImmuneTo(effect)** 	
-* **:isInBackRow()** 	
-* **:isInvulnerable()** 	
-* **:isMoving()** 	
-* **:isPerformingAction(name)** 	
-* **:isReadyToAct()** 	
-* **:knockback(direction)** 	
-* **:moveBackward()** 	
-* **:moveForward()** 	
-* **:performAction(name)** 	
-* **:removeItem(item)** 	
-* **:removeTrait(trait)** 	
-* **:setAIState(state)** 	
-* **:setCapsuleHeight(number)** 	
-* **:setCapsuleRadius(number)** 	
-* **:setCollisionRadius(number)** 	
-* **:setCondition(condition)** 	
-* **:setDeathEffect(string)** 	
-* **:setDieSound()** 	
-* **:setEvasion(number)** 	
-* **:setExp(number)** 	
-* **:setFlying(boolean)** 	
-* **:setFootstepSound(string)** 	
-* **:setHeadRotation(vec)** 	Set head node rotation for stun effect
-* **:setHealth(health)** 	
-* **:setHitEffect(string)** 	
-* **:setHitSound(string)** 	
-* **:setIdleAnimation(string)** 	
-* **:setImmunities(immunities)** 	
-* **:setLevel(level)** 	
-* **:setLootDrop(table)** 	
-* **:setMaxHealth(health)** 	
-* **:setMeshName(string)** 	
-* **:setMonsterFlag(string, boolean)** 	
-* **:setProtection(number)** 	
-* **:setResistances(resists)** 	
-* **:setShape(shape)** 	
-* **:setSwarm(boolean)** 	
-* **:setTraits(traits)** 	
-* **:shootProjectile(projectile, height, attackPower)** 	
-* **:showDamageText(text)** 	
-* **:strafeLeft()** 	
-* **:strafeRight()** 	
-* **:throwItem(item, height, attackPower)** 	
-* **:turnLeft()** 	
-* **:turnRight()** 	
-* **.onProjectileHit(self, item, damage, damageType)** 	
-* **.onPerformAction(self, name)** 	
-* **.onDamage(self, damage, damageType)** 	
-* **.onDie(self)** 	
 
-### MonsterDropItemComponent (Component)
+* `MonsterComponent:addItem(item)`  
+* `MonsterComponent:addTrait(trait)`  
+* `MonsterComponent:attack()`  
+* `MonsterComponent:die()`  
+* `MonsterComponent:dropAllItems()`  
+* `MonsterComponent:getCapsuleHeight()`  
+* `MonsterComponent:getCapsuleRadius()`  
+* `MonsterComponent:getCollisionRadius()`  
+* `MonsterComponent:getCurrentAction()`  
+* `MonsterComponent:getDeathEffect()`  
+* `MonsterComponent:getDieSound()`  
+* `MonsterComponent:getEvasion()`  
+* `MonsterComponent:getExp()`  
+* `MonsterComponent:getFlying()`  
+* `MonsterComponent:getFootstepSound()`  
+* `MonsterComponent:getGroupSize()`  
+* `MonsterComponent:getHeadRotation()`  
+Get head node rotation for stun effect
+* `MonsterComponent:getHealth()`  
+* `MonsterComponent:getHitEffect()`  
+* `MonsterComponent:getHitSound()`  
+* `MonsterComponent:getIdleAnimation()`  
+* `MonsterComponent:getImmunities()`  
+* `MonsterComponent:getLevel()`  
+* `MonsterComponent:getLootDrop()`  
+* `MonsterComponent:getMaxHealth()`  
+* `MonsterComponent:getMeshName()`  
+* `MonsterComponent:getMonsterFlag(string)`  
+* `MonsterComponent:getProtection()`  
+* `MonsterComponent:getResistance()`  
+* `MonsterComponent:getShape()`  
+* `MonsterComponent:getSwarm()`  
+* `MonsterComponent:hasTrait(trait)`  
+* `MonsterComponent:isAlive()`  
+* `MonsterComponent:isChangingAltitude()`  
+* `MonsterComponent:isFalling()`  
+* `MonsterComponent:isGroupLeader()`  
+* `MonsterComponent:isIdle()`  
+* `MonsterComponent:isImmuneTo(effect)`  
+* `MonsterComponent:isInBackRow()`  
+* `MonsterComponent:isInvulnerable()`  
+* `MonsterComponent:isMoving()`  
+* `MonsterComponent:isPerformingAction(name)`  
+* `MonsterComponent:isReadyToAct()`  
+* `MonsterComponent:knockback(direction)`  
+* `MonsterComponent:moveBackward()`  
+* `MonsterComponent:moveForward()`  
+* `MonsterComponent:performAction(name)`  
+* `MonsterComponent:removeItem(item)`  
+* `MonsterComponent:removeTrait(trait)`  
+* `MonsterComponent:setAIState(state)`  
+* `MonsterComponent:setCapsuleHeight(number)`  
+* `MonsterComponent:setCapsuleRadius(number)`  
+* `MonsterComponent:setCollisionRadius(number)`  
+* `MonsterComponent:setCondition(condition)`  
+* `MonsterComponent:setDeathEffect(string)`  
+* `MonsterComponent:setDieSound()`  
+* `MonsterComponent:setEvasion(number)`  
+* `MonsterComponent:setExp(number)`  
+* `MonsterComponent:setFlying(boolean)`  
+* `MonsterComponent:setFootstepSound(string)`  
+* `MonsterComponent:setHeadRotation(vec)`  
+Set head node rotation for stun effect
+* `MonsterComponent:setHealth(health)`  
+* `MonsterComponent:setHitEffect(string)`  
+* `MonsterComponent:setHitSound(string)`  
+* `MonsterComponent:setIdleAnimation(string)`  
+* `MonsterComponent:setImmunities(immunities)`  
+* `MonsterComponent:setLevel(level)`  
+* `MonsterComponent:setLootDrop(table)`  
+* `MonsterComponent:setMaxHealth(health)`  
+* `MonsterComponent:setMeshName(string)`  
+* `MonsterComponent:setMonsterFlag(string, boolean)`  
+* `MonsterComponent:setProtection(number)`  
+* `MonsterComponent:setResistances(resists)`  
+* `MonsterComponent:setShape(shape)`  
+* `MonsterComponent:setSwarm(boolean)`  
+* `MonsterComponent:setTraits(traits)`  
+* `MonsterComponent:shootProjectile(projectile, height, attackPower)`  
+* `MonsterComponent:showDamageText(text)`  
+* `MonsterComponent:strafeLeft()`  
+* `MonsterComponent:strafeRight()`  
+* `MonsterComponent:throwItem(item, height, attackPower)`  
+* `MonsterComponent:turnLeft()`  
+* `MonsterComponent:turnRight()`  
+* `MonsterComponent.onProjectileHit(self, item, damage, damageType)`  
+* `MonsterComponent.onPerformAction(self, name)`  
+* `MonsterComponent.onDamage(self, damage, damageType)`  
+* `MonsterComponent.onDie(self)`  
 
-### MonsterGroupComponent (Component)
+
+# MonsterDropItemComponent (Component)
+
+
+# MonsterGroupComponent (Component)
 
 Spawns a group of monsters when the next time the level is updated.
-* **:getAIState()** 	
-* **:getCount()** 	
-* **:getLevel()** 	
-* **:getMonsterType()** 	
-* **:setAIState(state)** 	
-* **:setCount(number)** 	
-* **:setLevel(number)** 	
-* **:setMonsterType(string)** 	
-* **:spawnNow()** 	
 
-### MonsterJumpComponent (Component)
+* `MonsterGroupComponent:getAIState()`  
+* `MonsterGroupComponent:getCount()`  
+* `MonsterGroupComponent:getLevel()`  
+* `MonsterGroupComponent:getMonsterType()`  
+* `MonsterGroupComponent:setAIState(state)`  
+* `MonsterGroupComponent:setCount(number)`  
+* `MonsterGroupComponent:setLevel(number)`  
+* `MonsterGroupComponent:setMonsterType(string)`  
+* `MonsterGroupComponent:spawnNow()`  
 
-### MonsterKnockbackComponent (Component)
 
-### MonsterLightCullerComponent (Component)
+# MonsterJumpComponent (Component)
 
-### MonsterMoveAttackComponent (Component)
 
-### MonsterMoveComponent (Component)
+# MonsterKnockbackComponent (Component)
+
+
+# MonsterLightCullerComponent (Component)
+
+
+# MonsterMoveAttackComponent (Component)
+
+
+# MonsterMoveComponent (Component)
 
 Implements low level movement behavior for monsters.
-* **:getAnimationSpeed()** 	
-* **:getAnimations()** 	
-* **:getCooldown()** 	
-* **:getDashChance()** 	
-* **:getMoveBackwardAnimation()** 	
-* **:getMoveForwardAnimation()** 	
-* **:getResetBasicAttack()** 	
-* **:getSound()** 	
-* **:getStrafeLeft()** 	
-* **:getStrafeLeftAnimation()** 	
-* **:getStrafeRight()** 	
-* **:getStrafeRightAnimation()** 	
-* **:getTurnDir()** 	
-* **:setAnimationSpeed(number)** 	
-* **:setAnimations(anims)** 	
-* **:setCooldown(number)** 	
-* **:setDashChance(number)** 	
-* **:setMoveBackwardAnimation(string)** 	
-* **:setMoveForwardAnimation(string)** 	
-* **:setResetBasicAttack(boolean)** 	
-* **:setSound(string)** 	
-* **:setStrafeLeft(boolean)** 	
-* **:setStrafeLeftAnimation(string)** 	
-* **:setStrafeRight(boolean)** 	
-* **:setStrafeRightAnimation(string)** 	
-* **:setTurnDir(number)** 	
-* **.onUnlinkMonsterGroup(self)** 	
 
-### MonsterOperateDeviceComponent (Component)
+* `MonsterMoveComponent:getAnimationSpeed()`  
+* `MonsterMoveComponent:getAnimations()`  
+* `MonsterMoveComponent:getCooldown()`  
+* `MonsterMoveComponent:getDashChance()`  
+* `MonsterMoveComponent:getMoveBackwardAnimation()`  
+* `MonsterMoveComponent:getMoveForwardAnimation()`  
+* `MonsterMoveComponent:getResetBasicAttack()`  
+* `MonsterMoveComponent:getSound()`  
+* `MonsterMoveComponent:getStrafeLeft()`  
+* `MonsterMoveComponent:getStrafeLeftAnimation()`  
+* `MonsterMoveComponent:getStrafeRight()`  
+* `MonsterMoveComponent:getStrafeRightAnimation()`  
+* `MonsterMoveComponent:getTurnDir()`  
+* `MonsterMoveComponent:setAnimationSpeed(number)`  
+* `MonsterMoveComponent:setAnimations(anims)`  
+* `MonsterMoveComponent:setCooldown(number)`  
+* `MonsterMoveComponent:setDashChance(number)`  
+* `MonsterMoveComponent:setMoveBackwardAnimation(string)`  
+* `MonsterMoveComponent:setMoveForwardAnimation(string)`  
+* `MonsterMoveComponent:setResetBasicAttack(boolean)`  
+* `MonsterMoveComponent:setSound(string)`  
+* `MonsterMoveComponent:setStrafeLeft(boolean)`  
+* `MonsterMoveComponent:setStrafeLeftAnimation(string)`  
+* `MonsterMoveComponent:setStrafeRight(boolean)`  
+* `MonsterMoveComponent:setStrafeRightAnimation(string)`  
+* `MonsterMoveComponent:setTurnDir(number)`  
+* `MonsterMoveComponent.onUnlinkMonsterGroup(self)`  
 
-### MonsterPickUpItemComponent (Component)
 
-### MonsterStealWeaponComponent (Component)
+# MonsterOperateDeviceComponent (Component)
 
-### MonsterTurnComponent (Component)
+
+# MonsterPickUpItemComponent (Component)
+
+
+# MonsterStealWeaponComponent (Component)
+
+
+# MonsterTurnComponent (Component)
 
 Implements low level turning behavior for monsters.
-* **:getAnimationSpeed()** 	
-* **:getAnimations()** 	
-* **:getCooldown()** 	
-* **:getResetBasicAttack()** 	
-* **:getSound()** 	
-* **:getTurnAroundAnimation()** 	
-* **:getTurnLeftAnimation()** 	
-* **:getTurnRightAnimation()** 	
-* **:setAnimationSpeed(number)** 	
-* **:setAnimations(anims)** 	
-* **:setCooldown(number)** 	
-* **:setResetBasicAttack(boolean)** 	
-* **:setSound(string)** 	
-* **:setTurnAroundAnimation(anim)** 	
-* **:setTurnLeftAnimation(anim)** 	
-* **:setTurnRightAnimation(anim)** 	
 
-### MonsterWarpComponent (Component)
+* `MonsterTurnComponent:getAnimationSpeed()`  
+* `MonsterTurnComponent:getAnimations()`  
+* `MonsterTurnComponent:getCooldown()`  
+* `MonsterTurnComponent:getResetBasicAttack()`  
+* `MonsterTurnComponent:getSound()`  
+* `MonsterTurnComponent:getTurnAroundAnimation()`  
+* `MonsterTurnComponent:getTurnLeftAnimation()`  
+* `MonsterTurnComponent:getTurnRightAnimation()`  
+* `MonsterTurnComponent:setAnimationSpeed(number)`  
+* `MonsterTurnComponent:setAnimations(anims)`  
+* `MonsterTurnComponent:setCooldown(number)`  
+* `MonsterTurnComponent:setResetBasicAttack(boolean)`  
+* `MonsterTurnComponent:setSound(string)`  
+* `MonsterTurnComponent:setTurnAroundAnimation(anim)`  
+* `MonsterTurnComponent:setTurnLeftAnimation(anim)`  
+* `MonsterTurnComponent:setTurnRightAnimation(anim)`  
 
-### MosquitoSwarmBrainComponent (BrainComponent)
+
+# MonsterWarpComponent (Component)
+
+
+# MosquitoSwarmBrainComponent (BrainComponent)
 
 Implements AI for Mosquito Swarms.
 
-### NullComponent (Component)
 
-### ObstacleComponent (Component)
+# NullComponent (Component)
+
+
+# ObstacleComponent (Component)
 
 Blocks movement for party and monsters. Optionally prevents placing items into obstacle’s square. Use the Health component to make the obstacle breakable.
-* **:getBlockItems()** 	Get whether items can be dropped to obstacle’s square
-* **:getBlockMonsters()** 	Get whether the obstacle blocks monster movement
-* **:getBlockParty()** 	Get whether the obstacle blocks party movement
-* **:getHitEffect()** 	Get particle effect to play when obstacle is hit
-* **:getHitSound()** 	Get sound to play when obstacle is hit
-* **:getRepelProjectiles()** 	Get whether impacted projectiles should be pushed out of obstacle’s square
-* **:setBlockItems(boolean)** 	Set whether items can be dropped to obstacle’s square
-* **:setBlockMonsters(boolean)** 	Set whether the obstacle blocks monster movement
-* **:setBlockParty(boolean)** 	Set whether the obstacle blocks party movement
-* **:setHitEffect(string)** 	Set particle effect to play when obstacle is hit
-* **:setHitSound(string)** 	Set sound to play when obstacle is hit
-* **:setRepelProjectiles(boolean)** 	Set whether impacted projectiles should be pushed out of obstacle’s square
 
-### OccluderComponent (Component)
+* `ObstacleComponent:getBlockItems()`  
+Get whether items can be dropped to obstacle’s square
+* `ObstacleComponent:getBlockMonsters()`  
+Get whether the obstacle blocks monster movement
+* `ObstacleComponent:getBlockParty()`  
+Get whether the obstacle blocks party movement
+* `ObstacleComponent:getHitEffect()`  
+Get particle effect to play when obstacle is hit
+* `ObstacleComponent:getHitSound()`  
+Get sound to play when obstacle is hit
+* `ObstacleComponent:getRepelProjectiles()`  
+Get whether impacted projectiles should be pushed out of obstacle’s square
+* `ObstacleComponent:setBlockItems(boolean)`  
+Set whether items can be dropped to obstacle’s square
+* `ObstacleComponent:setBlockMonsters(boolean)`  
+Set whether the obstacle blocks monster movement
+* `ObstacleComponent:setBlockParty(boolean)`  
+Set whether the obstacle blocks party movement
+* `ObstacleComponent:setHitEffect(string)`  
+Set particle effect to play when obstacle is hit
+* `ObstacleComponent:setHitSound(string)`  
+Set sound to play when obstacle is hit
+* `ObstacleComponent:setRepelProjectiles(boolean)`  
+Set whether impacted projectiles should be pushed out of obstacle’s square
 
-### OgreBrainComponent (BrainComponent)
+
+# OccluderComponent (Component)
+
+
+# OgreBrainComponent (BrainComponent)
 
 Implements AI for Ogres.
 
-### ParticleComponent (Component)
+
+# ParticleComponent (Component)
 
 Adds a particle effect to the GameObject. A single GameObject can have multiple Particle components.
-* **:fadeIn(time)** 	
-* **:fadeOut(time)** 	
-* **:getDebugDraw()** 	
-* **:getDestroyObject()** 	Get whether game object should be automatically destroyed when particle system is finished
-* **:getDestroySelf()** 	Get whether particle component should be automatically destroyed when particle system is finished
-* **:getDisableSelf()** 	Get whether particle component should be automatically disabled when particle system is finished
-* **:getEmitterMesh()** 	
-* **:getParticleSystem()** 	
-* **:getSortOffset()** 	
-* **:restart()** 	
-* **:setDebugDraw(boolean)** 	
-* **:setDestroyObject(boolean)** 	Set whether game object should be automatically destroyed when particle system is finished
-* **:setDestroySelf(boolean)** 	Set whether particle component should be automatically destroyed when particle system is finished
-* **:setDisableSelf(boolean)** 	Set whether particle component should be automatically disabled when particle system is finished
-* **:setEmitterMesh(modelFile)** 	
-* **:setFadeOut(number)** 	
-* **:setParticleSystem(name)** 	
-* **:setSortOffset(offset)** 	
-* **:start()** 	
-* **:stop()** 	
 
-### PartyComponent (Component)
+* `ParticleComponent:fadeIn(time)`  
+* `ParticleComponent:fadeOut(time)`  
+* `ParticleComponent:getDebugDraw()`  
+* `ParticleComponent:getDestroyObject()`  
+Get whether game object should be automatically destroyed when particle system is finished
+* `ParticleComponent:getDestroySelf()`  
+Get whether particle component should be automatically destroyed when particle system is finished
+* `ParticleComponent:getDisableSelf()`  
+Get whether particle component should be automatically disabled when particle system is finished
+* `ParticleComponent:getEmitterMesh()`  
+* `ParticleComponent:getParticleSystem()`  
+* `ParticleComponent:getSortOffset()`  
+* `ParticleComponent:restart()`  
+* `ParticleComponent:setDebugDraw(boolean)`  
+* `ParticleComponent:setDestroyObject(boolean)`  
+Set whether game object should be automatically destroyed when particle system is finished
+* `ParticleComponent:setDestroySelf(boolean)`  
+Set whether particle component should be automatically destroyed when particle system is finished
+* `ParticleComponent:setDisableSelf(boolean)`  
+Set whether particle component should be automatically disabled when particle system is finished
+* `ParticleComponent:setEmitterMesh(modelFile)`  
+* `ParticleComponent:setFadeOut(number)`  
+* `ParticleComponent:setParticleSystem(name)`  
+* `ParticleComponent:setSortOffset(offset)`  
+* `ParticleComponent:start()`  
+* `ParticleComponent:stop()`  
+
+
+# PartyComponent (Component)
 
 The singular party component that holds the four champions. Champion’s position in the party can change when party formation is changed. However champions can be identified with their ordinal number that never changes.
-* **:getChampion(index)** 	
-* **:getChampionByOrdinal(ordinal)** 	
-* **:grapple(time)** 	
-* **:heal()** 	
-* **:isCarrying(string)** 	
-* **:isClimbing()** 	
-* **:isFalling()** 	
-* **:isMoving()** 	
-* **:isResting()** 	
-* **:knockback(direction)** 	
-* **:playScreenEffect(filename)** 	
-* **:rest()** 	
-* **:shakeCamera(**…, number) 	
-* **:swapChampions(i, j)** 	
-* **:wakeUp(restInterrupted)** 	
-* **.onCastSpell(self, champion, spell)** 	
-* **.onDamage(self, champion, damage, damageType)** 	
-* **.onDie(self, champion)** 	
-* **.onAttack(self, champion, action, slot)** 	
-* **.onLevelUp(self, champion)** 	
-* **.onReceiveCondition(self, champion, condition)** 	
-* **.onDrawGui(self, context)** 	
-* **.onDrawInventory(self, context, champion)** 	
-* **.onDrawStats(self, context, champion)** 	
-* **.onDrawSkills(self, context, champion)** 	
-* **.onDrawTraits(self, context, champion)** 	
-* **.onPickUpItem(self, item)** 	
-* **.onProjectileHit(self, champion, item, damage, damageType)** 	
-* **.onRest(self)** 	
-* **.onWakeUp(self)** 	
-* **.onTurn(self, direction)** 	
-* **.onMove(self, direction)** 	
 
-### PitComponent (Component)
+* `PartyComponent:getChampion(index)`  
+* `PartyComponent:getChampionByOrdinal(ordinal)`  
+* `PartyComponent:grapple(time)`  
+* `PartyComponent:heal()`  
+* `PartyComponent:isCarrying(string)`  
+* `PartyComponent:isClimbing()`  
+* `PartyComponent:isFalling()`  
+* `PartyComponent:isMoving()`  
+* `PartyComponent:isResting()`  
+* `PartyComponent:knockback(direction)`  
+* `PartyComponent:playScreenEffect(filename)`  
+* `PartyComponent:rest()`  
+* `PartyComponent:shakeCamera(`…, number)
+* `PartyComponent:swapChampions(i, j)`  
+* `PartyComponent:wakeUp(restInterrupted)`  
+* `PartyComponent.onCastSpell(self, champion, spell)`  
+* `PartyComponent.onDamage(self, champion, damage, damageType)`  
+* `PartyComponent.onDie(self, champion)`  
+* `PartyComponent.onAttack(self, champion, action, slot)`  
+* `PartyComponent.onLevelUp(self, champion)`  
+* `PartyComponent.onReceiveCondition(self, champion, condition)`  
+* `PartyComponent.onDrawGui(self, context)`  
+* `PartyComponent.onDrawInventory(self, context, champion)`  
+* `PartyComponent.onDrawStats(self, context, champion)`  
+* `PartyComponent.onDrawSkills(self, context, champion)`  
+* `PartyComponent.onDrawTraits(self, context, champion)`  
+* `PartyComponent.onPickUpItem(self, item)`  
+* `PartyComponent.onProjectileHit(self, champion, item, damage, damageType)`  
+* `PartyComponent.onRest(self)`  
+* `PartyComponent.onWakeUp(self)`  
+* `PartyComponent.onTurn(self, direction)`  
+* `PartyComponent.onMove(self, direction)`  
+
+
+# PitComponent (Component)
 
 Implements pit mechanics for an object. Non-flying monsters, items and party fall down to level below if the pit is open.
-* **:close()** 	
-* **:getState()** 	
-* **:isClosed()** 	
-* **:isOpen()** 	
-* **:open()** 	
-* **:setState(state)** 	
-* **:toggle()** 	
 
-### PlatformComponent (Component)
+* `PitComponent:close()`  
+* `PitComponent:getState()`  
+* `PitComponent:isClosed()`  
+* `PitComponent:isOpen()`  
+* `PitComponent:open()`  
+* `PitComponent:setState(state)`  
+* `PitComponent:toggle()`  
 
-### PoisonCloudAttackComponent (Component)
 
-### PoisonedMonsterComponent (Component)
+# PlatformComponent (Component)
+
+
+# PoisonCloudAttackComponent (Component)
+
+
+# PoisonedMonsterComponent (Component)
 
 Implements the poisoned condition for monsters. A monster with the poisoned condition is dealt ongoing poisoned damage until the effect’s duration ends or the monster dies.
-* **:getCausedByChampion()** 	
-* **:setCausedByChampion(number)** 	
 
-### PortalComponent (Component)
-* **.onArrival(self)** 	
+* `PoisonedMonsterComponent:getCausedByChampion()`  
+* `PoisonedMonsterComponent:setCausedByChampion(number)`  
 
-### ProjectileColliderComponent (Component)
+
+# PortalComponent (Component)
+
+* `.onArrival(self)`  
+
+
+# ProjectileColliderComponent (Component)
 
 Defines the collision box for projectile-object collisions. Walls, doors, monsters and the party are implicitly projectile colliders and do not need ProjectileCollider components.
-* **:getCollisionGroup()** 	Get collision group for filtering unwanted collisions (default 1)
-* **:getDebugDraw()** 	
-* **:getSize()** 	
-* **:setCollisionGroup(number)** 	Set collision group for filtering unwanted collisions (default 1)
-* **:setDebugDraw(boolean)** 	
-* **:setSize(size)** 	
 
-### ProjectileComponent (Component)
+* `ProjectileColliderComponent:getCollisionGroup()`  
+Get collision group for filtering unwanted collisions (default 1)
+* `ProjectileColliderComponent:getDebugDraw()`  
+* `ProjectileColliderComponent:getSize()`  
+* `ProjectileColliderComponent:setCollisionGroup(number)`  
+Set collision group for filtering unwanted collisions (default 1)
+* `ProjectileColliderComponent:setDebugDraw(boolean)`  
+* `ProjectileColliderComponent:setSize(size)`  
+
+
+# ProjectileComponent (Component)
 
 Causes the object to fly towards its facing direction. When the projectile hits something its onProjectileHit hook is called.
-* **:getAngularVelocity()** 	
-* **:getAttackPower()** 	Get piggy back data for projectile attacks and spells
-* **:getCastByChampion()** 	
-* **:getCollisionMask()** 	Get collision mask for filtering unwanted collisions (default 1)
-* **:getDestroyOnImpact()** 	Get destroy game object on impact
-* **:getFallingVelocity()** 	
-* **:getGravity()** 	
-* **:getHitEffect()** 	
-* **:getRadius()** 	
-* **:getSpawnOffsetY()** 	
-* **:getVelocity()** 	
-* **:pushForward()** 	
-* **:setAngularVelocity(number)** 	
-* **:setAttackPower(number)** 	Set piggy back data for projectile attacks and spells
-* **:setCastByChampion(boolean)** 	
-* **:setCollisionMask(number)** 	Set collision mask for filtering unwanted collisions (default 1)
-* **:setDestroyOnImpact(boolean)** 	Set destroy game object on impact
-* **:setFallingVelocity(number)** 	
-* **:setGravity(number)** 	
-* **:setHitEffect(string)** 	
-* **:setIgnoreEntity(ent)** 	
-* **:setRadius(number)** 	
-* **:setSpawnOffsetY(number)** 	
-* **:setVelocity(number)** 	
-* **.onProjectileHit(self, what, entity)** 	
 
-### ProjectileImpactComponent (Component)
+* `ProjectileComponent:getAngularVelocity()`  
+* `ProjectileComponent:getAttackPower()`  
+Get piggy back data for projectile attacks and spells
+* `ProjectileComponent:getCastByChampion()`  
+* `ProjectileComponent:getCollisionMask()`  
+Get collision mask for filtering unwanted collisions (default 1)
+* `ProjectileComponent:getDestroyOnImpact()`  
+Get destroy game object on impact
+* `ProjectileComponent:getFallingVelocity()`  
+* `ProjectileComponent:getGravity()`  
+* `ProjectileComponent:getHitEffect()`  
+* `ProjectileComponent:getRadius()`  
+* `ProjectileComponent:getSpawnOffsetY()`  
+* `ProjectileComponent:getVelocity()`  
+* `ProjectileComponent:pushForward()`  
+* `ProjectileComponent:setAngularVelocity(number)`  
+* `ProjectileComponent:setAttackPower(number)`  
+Set piggy back data for projectile attacks and spells
+* `ProjectileComponent:setCastByChampion(boolean)`  
+* `ProjectileComponent:setCollisionMask(number)`  
+Set collision mask for filtering unwanted collisions (default 1)
+* `ProjectileComponent:setDestroyOnImpact(boolean)`  
+Set destroy game object on impact
+* `ProjectileComponent:setFallingVelocity(number)`  
+* `ProjectileComponent:setGravity(number)`  
+* `ProjectileComponent:setHitEffect(string)`  
+* `ProjectileComponent:setIgnoreEntity(ent)`  
+* `ProjectileComponent:setRadius(number)`  
+* `ProjectileComponent:setSpawnOffsetY(number)`  
+* `ProjectileComponent:setVelocity(number)`  
+* `ProjectileComponent.onProjectileHit(self, what, entity)`  
+
+
+# ProjectileImpactComponent (Component)
 
 Implements custom hit reaction for a projectile hit. This component is obsolete and not used by the main campaign. Use an onProjectileHit hook in the Projectile component instead.
-* **.onHitEntity(self, entity)** 	
-* **.onHitMonster(self, monster)** 	
-* **.onHitParty(self, party)** 	
 
-### PullChainComponent (Component)
+* `ProjectileImpactComponent.onHitEntity(self, entity)`  
+* `ProjectileImpactComponent.onHitMonster(self, monster)`  
+* `ProjectileImpactComponent.onHitParty(self, party)`  
 
-### PushableBlockComponent (Component)
+
+# PullChainComponent (Component)
+
+
+# PushableBlockComponent (Component)
 
 Implements pushable block mechanics for an object. The pushable block must be activated and it can only be pushed to squares with pushable block floors.
-* **:activate()** 	
-* **:deactivate()** 	
-* **:push(dir)** 	
 
-### PushableBlockFloorComponent (Component)
+* `PushableBlockComponent:activate()`  
+* `PushableBlockComponent:deactivate()`  
+* `PushableBlockComponent:push(dir)`  
+
+
+# PushableBlockFloorComponent (Component)
 
 Implements custom floor trigger for pushable blocks.
-* **:activate()** 	
-* **:deactivate()** 	
-* **:getInitialState()** 	
-* **:isActivated()** 	
-* **:setInitialState(boolean)** 	
-* **:toggle()** 	
 
-### RangedAttackComponent (ItemActionComponent)
+* `PushableBlockFloorComponent:activate()`  
+* `PushableBlockFloorComponent:deactivate()`  
+* `PushableBlockFloorComponent:getInitialState()`  
+* `PushableBlockFloorComponent:isActivated()`  
+* `PushableBlockFloorComponent:setInitialState(boolean)`  
+* `PushableBlockFloorComponent:toggle()`  
+
+
+# RangedAttackComponent (ItemActionComponent)
 
 Implements missile attack action for items. Missile attacks require ammo that must be held in champion’s other hand.
-* **:getAmmo()** 	
-* **:getAttackPower()** 	
-* **:getAttackSound()** 	
-* **:getBaseDamageStat()** 	Get base statistic used for computing damage modifier (default “dexterity”)
-* **:getDamageType()** 	Get damage type of the attack: “physical” (default), “cold”, “fire”, “poison” or “shock”
-* **:getProjectileItem()** 	Get (optional) projectile item type that ammo is converted to when shot
-* **:getRequiredLevel()** 	
-* **:getSkill()** 	
-* **:getSwipe()** 	
-* **:setAmmo(string)** 	
-* **:setAttackPower(number)** 	
-* **:setAttackSound(string)** 	
-* **:setBaseDamageStat(string)** 	Set base statistic used for computing damage modifier (default “dexterity”)
-* **:setDamageType(string)** 	Set damage type of the attack: “physical” (default), “cold”, “fire”, “poison” or “shock”
-* **:setProjectileItem(string)** 	Set (optional) projectile item type that ammo is converted to when shot
-* **:setRequiredLevel(number)** 	
-* **:setSkill(string)** 	
-* **:setSwipe(string)** 	
-* **.onPostAttack(self, champion, slot)** 	
 
-### RangedBrainComponent (BrainComponent)
+* `RangedAttackComponent:getAmmo()`  
+* `RangedAttackComponent:getAttackPower()`  
+* `RangedAttackComponent:getAttackSound()`  
+* `RangedAttackComponent:getBaseDamageStat()`  
+Get base statistic used for computing damage modifier (default “dexterity”)
+* `RangedAttackComponent:getDamageType()`  
+Get damage type of the attack: “physical” (default), “cold”, “fire”, “poison” or “shock”
+* `RangedAttackComponent:getProjectileItem()`  
+Get (optional) projectile item type that ammo is converted to when shot
+* `RangedAttackComponent:getRequiredLevel()`  
+* `RangedAttackComponent:getSkill()`  
+* `RangedAttackComponent:getSwipe()`  
+* `RangedAttackComponent:setAmmo(string)`  
+* `RangedAttackComponent:setAttackPower(number)`  
+* `RangedAttackComponent:setAttackSound(string)`  
+* `RangedAttackComponent:setBaseDamageStat(string)`  
+Set base statistic used for computing damage modifier (default “dexterity”)
+* `RangedAttackComponent:setDamageType(string)`  
+Set damage type of the attack: “physical” (default), “cold”, “fire”, “poison” or “shock”
+* `RangedAttackComponent:setProjectileItem(string)`  
+Set (optional) projectile item type that ammo is converted to when shot
+* `RangedAttackComponent:setRequiredLevel(number)`  
+* `RangedAttackComponent:setSkill(string)`  
+* `RangedAttackComponent:setSwipe(string)`  
+* `RangedAttackComponent.onPostAttack(self, champion, slot)`  
+
+
+# RangedBrainComponent (BrainComponent)
 
 Implements AI for generic (stupid) ranged monsters.
 
-### RatlingBossBrainComponent (BrainComponent)
+
+# RatlingBossBrainComponent (BrainComponent)
 
 Implements AI for the Ratling Boss.
 
-### ReloadFirearmComponent (Component)
 
-### RopeToolComponent (Component)
+# ReloadFirearmComponent (Component)
 
-### RunePanelComponent (Component)
 
-### ScriptComponent (Component)
+# RopeToolComponent (Component)
+
+
+# RunePanelComponent (Component)
+
+
+# ScriptComponent (Component)
 
 Custom Lua script component. The script code may be embedded inside the component or in an external file.
-* **:loadFile(filename)** 	
-* **:setSource(source)** 	
 
-### ScriptControllerComponent (Component)
+* `ScriptComponent:loadFile(filename)`  
+* `ScriptComponent:setSource(source)`  
 
-### ScrollItemComponent (Component)
+
+# ScriptControllerComponent (Component)
+
+
+# ScrollItemComponent (Component)
 
 Displays a piece of text or an image in item’s tooltip.
-* **:getScrollImage()** 	Get image shown when the scroll is examined
-* **:getScrollText()** 	Get text shown when the scroll is examined
-* **:getTextAlignment()** 	Get text alignment, “center” or “left”
-* **:setScrollImage(string)** 	Set image shown when the scroll is examined
-* **:setScrollText(string)** 	Set text shown when the scroll is examined
-* **:setTextAlignment(string)** 	Set text alignment, “center” or “left”
 
-### SecretComponent (Component)
+* `ScrollItemComponent:getScrollImage()`  
+Get image shown when the scroll is examined
+* `ScrollItemComponent:getScrollText()`  
+Get text shown when the scroll is examined
+* `ScrollItemComponent:getTextAlignment()`  
+Get text alignment, “center” or “left”
+* `ScrollItemComponent:setScrollImage(string)`  
+Set image shown when the scroll is examined
+* `ScrollItemComponent:setScrollText(string)`  
+Set text shown when the scroll is examined
+* `ScrollItemComponent:setTextAlignment(string)`  
+Set text alignment, “center” or “left”
+
+
+# SecretComponent (Component)
 
 Implements secret mechanics for an object. When the secret component is activated, it playes the secret found sound and increments the “secrets_found” statistics. Each secret can be triggered only once.
-* **:activate()** 	
 
-### SkeletonArcherBrainComponent (BrainComponent)
+* `:activate()`  
+
+
+# SkeletonArcherBrainComponent (BrainComponent)
 
 Implements AI for Skeleton Archers.
 
-### SkeletonCommanderBrainComponent (BrainComponent)
+
+# SkeletonCommanderBrainComponent (BrainComponent)
 
 Implements AI for Skeleton Commanders.
 
-### SkyComponent (Component)
+
+# SkyComponent (Component)
 
 Placing an object with Sky component into a level makes it an outdoor level. Rendering parameters such as view distance and fog are set for outdoor rendering. The Sky component animates the light component attached to the same object to simulate day-night cycle. There should be only one Sky per level.
-* **:getAmbientIntensity()** 	
-* **:getFarClip()** 	
-* **:getFogColor**1() 	
-* **:getFogColor**2() 	
-* **:getFogColor**3() 	
-* **:getFogMode()** 	
-* **:getFogRange()** 	
-* **:getSunColor**1() 	
-* **:getSunColor**2() 	
-* **:getSunColor**3() 	
-* **:getTonemapSaturation()** 	
-* **:setAmbientIntensity(number)** 	
-* **:setFarClip(number)** 	
-* **:setFogColor**1(vec) 	
-* **:setFogColor**2(vec) 	
-* **:setFogColor**3(vec) 	
-* **:setFogMode(string)** 	
-* **:setFogRange(table)** 	
-* **:setSunColor**1(vec) 	
-* **:setSunColor**2(vec) 	
-* **:setSunColor**3(vec) 	
-* **:setTonemapSaturation(number)** 	
 
-### SleepingMonsterComponent (Component)
+* `SkyComponent:getAmbientIntensity()`  
+* `SkyComponent:getFarClip()`  
+* `SkyComponent:getFogColor1()`  
+* `SkyComponent:getFogColor2()`  
+* `SkyComponent:getFogColor3()`  
+* `SkyComponent:getFogMode()`  
+* `SkyComponent:getFogRange()`  
+* `SkyComponent:getSunColor1()`  
+* `SkyComponent:getSunColor2()`  
+* `SkyComponent:getSunColor3()`  
+* `SkyComponent:getTonemapSaturation()`  
+* `SkyComponent:setAmbientIntensity(number)`  
+* `SkyComponent:setFarClip(number)`  
+* `SkyComponent:setFogColor1(vec)`  
+* `SkyComponent:setFogColor2(vec)`  
+* `SkyComponent:setFogColor3(vec)`  
+* `SkyComponent:setFogMode(string)`  
+* `SkyComponent:setFogRange(table)`  
+* `SkyComponent:setSunColor1(vec)`  
+* `SkyComponent:setSunColor2(vec)`  
+* `SkyComponent:setSunColor3(vec)`  
+* `SkyComponent:setTonemapSaturation(number)`  
 
-### SlimeBrainComponent (BrainComponent)
+
+# SleepingMonsterComponent (Component)
+
+
+# SlimeBrainComponent (BrainComponent)
 
 Implements AI for Slimes.
 
-### SmallFishControllerComponent (Component)
 
-### SocketComponent (Component)
+# SmallFishControllerComponent (Component)
+
+
+# SocketComponent (Component)
 
 An attachment point for items. Wall hooks, sconces, statue’s hand could be sockets. A socket can hold a single item.
-* **:addItem(item)** 	
-* **:count()** 	
-* **:getDebugDraw()** 	
-* **:getItem()** 	
-* **:setDebugDraw(boolean)** 	
-* **.onInsertItem(self, item)** 	
-* **.onRemoveItem(self, item)** 	
-* **.onAcceptItem(self, item)** 	
 
-### SoundComponent (Component)
+* `SocketComponent:addItem(item)`  
+* `SocketComponent:count()`  
+* `SocketComponent:getDebugDraw()`  
+* `SocketComponent:getItem()`  
+* `SocketComponent:setDebugDraw(boolean)`  
+* `SocketComponent.onInsertItem(self, item)`  
+* `SocketComponent.onRemoveItem(self, item)`  
+* `SocketComponent.onAcceptItem(self, item)`  
+
+
+# SoundComponent (Component)
 
 Dynamic sound source. A single GameObject can have multiple Sound components.
-* **:fadeIn(time)** 	
-* **:fadeOut(time)** 	
-* **:getPitch()** 	
-* **:getSound()** 	
-* **:getSoundType()** 	
-* **:getVolume()** 	
-* **:play(sound)** 	
-* **:setPitch(number)** 	
-* **:setSound(name)** 	
-* **:setSoundType(type)** 	
-* **:setVolume(number)** 	
-* **:stop()** 	
 
-### SpawnerComponent (Component)
+* `SoundComponent:fadeIn(time)`  
+* `SoundComponent:fadeOut(time)`  
+* `SoundComponent:getPitch()`  
+* `SoundComponent:getSound()`  
+* `SoundComponent:getSoundType()`  
+* `SoundComponent:getVolume()`  
+* `SoundComponent:play(sound)`  
+* `SoundComponent:setPitch(number)`  
+* `SoundComponent:setSound(name)`  
+* `SoundComponent:setSoundType(type)`  
+* `SoundComponent:setVolume(number)`  
+* `SoundComponent:stop()`  
+
+
+# SpawnerComponent (Component)
 
 A Spawner dynamically spawns a new object when it’s activate method is called. After spawning an object the spawner goes into cooldown. After the cooldown time has elapsed, the spawner can be activated again.
-* **:activate()** 	
-* **:getCooldown()** 	
-* **:getDisableSelf()** 	
-* **:getMonsterLevel()** 	
-* **:getSpawnedEntity()** 	
-* **:setCooldown(number)** 	
-* **:setDisableSelf(boolean)** 	
-* **:setMonsterLevel(number)** 	
-* **:setSpawnedEntity(string)** 	
-* **.onActivate(self)** 	
 
-### SpellScrollItemComponent (Component)
+* `SpawnerComponent:activate()`  
+* `SpawnerComponent:getCooldown()`  
+* `SpawnerComponent:getDisableSelf()`  
+* `SpawnerComponent:getMonsterLevel()`  
+* `SpawnerComponent:getSpawnedEntity()`  
+* `SpawnerComponent:setCooldown(number)`  
+* `SpawnerComponent:setDisableSelf(boolean)`  
+* `SpawnerComponent:setMonsterLevel(number)`  
+* `SpawnerComponent:setSpawnedEntity(string)`  
+* `SpawnerComponent.onActivate(self)`  
+
+
+# SpellScrollItemComponent (Component)
 
 Displays the gesture and information about a spell in item’s tooltip.
-* **:getSpell()** 	
-* **:setSpell(string)** 	
 
-### StairsComponent (Component)
+* `SpellScrollItemComponent:getSpell()`  
+* `SpellScrollItemComponent:setSpell(string)`  
+
+
+# StairsComponent (Component)
 
 Transports the party and thrown items to another location in the game world. The target can be either a level below to above (set with setDirection method) or any location (set with setTeleportTarget).
-* **:getDirection()** 	
-* **:getTeleportTarget()** 	
-* **:setDirection(string)** 	
-* **:setTeleportTarget(level, x, y, elevation)** 	
 
-### StatisticsComponent (Component)
+* `StairsComponent:getDirection()`  
+* `StairsComponent:getTeleportTarget()`  
+* `StairsComponent:setDirection(string)`  
+* `StairsComponent:setTeleportTarget(level, x, y, elevation)`  
 
-### StonePhilosopherControllerComponent (Component)
 
-### StunnedMonsterComponent (Component)
+# StatisticsComponent (Component)
 
-### SurfaceComponent (Component)
+
+# StonePhilosopherControllerComponent (Component)
+
+
+# StunnedMonsterComponent (Component)
+
+
+# SurfaceComponent (Component)
 
 A support for placing items. Altars, alcoves and chests are typically surfaces.
-* **:addItem(item)** 	
-* **:count()** 	
-* **:getDebugDraw()** 	
-* **:getSize()** 	
-* **:setDebugDraw(boolean)** 	
-* **:setSize(vec)** 	
-* **:contents()**  Returns an iterator function of iterate index and object (like ipairs).  Each object on the surface will be returned.  NOTE:  You must use the "go" reference to access the components (i.e.  ent.go.surface)
-* **.onInsertItem(self, item)** 	
-* **.onRemoveItem(self, item)** 	
 
-### SwarmBrainComponent (BrainComponent)
+* `SurfaceComponent:addItem(item)`  
+* `SurfaceComponent:contents()`  Returns an iterator function of iterate index and object (like ipairs).  Each object on the surface will be returned.  NOTE:  You must use the "go" reference to access the components (i.e.  ent.go.surface)
+* `SurfaceComponent:count()`  
+* `SurfaceComponent:getDebugDraw()`  
+* `SurfaceComponent:getSize()`  
+* `SurfaceComponent:setDebugDraw(boolean)`  
+* `SurfaceComponent:setSize(vec)`  
+* `SurfaceComponent.onInsertItem(self, item)`  
+* `SurfaceComponent.onRemoveItem(self, item)`  
+
+
+# SwarmBrainComponent (BrainComponent)
 
 Implements AI for swarm monsters.
 
-### TeleporterComponent (Component)
+
+# TeleporterComponent (Component)
 
 Transports the party, monsters, items and spells to another location in the game world.
-* **:getSpin()** 	
-* **:getTeleportTarget()** 	
-* **:getTriggeredByItem()** 	
-* **:getTriggeredByMonster()** 	
-* **:getTriggeredByParty()** 	
-* **:getTriggeredBySpell()** 	
-* **:setSpin(spin)** 	
-* **:setTeleportTarget(level, x, y, elevation)** 	
-* **:setTriggeredByItem(boolean)** 	
-* **:setTriggeredByMonster(boolean)** 	
-* **:setTriggeredByParty(boolean)** 	
-* **:setTriggeredBySpell(boolean)** 	
 
-### TentacleBrainComponent (BrainComponent)
+* `TeleporterComponent:getSpin()`  
+* `TeleporterComponent:getTeleportTarget()`  
+* `TeleporterComponent:getTriggeredByItem()`  
+* `TeleporterComponent:getTriggeredByMonster()`  
+* `TeleporterComponent:getTriggeredByParty()`  
+* `TeleporterComponent:getTriggeredBySpell()`  
+* `TeleporterComponent:setSpin(spin)`  
+* `TeleporterComponent:setTeleportTarget(level, x, y, elevation)`  
+* `TeleporterComponent:setTriggeredByItem(boolean)`  
+* `TeleporterComponent:setTriggeredByMonster(boolean)`  
+* `TeleporterComponent:setTriggeredByParty(boolean)`  
+* `TeleporterComponent:setTriggeredBySpell(boolean)`  
+
+
+# TentacleBrainComponent (BrainComponent)
 
 Implements AI for Tentacles.
 
-### TentacleHideComponent (Component)
 
-### ThornWallComponent (Component)
+# TentacleHideComponent (Component)
 
-### ThrowAttackComponent (ItemActionComponent)
+
+# ThornWallComponent (Component)
+
+
+# ThrowAttackComponent (ItemActionComponent)
 
 Implements throw attack action for items. When thrown, a Projectile component is dynamically created and added to the thrown item.
-* **:getAttackPower()** 	
-* **:getAttackSound()** 	
-* **:getBaseDamageStat()** 	Get base statistic used for computing damage modifier (default “strength”)
-* **:getRequiredLevel()** 	
-* **:getSkill()** 	
-* **:getSwipe()** 	
-* **:setAttackPower(number)** 	
-* **:setAttackSound(string)** 	
-* **:setBaseDamageStat(string)** 	Set base statistic used for computing damage modifier (default “strength”)
-* **:setRequiredLevel(number)** 	
-* **:setSkill(string)** 	
-* **:setSwipe(string)** 	
-* **.onPostAttack(self, champion, slot)** 	
 
-### TileDamagerComponent (Component)
+* `ThrowAttackComponent:getAttackPower()`  
+* `ThrowAttackComponent:getAttackSound()`  
+* `ThrowAttackComponent:getBaseDamageStat()`  
+Get base statistic used for computing damage modifier (default “strength”)
+* `ThrowAttackComponent:getRequiredLevel()`  
+* `ThrowAttackComponent:getSkill()`  
+* `ThrowAttackComponent:getSwipe()`  
+* `ThrowAttackComponent:setAttackPower(number)`  
+* `ThrowAttackComponent:setAttackSound(string)`  
+* `ThrowAttackComponent:setBaseDamageStat(string)`  
+Set base statistic used for computing damage modifier (default “strength”)
+* `ThrowAttackComponent:setRequiredLevel(number)`  
+* `ThrowAttackComponent:setSkill(string)`  
+* `ThrowAttackComponent:setSwipe(string)`  
+* `ThrowAttackComponent.onPostAttack(self, champion, slot)`  
+
+
+# TileDamagerComponent (Component)
 
 A TileDamager damages party, monsters and obstacles in the same square when activated. TileDamagers can be one shot or cause damage as long as the target stays in the same space.
-* **:getAttackPower()** 	Get strength of the attack
-* **:getCameraShake()** 	Get whether camera should be shaked when party is hit
-* **:getCastByChampion()** 	Get champion ordinal if the spell was cast by a champion
-* **:getDamageFlags()** 	Get special damage flags
-* **:getDamageType()** 	Get damage type of the attack: “physical”, “fire”, “cold”, “shock”, or “poison”
-* **:getDestroyObject()** 	Get whether the game object with burst spell component should be destroyed when component is triggered
-* **:getRepeatCount()** 	
-* **:getRepeatDelay()** 	
-* **:getScreenEffect()** 	Get name of the on-screen particle effect to play when party is hit
-* **:getSound()** 	Get name of the sound effect to play
-* **:setAttackPower(number)** 	Set strength of the attack
-* **:setCameraShake(boolean)** 	Set whether camera should be shaked when party is hit
-* **:setCastByChampion(number)** 	Set champion ordinal if the spell was cast by a champion
-* **:setDamageFlags(number)** 	Set special damage flags
-* **:setDamageType(string)** 	Set damage type of the attack: “physical”, “fire”, “cold”, “shock”, or “poison”
-* **:setDestroyObject(number)** 	Set whether the game object with burst spell component should be destroyed when component is triggered
-* **:setRepeatCount(number)** 	
-* **:setRepeatDelay(number)** 	
-* **:setScreenEffect(string)** 	Set name of the on-screen particle effect to play when party is hit
-* **:setSound()** 	Set name of the sound effect to play
-* **.onHitChampion(self, champion)** 	
-* **.onHitMonster(self, monster)** 	
-* **.onHitObstacle(self, obstacle)** 	
 
-### TimerComponent (Component)
+* `TileDamagerComponent:getAttackPower()`  
+Get strength of the attack
+* `TileDamagerComponent:getCameraShake()`  
+Get whether camera should be shaked when party is hit
+* `TileDamagerComponent:getCastByChampion()`  
+Get champion ordinal if the spell was cast by a champion
+* `TileDamagerComponent:getDamageFlags()`  
+Get special damage flags
+* `TileDamagerComponent:getDamageType()`  
+Get damage type of the attack: “physical”, “fire”, “cold”, “shock”, or “poison”
+* `TileDamagerComponent:getDestroyObject()`  
+Get whether the game object with burst spell component should be destroyed when component is triggered
+* `TileDamagerComponent:getRepeatCount()`  
+* `TileDamagerComponent:getRepeatDelay()`  
+* `TileDamagerComponent:getScreenEffect()`  
+Get name of the on-screen particle effect to play when party is hit
+* `TileDamagerComponent:getSound()`  
+Get name of the sound effect to play
+* `TileDamagerComponent:setAttackPower(number)`  
+Set strength of the attack
+* `TileDamagerComponent:setCameraShake(boolean)`  
+Set whether camera should be shaked when party is hit
+* `TileDamagerComponent:setCastByChampion(number)`  
+Set champion ordinal if the spell was cast by a champion
+* `TileDamagerComponent:setDamageFlags(number)`  
+Set special damage flags
+* `TileDamagerComponent:setDamageType(string)`  
+Set damage type of the attack: “physical”, “fire”, “cold”, “shock”, or “poison”
+* `TileDamagerComponent:setDestroyObject(number)`  
+Set whether the game object with burst spell component should be destroyed when component is triggered
+* `TileDamagerComponent:setRepeatCount(number)`  
+* `TileDamagerComponent:setRepeatDelay(number)`  
+* `TileDamagerComponent:setScreenEffect(string)`  
+Set name of the on-screen particle effect to play when party is hit
+* `TileDamagerComponent:setSound()`  
+Set name of the sound effect to play
+* `TileDamagerComponent.onHitChampion(self, champion)`  
+* `TileDamagerComponent.onHitMonster(self, monster)`  
+* `TileDamagerComponent.onHitObstacle(self, obstacle)`  
+
+
+# TimerComponent (Component)
 
 Timer component triggers its onActivate hook periodically. The timer inverval or period can be customized. Timers can act in one shot mode (disable self set) or running mode (disable self not set).
-* **:getCurrentLevelOnly()** 	
-* **:getDisableSelf()** 	
-* **:getTimerInterval(number)** 	
-* **:getTriggerOnStart()** 	
-* **:pause()** 	
-* **:setCurrentLevelOnly(boolean)** 	
-* **:setDisableSelf(boolean)** 	
-* **:setTimerInterval(number)** 	
-* **:setTriggerOnStart(boolean)** 	
-* **:start()** 	
-* **:stop()** 	
-* **.onActivate(self)** 	
 
-### TinyCritterControllerComponent (Component)
+* `TimerComponent:getCurrentLevelOnly()`  
+* `TimerComponent:getDisableSelf()`  
+* `TimerComponent:getTimerInterval(number)`  
+* `TimerComponent:getTriggerOnStart()`  
+* `TimerComponent:pause()`  
+* `TimerComponent:setCurrentLevelOnly(boolean)`  
+* `TimerComponent:setDisableSelf(boolean)`  
+* `TimerComponent:setTimerInterval(number)`  
+* `TimerComponent:setTriggerOnStart(boolean)`  
+* `TimerComponent:start()`  
+* `TimerComponent:stop()`  
+* `TimerComponent.onActivate(self)`  
+
+
+# TinyCritterControllerComponent (Component)
 
 Implements the animation and behavior of tiny critters such as beach crabs.
-* **:getSpeed()** 	Get speed
-* **:getStrafing()** 	Get strafing (true or false)
-* **:setSpeed(number)** 	Set speed
-* **:setStrafing(boolean)** 	Set strafing (true or false)
 
-### ToadBrainComponent (BrainComponent)
+* `TinyCritterControllerComponent:getSpeed()`  
+Get speed
+* `TinyCritterControllerComponent:getStrafing()`  
+Get strafing (true or false)
+* `TinyCritterControllerComponent:setSpeed(number)`  
+Set speed
+* `TinyCritterControllerComponent:setStrafing(boolean)`  
+Set strafing (true or false)
+
+
+# ToadBrainComponent (BrainComponent)
 
 Implements AI for Swamp Toads.
 
-### TorchHolderControllerComponent (Component)
+
+# TorchHolderControllerComponent (Component)
 
 Controller for torch holders. Requires Socket, Light, Sound and Particle components. The controller automatically spawns a new torch at the start of a new game and places it into the Socket component.
-* **:getHasTorch()** 	
-* **:setHasTorch(boolean)** 	
 
-### TorchItemComponent (Component)
+* `TorchHolderControllerComponent:getHasTorch()`  
+* `TorchHolderControllerComponent:setHasTorch(boolean)`  
+
+
+# TorchItemComponent (Component)
 
 Makes an item a torch that burns until it runs out of fuel.
-* **:getFuel()** 	Get fuel for torches and other light sources
-* **:setFuel(number)** 	Set fuel for torches and other light sources
 
-### TricksterBrainComponent (BrainComponent)
+* `TorchItemComponent:getFuel()`  
+Get fuel for torches and other light sources
+* `TorchItemComponent:setFuel(number)`  
+Set fuel for torches and other light sources
+
+
+# TricksterBrainComponent (BrainComponent)
 
 Implements AI for the Trickster.
-* **:setState(state)** 	
-* **.onThinkSpecial(self)** 	
 
-### TurtleBrainComponent (BrainComponent)
+* `TricksterBrainComponent:setState(state)`  
+* `TricksterBrainComponent.onThinkSpecial(self)`  
+
+
+# TurtleBrainComponent (BrainComponent)
 
 Implements AI for Turtles.
 
-### TwigrootBrainComponent (BrainComponent)
+
+# TwigrootBrainComponent (BrainComponent)
 
 Implements AI for Twigroots.
 
-### UggardianBrainComponent (BrainComponent)
+
+# UggardianBrainComponent (BrainComponent)
 
 Implements AI for Uggardians.
 
-### UggardianFlamesComponent (Component)
+
+# UggardianFlamesComponent (Component)
 
 A flaming special effect for creatures. Requires Model component.
-* **:getEmitFromMaterial()** 	
-* **:getParticleSystem()** 	
-* **:setEmitFromMaterial(string)** 	
-* **:setParticleSystem(string)** 	
-* **:stop()** 	
 
-### UsableItemComponent (Component)
+* `UggardianFlamesComponent:getEmitFromMaterial()`  
+* `UggardianFlamesComponent:getParticleSystem()`  
+* `UggardianFlamesComponent:setEmitFromMaterial(string)`  
+* `UggardianFlamesComponent:setParticleSystem(string)`  
+* `UggardianFlamesComponent:stop()`  
+
+
+# UsableItemComponent (Component)
 
 Makes an item Usable by right-clicking on it.
-* **:getCanBeUsedByDeadChampion()** 	
-* **:getEmptyItem()** 	
-* **:getNutritionValue()** 	Get nutrition value, i.e. how much food is restored when item is consumed (range 0-1000)
-* **:getRequirements()** 	
-* **:getSound()** 	Get sound to play when item is consumed
-* **:setCanBeUsedByDeadChampion(boolean)** 	
-* **:setEmptyItem(string)** 	
-* **:setNutritionValue(number)** 	Set nutrition value, i.e. how much food is restored when item is consumed (range 0-1000)
-* **:setRequirements(table)** 	
-* **:setSound(string)** 	Set sound to play when item is consumed
-* **.onUseItem(self, champion)** 	
 
-### ViperRootBrainComponent (BrainComponent)
+* `UsableItemComponent:getCanBeUsedByDeadChampion()`  
+* `UsableItemComponent:getEmptyItem()`  
+* `UsableItemComponent:getNutritionValue()`  
+Get nutrition value, i.e. how much food is restored when item is consumed (range 0-1000)
+* `UsableItemComponent:getRequirements()`  
+* `UsableItemComponent:getSound()`  
+Get sound to play when item is consumed
+* `UsableItemComponent:setCanBeUsedByDeadChampion(boolean)`  
+* `UsableItemComponent:setEmptyItem(string)`  
+* `UsableItemComponent:setNutritionValue(number)`  
+Set nutrition value, i.e. how much food is restored when item is consumed (range 0-1000)
+* `UsableItemComponent:setRequirements(table)`  
+* `UsableItemComponent:setSound(string)`  
+Set sound to play when item is consumed
+* `UsableItemComponent.onUseItem(self, champion)`  
+
+
+# ViperRootBrainComponent (BrainComponent)
 
 Implements AI for Viper Roots.
 
-### WallTextComponent (Component)
+
+# WallTextComponent (Component)
 
 Displays a piece of text in the center of the screen when the object is clicked on. Requires Clickable component.
-* **:getHeight()** 	
-* **:getWallText()** 	
-* **:setHeight(number)** 	
-* **:setWallText(string)** 	
-* **.onShowText(self)** 	
-* **.onDismissText(self)** 	
 
-### WallTriggerComponent (Component)
+* `WallTextComponent:getHeight()`  
+* `WallTextComponent:getWallText()`  
+* `WallTextComponent:setHeight(number)`  
+* `WallTextComponent:setWallText(string)`  
+* `WallTextComponent.onShowText(self)`  
+* `WallTextComponent.onDismissText(self)`  
+
+
+# WallTriggerComponent (Component)
 
 A wall trigger is activated when a projectile hits a wall in the wall trigger’s square. The wall needs to have same facing as the wall trigger. When activated the wall trigger fires its onActivate hooks and connectors.
-* **:getEntityType()** 	
-* **:setEntityType(string)** 	
-* **.onActivate(self)** 	
 
-### WargBrainComponent (BrainComponent)
+* `WallTriggerComponent:getEntityType()`  
+* `WallTriggerComponent:setEntityType(string)`  
+* `WallTriggerComponent.onActivate(self)`  
+
+
+# WargBrainComponent (BrainComponent)
 
 Implements AI for the Wargs.
 
-### WaterSurfaceComponent (Component)
+
+# WaterSurfaceComponent (Component)
 
 Updates the reflection buffer of a water object. There should be max one water surface component per level. Water reflection is very heavy on performance so use it wisely.
-* **:getFogColor()** 	
-* **:getFogDensity()** 	
-* **:getPlaneY()** 	
-* **:getReflectionColor()** 	
-* **:getRefractionColor()** 	
-* **:setFogColor(vec)** 	
-* **:setFogDensity(number)** 	
-* **:setPlaneY(number)** 	
-* **:setReflectionColor(vec)** 	
-* **:setRefractionColor(vec)** 	
 
-### WaterSurfaceMeshComponent (Component)
+* `WaterSurfaceComponent:getFogColor()`  
+* `WaterSurfaceComponent:getFogDensity()`  
+* `WaterSurfaceComponent:getPlaneY()`  
+* `WaterSurfaceComponent:getReflectionColor()`  
+* `WaterSurfaceComponent:getRefractionColor()`  
+* `WaterSurfaceComponent:setFogColor(vec)`  
+* `WaterSurfaceComponent:setFogDensity(number)`  
+* `WaterSurfaceComponent:setPlaneY(number)`  
+* `WaterSurfaceComponent:setReflectionColor(vec)`  
+* `WaterSurfaceComponent:setRefractionColor(vec)`  
+
+
+# WaterSurfaceMeshComponent (Component)
 
 Collects all water tiles in the level and creates an animated mesh covering all the tiles.
-* **:getMaterial()** 	
-* **:getUnderwaterMaterial()** 	
-* **:getWaterLevel()** 	
-* **:setMaterial(string)** 	
-* **:setUnderwaterMaterial(string)** 	
 
-### WizardBrainComponent (BrainComponent)
+* `WaterSurfaceMeshComponent:getMaterial()`  
+* `WaterSurfaceMeshComponent:getUnderwaterMaterial()`  
+* `WaterSurfaceMeshComponent:getWaterLevel()`  
+* `WaterSurfaceMeshComponent:setMaterial(string)`  
+* `WaterSurfaceMeshComponent:setUnderwaterMaterial(string)`  
+
+
+# WizardBrainComponent (BrainComponent)
 
 Implements AI for the Wizard.
 
-### XeloroidBrainComponent (BrainComponent)
+
+# XeloroidBrainComponent (BrainComponent)
 
 Implements AI for Xeloroids.
 
-### ZarchtonBrainComponent (BrainComponent)
+
+# ZarchtonBrainComponent (BrainComponent)
 
 Implements AI for Zarchtons.
