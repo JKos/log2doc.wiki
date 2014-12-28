@@ -1,3 +1,14 @@
+# Champion conditions
+
+```lua
+{
+"burdened","cursed","dead","diseased","overloaded","paralyzed","petrified","poison",
+"slow","starving","bear_form","haste","invisibility","level_up","rage","water_breathing",
+"fire_shield","frost_shield","poison_shield","protective","_shield","shock_shield",
+"chest_wound","feet_wound","head_wound","left_hand_wound","leg_wound","right_hand_wound"
+}
+```
+
 Category | Name | Description | Default value | Notes
 -------- | ---- | ----------- | ------------- | -----
 Negative | burdened | Burdened: Movement speed is reduced and food consumption is increased. | - |
