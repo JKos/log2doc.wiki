@@ -118,7 +118,14 @@ See the [Conditions page](https://github.com/JKos/log2doc/wiki/Conditions) for a
 
 
 # DamageFlags
+Helper object for [damageTile](https://github.com/JKos/log2doc/wiki/Global-functions#damagetilelevel-x-y-direction-elevation-flags-damagetype-power) function.
 
+Usage example:
+```lua
+ local flags = DamageFlags.Impact + DamageFlags.CameraShake + DamageFlags.Champion1
+ local target = herder_1
+ damageTile(target.level, target.x, target.y, target.direction, target.elevation, flags, "physical", 10)
+```
 * `DamageFlags.Impact = 1`  
 * `DamageFlags.OngoingDamage = 2`  
 * `DamageFlags.Champion1 = 4`  
