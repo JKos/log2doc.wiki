@@ -1,69 +1,167 @@
+# Index
+
+* [`damageTile`](#damagetile)
+* [`delayedCall`](#delayedcall)
+* [`findEntity`](#findentity)
+* [`getDirection`](#getdirection)
+* [`getForward`](#getforward)
+* [`getMouseItem`](#getmouseitem)
+* [`hudPrint`](#hudprint)
+* [`iff`](#iff)
+* [`playSound`](#playsound)
+* [`playSoundAt`](#playsoundat)
+* [`print`](#print)
+* [`rollDamage`](#rolldamage)
+* [`setMouseItem`](#setmouseitem)
+* [`shootProjectile`](#shootprojectile)
+* [`spawn`](#spawn)
+* [`toLocal`](#tolocal)
+* [`vec`](#vec)
 
 
-### print(…)
+# print
+
+`print(...)`
+
 Prints all arguments to the console.
 
-### iff(cond, a, b)
-Returns a if cond is true, otherwise returns b.
 
-### vec(x, y, z, w)
-Returns a new vector. All components are optional and default to zero.
+# iff
 
-### getForward(direction)
+`iff(cond, a, b)`
+
+Returns `a` if `cond` is **true**, otherwise returns `b`.
+
+
+# vec
+
+`vec(x, y, z, w)`
+
+Returns a new vector. All components are optional and default to 0.
+
+
+# getForward
+
+`getForward(direction)`
+
 Converts direction, a number between 0 and 3 corresponding to a compass direction, to delta-x and delta-y values.
 
-### getDirection(dx, dy)
 
-### toLocal(ox, oy, facing, x, y)
-Given original X and Y coordinates, facing, and new X and Y coordinates, returns delta X and delta Y values local to facing. For example, toLocal(1,2,0,3,5) returns (2,-3), the X and Y movement necessary for a party facing north to get from (1,2) to (3,5).
+# getDirection
 
-### delayedCall(receiver, delay, msg,...)
+`getDirection(dx, dy)`
+
+
+# toLocal
+
+`toLocal(ox, oy, facing, x, y)`
+
+Given original X and Y coordinates, facing, and new X and Y coordinates, returns delta X and delta Y values local to facing. For example, `toLocal(1,2,0,3,5)` returns (2,-3), the X and Y movement necessary for a party facing north to get from (1,2) to (3,5).
+
+
+# delayedCall
+
+`delayedCall(receiver, delay, msg, ...)`
+
 Executes receiver.msg method after delay in seconds. Accepts variable number of arguments, but all arguments must be numbers or strings.
+
 Example:
 
-`delayedCall("my_script", 1, "doSomething","argument1") `
+```lua
+delayedCall("my_script", 1, "doSomething","argument1")
+```
 
-### spawn(object, level, x, y, facing, elevation, [id])
-Spawns a new object at given position on a dungeon level where x and y specify the x- and y-coordinates on the map and level is a level index. facing must be a number between 0 and 3 and it indicates the following directions: 0=north, 1=east, 2=south, 3=west. id parameter is optional. If given it must be an unique id in the context of the dungeon. If not given an unique id is automatically generated.
 
-### findEntity(id)
-Returns an entity with given name or nil if no such entity exists.
+# spawn
 
-### hudPrint(text)
+`spawn(object, level, x, y, facing, elevation, [id])`
+
+Spawns a new object at given position on a dungeon level where `x` and `y` specify the x- and y-coordinates on the map and `level` is a level index. `facing` must be a number between 0 and 3 and it indicates the following directions: 0=north, 1=east, 2=south, 3=west. `id` parameter is optional. If given it must be an unique id in the context of the dungeon. If not given an unique id is automatically generated.
+
+
+# findEntity
+
+`findEntity(id)`
+
+Returns an entity with given id or **nil** if no such entity exists.
+
+
+# hudPrint
+
+`hudPrint(text)`
+
 Prints a line of text to the text area at the bottom of the screen.
 
-### setMouseItem(item)
-Sets the given item as mouse item, or destroys the mouse item if item is nil.
 
-### getMouseItem()
-Returns the “mouse item”, the item attached to the mouse pointer. If there is no mouse item, nil is returned.
+# setMouseItem
 
-### playSound(sound)
-Plays a sound effect. sound must be a name of a built-in or custom sound effect.
+`setMouseItem(item)`
 
-### playSoundAt(sound, level, x, y)
-Plays a sound effect at given position. sound must be a name of a built-in or custom sound effect.
+Sets the given item as mouse item, or destroys the mouse item if item is **nil**.
 
-### rollDamage(power)
+
+# getMouseItem
+
+`getMouseItem()`
+
+Returns the "mouse item", the item attached to the mouse pointer. If there is no mouse item, **nil** is returned.
+
+
+# playSound
+
+`playSound(sound)`
+
+Plays a sound effect. `sound` must be a name of a built-in or custom sound effect.
+
+
+# playSoundAt
+
+`playSoundAt(sound, level, x, y)`
+
+Plays a sound effect at given position. `sound` must be a name of a built-in or custom sound effect.
+
+
+# rollDamage
+
+`rollDamage(power)`
+
 Returns a random amount of damage for an attack with given power.
 
-### damageTile(level, x, y, direction, elevation, flags, damageType, power)
-Damages all creatures including the party in a given tile. direction specifies the direction of the attack for projectiles or melee attacks (0=north, 1=east, 2=south, 3=west). damageType must be one of the following: “physical”, “fire”, “poison”, “cold”, “shock”. Damage is rolled individually for all creatures using the power as base value. See also DamageFlags.
 
-### shootProjectile(projectile, level, x, y, direction, speed, gravity, velocityUp, offsetX, offsetY, offsetZ, attackPower, ignoreEntity, fragile, championOrdinal)
+# damageTile
+
+`damageTile(level, x, y, direction, elevation, flags, damageType, power)`
+
+Damages all creatures including the party in a given tile. `direction` specifies the direction of the attack for projectiles or melee attacks (0=north, 1=east, 2=south, 3=west). `damageType` must be one of the following: `"physical"`, `"fire"`, `"poison"`, `"cold"`, `"shock"`. Damage is rolled individually for all creatures using the power as base value. See also [`DamageFlags`](https://github.com/JKos/log2doc/wiki/Objects-and-Classes#damageflags).
+
+
+# shootProjectile
+
+`shootProjectile(projectile, level, x, y, direction, speed, gravity, velocityUp, offsetX, offsetY, offsetZ, attackPower, ignoreEntity, fragile, championOrdinal)`
+
 **DOESN'T WORK IN LOG2**
 
 Shoots a projectile item. The parameters are:
 
-* **projectile**: the name of the item to shoot.
-* **level,x,y**: the initial position of the projectile in a level.
-* **direction**: the shooting direction (0=north, 1=east, 2=south, 3=west).
-* **speed**: the speed of the projectile (metres/second). Typical values around 10.
-* **gravity**: the gravity force in y-direction. Typical values around 0.
-* **velocityUp**: the initial velocity in y-direction. Typically set to 0.
-* **offsetX,offsetY,offsetZ**: 3D offset in world space from the center of cell.
-* **attackPower**: attack power of the projectile.
-* **ignoreEntity**: the entity to be ignored for collisions (or nil if the entity should not ignore any collisions).
-* **fragile**: a boolean flag, if set the projectile is destroyed on impact.
-* **championOrdinal: a champion ordinal number, used for dealing experience points. This parameter is optional.
-
+* `projectile`  
+The name of the item to shoot.
+* `level, x, y`  
+The initial position of the projectile in a level.
+* `direction`  
+The shooting direction (0=north, 1=east, 2=south, 3=west).
+* `speed`  
+The speed of the projectile (metres/second). Typical values around 10.
+* `gravity`  
+The gravity force in y-direction. Typical values around 0.
+* `velocityUp`  
+The initial velocity in y-direction. Typically set to 0.
+* `offsetX, offsetY, offsetZ`  
+3D offset in world space from the center of cell.
+* `attackPower`  
+Attack power of the projectile.
+* `ignoreEntity`  
+The entity to be ignored for collisions (or **nil** if the entity should not ignore any collisions).
+* `fragile`  
+A boolean flag, if set the projectile is destroyed on impact.
+* `championOrdinal`  
+A champion ordinal number, used for dealing experience points. This parameter is optional.
