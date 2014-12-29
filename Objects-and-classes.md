@@ -118,7 +118,7 @@ See the [Conditions page](https://github.com/JKos/log2doc/wiki/Conditions) for a
 
 
 # DamageFlags
-Helper object for [damageTile](https://github.com/JKos/log2doc/wiki/Global-functions#damagetilelevel-x-y-direction-elevation-flags-damagetype-power) function.
+Helper object for [damageTile](https://github.com/JKos/log2doc/wiki/Global-functions#damagetile) function.
 
 Usage example:
 ```lua
