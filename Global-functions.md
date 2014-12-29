@@ -19,44 +19,11 @@
 * [`vec`](#vec)
 
 
-# print
+# damageTile
 
-`print(...)`
+`damageTile(level, x, y, direction, elevation, flags, damageType, power)`
 
-Prints all arguments to the console.
-
-
-# iff
-
-`iff(cond, a, b)`
-
-Returns `a` if `cond` is **true**, otherwise returns `b`.
-
-
-# vec
-
-`vec(x, y, z, w)`
-
-Returns a new vector. All components are optional and default to 0.
-
-
-# getForward
-
-`getForward(direction)`
-
-Converts direction, a number between 0 and 3 corresponding to a compass direction, to delta-x and delta-y values.
-
-
-# getDirection
-
-`getDirection(dx, dy)`
-
-
-# toLocal
-
-`toLocal(ox, oy, facing, x, y)`
-
-Given original X and Y coordinates, facing, and new X and Y coordinates, returns delta X and delta Y values local to facing. For example, `toLocal(1,2,0,3,5)` returns (2,-3), the X and Y movement necessary for a party facing north to get from (1,2) to (3,5).
+Damages all creatures including the party in a given tile. `direction` specifies the direction of the attack for projectiles or melee attacks (0=north, 1=east, 2=south, 3=west). `damageType` must be one of the following: `"physical"`, `"fire"`, `"poison"`, `"cold"`, `"shock"`. Damage is rolled individually for all creatures using the power as base value. See also [`DamageFlags`](https://github.com/JKos/log2doc/wiki/Objects-and-Classes#damageflags).
 
 
 # delayedCall
@@ -72,18 +39,30 @@ delayedCall("my_script", 1, "doSomething","argument1")
 ```
 
 
-# spawn
-
-`spawn(object, level, x, y, facing, elevation, [id])`
-
-Spawns a new object at given position on a dungeon level where `x` and `y` specify the x- and y-coordinates on the map and `level` is a level index. `facing` must be a number between 0 and 3 and it indicates the following directions: 0=north, 1=east, 2=south, 3=west. `id` parameter is optional. If given it must be an unique id in the context of the dungeon. If not given an unique id is automatically generated.
-
-
 # findEntity
 
 `findEntity(id)`
 
 Returns an entity with given id or **nil** if no such entity exists.
+
+
+# getDirection
+
+`getDirection(dx, dy)`
+
+
+# getForward
+
+`getForward(direction)`
+
+Converts direction, a number between 0 and 3 corresponding to a compass direction, to delta-x and delta-y values.
+
+
+# getMouseItem
+
+`getMouseItem()`
+
+Returns the "mouse item", the item attached to the mouse pointer. If there is no mouse item, **nil** is returned.
 
 
 # hudPrint
@@ -93,18 +72,11 @@ Returns an entity with given id or **nil** if no such entity exists.
 Prints a line of text to the text area at the bottom of the screen.
 
 
-# setMouseItem
+# iff
 
-`setMouseItem(item)`
+`iff(cond, a, b)`
 
-Sets the given item as mouse item, or destroys the mouse item if item is **nil**.
-
-
-# getMouseItem
-
-`getMouseItem()`
-
-Returns the "mouse item", the item attached to the mouse pointer. If there is no mouse item, **nil** is returned.
+Returns `a` if `cond` is **true**, otherwise returns `b`.
 
 
 # playSound
@@ -121,6 +93,13 @@ Plays a sound effect. `sound` must be a name of a built-in or custom sound effec
 Plays a sound effect at given position. `sound` must be a name of a built-in or custom sound effect.
 
 
+# print
+
+`print(...)`
+
+Prints all arguments to the console.
+
+
 # rollDamage
 
 `rollDamage(power)`
@@ -128,11 +107,11 @@ Plays a sound effect at given position. `sound` must be a name of a built-in or 
 Returns a random amount of damage for an attack with given power.
 
 
-# damageTile
+# setMouseItem
 
-`damageTile(level, x, y, direction, elevation, flags, damageType, power)`
+`setMouseItem(item)`
 
-Damages all creatures including the party in a given tile. `direction` specifies the direction of the attack for projectiles or melee attacks (0=north, 1=east, 2=south, 3=west). `damageType` must be one of the following: `"physical"`, `"fire"`, `"poison"`, `"cold"`, `"shock"`. Damage is rolled individually for all creatures using the power as base value. See also [`DamageFlags`](https://github.com/JKos/log2doc/wiki/Objects-and-Classes#damageflags).
+Sets the given item as mouse item, or destroys the mouse item if item is **nil**.
 
 
 # shootProjectile
@@ -165,3 +144,24 @@ The entity to be ignored for collisions (or **nil** if the entity should not ign
 A boolean flag, if set the projectile is destroyed on impact.
 * `championOrdinal`  
 A champion ordinal number, used for dealing experience points. This parameter is optional.
+
+
+# spawn
+
+`spawn(object, level, x, y, facing, elevation, [id])`
+
+Spawns a new object at given position on a dungeon level where `x` and `y` specify the x- and y-coordinates on the map and `level` is a level index. `facing` must be a number between 0 and 3 and it indicates the following directions: 0=north, 1=east, 2=south, 3=west. `id` parameter is optional. If given it must be an unique id in the context of the dungeon. If not given an unique id is automatically generated.
+
+
+# toLocal
+
+`toLocal(ox, oy, facing, x, y)`
+
+Given original X and Y coordinates, facing, and new X and Y coordinates, returns delta X and delta Y values local to facing. For example, `toLocal(1,2,0,3,5)` returns (2,-3), the X and Y movement necessary for a party facing north to get from (1,2) to (3,5).
+
+
+# vec
+
+`vec(x, y, z, w)`
+
+Returns a new vector. All components are optional and default to 0.
