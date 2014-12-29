@@ -28,14 +28,14 @@ Damages all creatures including the party in a given tile. `direction` specifies
 
 # delayedCall
 
-`delayedCall(receiver, delay, msg, ...)`
+`delayedCall(receiver, delay, functionName, ...)`
 
-Executes receiver.msg method after delay in seconds. Accepts variable number of arguments, but all arguments must be numbers or strings.
+Executes `receiver.script.functionName(...)` after `delay` in seconds. Accepts a variable number of arguments, but all arguments must be numbers or strings.
 
 Example:
 
 ```lua
-delayedCall("my_script", 1, "doSomething","argument1")
+delayedCall("my_script_entity", 1.5, "doTheThing", "argument1", "argument2")
 ```
 
 
