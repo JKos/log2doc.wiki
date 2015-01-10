@@ -278,9 +278,13 @@ The tile number can be 0 (ground), 1 (grassy_ground), 2 (water), 3 (wall), 4 (ro
 
 # MersenneTwister
 
-* `MersenneTwister.create(seed)`  
-* `MersenneTwister.random()`  
-* `MersenneTwister.randomInt(min, max)`  
+* `MersenneTwister.create(number)`  
+Returns a seed required to generate a random number. Time.systemTime() supplies an effective number.
+* `MersenneTwister.random(seed)`  
+Generates a random real number between 0 and 1. Seed is supplied by MersenneTwister.create(number).
+* `MersenneTwister.randomInt(seed, min, max)`  
+Generates a random integer between the given numbers min and max. Seed is supplied by MersenneTwister.create(number).  
+e.g. _MersenneTwister.randomInt(MersenneTwister.create(Time.systemTime()), 1, 10)_ will return a random integer from 1 to 10.
 
 
 # MaterialEx
