@@ -250,7 +250,8 @@ Contains all entities (also known as GameObjects) of a dungeon level. Map size i
 
 * `Map:allEntities()`  
 Returns values for iterating over all entities in the map like this: `for entity in Dungeon.getMap(1):allEntities() do ... end`
-* `Map:checkLineOfFire(number, number, number, number, number)`  
+* `Map:checkLineOfFire(x1, y1, x2, y2, elevation)`  
+This function returns true if line of sight is possible between the two points at a given elevation.  Note, only one elevation is used, therefore, line of sight will only be calculated across squares of the same elevation.
 * `Map:checkLineOfSight(number, number, number, number, number)`  
 * `Map:checkObstacle(GameObject, facing)`  
 Can return `"door"`, `"dynamic_obstacle"`, `"obstacle"`, `"wall"` or **nil**.
