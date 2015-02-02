@@ -33,6 +33,7 @@ party.party:getChampion(1)
 * `Champion:attack(number, boolean)`  
 * `Champion:carriedItems()`  
 * `Champion:castSpell(number)`  
+"number" is the gesture number representing the icons you would use to cast the spell.  Example, castSpell(1236), will cast Fireball.
 * `Champion:consumeFood(amount)`  
 * `Champion:damage(dmg, damageType)`  
 * `Champion:gainExp(xp)`  
