@@ -312,7 +312,9 @@ Get whether the monster can sense invisible things (such as invisible party memb
 * `BrainComponent:getSight()`  
 Get maximum sight range in squares.
 * `BrainComponent:goTo(string)`  
+A game object ID that the monster will try to reach.  It must be an object on the current level or this command is ignored.
 * `BrainComponent:here(string)`  
+A Boolean is returned and is true if the monster has reached the square containing the specified game object ID as string.
 * `BrainComponent:isSafeTile(x, y)`  
 * `BrainComponent:meleeAttack()`  
 * `BrainComponent:moveBackward()`  
@@ -324,7 +326,8 @@ Get maximum sight range in squares.
 * `BrainComponent:pickUpItem(string, boolean)`  
 * `BrainComponent:pursuit()`  
 * `BrainComponent:rangedAttack()`  
-* `BrainComponent:seek(number)`  
+* `BrainComponent:seek(x, y)`  
+Specifies the current map square that the monster will try to move to.  If he determines he cannot reach this square, this command is ignored.
 * `BrainComponent:setAllAroundSight(boolean)`  
 Set whether the monster can see in any direction.
 * `BrainComponent:setMorale(number)`  
