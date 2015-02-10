@@ -286,8 +286,10 @@ Base-class for all monster brains. You can either use one of the built in brains
 * `BrainComponent.partyAhead`  
 * `BrainComponent.partyOnLevel`  
 * `BrainComponent.partyLastSeen`  
+This is the game time in seconds (and sub-seconds) when the party was last seen.  It will always increase or stay the same if not seen.
 * `BrainComponent.partyDistY`  
 * `BrainComponent.partyDistX`  
+The partyDistX and partyDistY is the distance in squares to the party.  Note, they will be negative if the party is east or south.
 * `BrainComponent.partyY`  
 * `BrainComponent.partyX`  
 
