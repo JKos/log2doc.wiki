@@ -295,6 +295,7 @@ Base-class for all monster brains. You can either use one of the built in brains
 
 * `BrainComponent:alert()`  
 * `BrainComponent:carrying(string)`  
+Returns true or false if the monster is holding game object matching the ID of the string passed in.
 * `BrainComponent:changeAltitude()`  
 * `BrainComponent:charge()`  
 * `BrainComponent:circleStrafeHesitate()`  
