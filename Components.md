@@ -1379,6 +1379,8 @@ Makes the object a monster. Requires Model, Animation and a brain component. Mos
 * `MonsterComponent:addItem(item)`  
 * `MonsterComponent:addTrait(trait)`  
 * `MonsterComponent:attack()`  
+* `MonsterComponent:contents()`  
+Returns a function that can be executed like ipairs(iterator, object) returning all of the items held by the monster.  Note you need to reference names and ids with "go" since they are returning item components.
 * `MonsterComponent:die()`  
 * `MonsterComponent:dropAllItems()`  
 * `MonsterComponent:getCapsuleHeight()`  
