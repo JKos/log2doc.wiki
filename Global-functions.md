@@ -49,14 +49,12 @@ Returns an entity with given id or **nil** if no such entity exists.
 # getDirection
 
 `getDirection(dx, dy)`
-
+Converts a delta-x and delta-y value (these are positive or negative differences in two square's coordinates) to a corresponding compass direction (0 to 3).  
 
 # getForward
 
 `getForward(direction)`
-
 Converts direction, a number between 0 and 3 corresponding to a compass direction, to delta-x and delta-y values.
-
 
 # getMouseItem
 
