@@ -1653,6 +1653,7 @@ The singular party component that holds the four champions. Champion's position 
 * `PartyComponent:grapple(time)`  
 * `PartyComponent:heal()`  
 * `PartyComponent:isCarrying(string)`  
+Returns a boolean if the anyone in the party is carrying an object whose "name" is equal to the string passed in.  This also includes if an object of that name is in a container held by the party.
 * `PartyComponent:isClimbing()`  
 * `PartyComponent:isFalling()`  
 * `PartyComponent:isMoving()`  
