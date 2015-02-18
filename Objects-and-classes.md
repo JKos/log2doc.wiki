@@ -32,6 +32,7 @@ party.party:getChampion(1)
 * `Champion:addTrait(name)`  
 * `Champion:attack(number, boolean)`  
 * `Champion:carriedItems()`  
+Function returns an iterator (like ipairs).  1st value is the ItemSlot number where the item is carried.  2nd number is the ItemCmponent of the item in that slot.
 * `Champion:castSpell(number)`  
 "number" is the gesture number representing the icons you would use to cast the spell.  Example, castSpell(1236), will cast Fireball.
 * `Champion:consumeFood(amount)`  
