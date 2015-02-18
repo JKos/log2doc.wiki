@@ -181,11 +181,12 @@ GameObject is a container for Components. A GameObject has a position and orient
 * `GameObject:getComponent(name)`  
 * `GameObject:getElevation()`  
 * `GameObject:getFullId()`  
+This will return the same value as "id" except when the object is in a surface component (like in a chest for example).  In that case it returns the id of the surface prepended to the id.  Example:  chest_23.gold_key_1
 * `GameObject:getPosition()`  
 * `GameObject:getSubtileOffset()`  
 * `GameObject:getWorldForward()`  
 * `GameObject:getWorldPosition()`  
-Returns a vector.
+Returns 3 values, X, Y and Z for the world position of the object.  World position coordinates have Y-axis as up/down, X-axis is east/west, Z-axis is north/south.  The cube that represent one game square is (3.0 x 3.0 x 3.0) world position units in size.
 * `GameObject:getWorldPositionY()`  
 * `GameObject:getWorldRotation()`  
 * `GameObject:playSound(name)`  
