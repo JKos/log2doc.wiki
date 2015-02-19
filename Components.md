@@ -1529,6 +1529,8 @@ Implements low level movement behavior for monsters.
 * `MonsterMoveComponent:setStrafeRight(boolean)`  
 * `MonsterMoveComponent:setStrafeRightAnimation(string)`  
 * `MonsterMoveComponent:setTurnDir(number)`  
+* `MonsterMoveComponent:onBeginAction(self)`  
+Called when the monster is about to move
 * `MonsterMoveComponent.onUnlinkMonsterGroup(self)`  
 
 
@@ -1561,6 +1563,9 @@ Implements low level turning behavior for monsters.
 * `MonsterTurnComponent:setTurnAroundAnimation(anim)`  
 * `MonsterTurnComponent:setTurnLeftAnimation(anim)`  
 * `MonsterTurnComponent:setTurnRightAnimation(anim)`  
+* `MonsterTurnComponent:onBeginAction(self)`  
+Called when the monster is about to turn.
+
 
 
 # MonsterWarpComponent (Component)
