@@ -30,7 +30,9 @@ party.party:getChampion(1)
 * `Champion:addSkillPoints(amount)`  
 * `Champion:addStatModifier(name, amount)`  
 * `Champion:addTrait(name)`  
-* `Champion:attack(number, boolean)`  
+See [List of traits](https://github.com/JKos/log2doc/wiki/Traits)
+* `Champion:attack(handSlot, specialAttack)`  
+Arguments: handSlot = 1(left hand) or 2(right hand). specialAttack = true or false  
 * `Champion:carriedItems()`  
 Function returns an iterator (like ipairs).  1st value is the ItemSlot number where the item is carried.  2nd number is the ItemCmponent of the item in that slot.
 * `Champion:castSpell(number)`  
