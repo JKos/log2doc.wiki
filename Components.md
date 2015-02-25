@@ -385,11 +385,16 @@ Implements wall button mechanics for an object. Requires Clickable and Animation
 # CameraComponent (Component)
 
 Custom camera component for rendering from arbitrary view point.
-
+* `CameraComponent:setFov()` Beta 2.2.4
+* `CameraComponent:setNearClip()` Beta 2.2.4
+* `CameraComponent:setFarClip()` Beta 2.2.4
+* `CameraComponent:getFov()` Beta 2.2.4
+* `CameraComponent:getNearClip()` Beta 2.2.4
+* `CameraComponent:getFarClip()` Beta 2.2.4
 * `CameraComponent.onUpdate(self)`  
 
 
-CameraShakeComponent (Component)
+# CameraShakeComponent (Component)
 
 
 # CastSpellComponent (ItemActionComponent)
