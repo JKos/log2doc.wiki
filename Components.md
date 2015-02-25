@@ -2038,6 +2038,7 @@ Returns an iterator function of iterate index and object (like `ipairs`).  Each 
 * `SurfaceComponent:getSize()`  
 * `SurfaceComponent:setDebugDraw(boolean)`  
 * `SurfaceComponent:setSize(vec)`  
+* `SurfaceComponent.onAcceptItem(self, item)` Beta 2.2.4
 * `SurfaceComponent.onInsertItem(self, item)`  
 * `SurfaceComponent.onRemoveItem(self, item)`  
 
