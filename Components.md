@@ -1675,11 +1675,13 @@ Returns a boolean if the anyone in the party is carrying an object whose "name" 
 * `PartyComponent:turn()` Beta 2.2.4
 * `PartyComponent:wakeUp(restInterrupted)`  
 * `PartyComponent.onCastSpell(self, champion, spell)`  
+* `PartyComponent.onClickItemSlot(self, champion, container, slot, button)`  Beta 2.2.4
 * `PartyComponent.onDamage(self, champion, damage, damageType)`  
 * `PartyComponent.onDie(self, champion)`  
 * `PartyComponent.onAttack(self, champion, action, slot)`  
 * `PartyComponent.onLevelUp(self, champion)`  
 * `PartyComponent.onReceiveCondition(self, champion, condition)`  
+* `PartyComponent.onDrawAttackPanel(self, champion, context, x, y)`  Beta 2.2.4
 * `PartyComponent.onDrawGui(self, context)`  
 * `PartyComponent.onDrawInventory(self, context, champion)`  
 * `PartyComponent.onDrawStats(self, context, champion)`  
