@@ -1655,19 +1655,24 @@ The singular party component that holds the four champions. Champion's position 
 
 * `PartyComponent:getChampion(index)`  
 * `PartyComponent:getChampionByOrdinal(ordinal)`  
+* `PartyComponent:getMovementSpeed()` Beta 2.2.4
 * `PartyComponent:grapple(time)`  
 * `PartyComponent:heal()`  
 * `PartyComponent:isCarrying(string)`  
 Returns a boolean if the anyone in the party is carrying an object whose "name" is equal to the string passed in.  This also includes if an object of that name is in a container held by the party.
 * `PartyComponent:isClimbing()`  
 * `PartyComponent:isFalling()`  
+* `PartyComponent:isIdle()` Beta 2.2.4
 * `PartyComponent:isMoving()`  
 * `PartyComponent:isResting()`  
 * `PartyComponent:knockback(direction)`  
+* `PartyComponent:move()` Beta 2.2.4
 * `PartyComponent:playScreenEffect(filename)`  
 * `PartyComponent:rest()`  
+* `PartyComponent:setMovementSpeed()` Beta 2.2.4
 * `PartyComponent:shakeCamera(..., number)`
 * `PartyComponent:swapChampions(i, j)`  
+* `PartyComponent:turn()` Beta 2.2.4
 * `PartyComponent:wakeUp(restInterrupted)`  
 * `PartyComponent.onCastSpell(self, champion, spell)`  
 * `PartyComponent.onDamage(self, champion, damage, damageType)`  
