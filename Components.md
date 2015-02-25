@@ -2060,6 +2060,7 @@ Transports the party, monsters, items and spells to another location in the game
 
 * `TeleporterComponent:getSpin()`  
 * `TeleporterComponent:getTeleportTarget()`  
+As of 2.2.4:  Returns multiple values:  level, x, y, elevation
 * `TeleporterComponent:getTriggeredByItem()`  
 * `TeleporterComponent:getTriggeredByMonster()`  
 * `TeleporterComponent:getTriggeredByParty()`  
