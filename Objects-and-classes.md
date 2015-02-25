@@ -172,7 +172,8 @@ The time is a number between 0 and 1.99.  0 represents the break of dawn, 0.5 is
 * `GameMode.showImage(filename)`  
 * `GameMode.unlockAchievement(name)`  
 This will unlock a Steam achievement for Grimrock 2.  The achievement name does not directly correspond to what it is called in Steam.  (Added for completeness - modders shouldn't, and probably can't, use this function.)
-
+* `GameMode.setGameFlags(flag, value)`  Beta 2.2.4
+* `GameMode.getGameFlags(flag)`   (possible flags are PauseGame, HideGui, DisableMovement, DisableMouseLook, DisableMonsterAI and DisableKeyboardShortcuts)
 
 # GameObject
 
