@@ -240,6 +240,8 @@ Button values: 0 (left), 1 (middle), 2 (right)
 * `GraphicsContext.inverseTransformVector()` Beta 2.2.4
 * `GraphicsContext.drawGuiItem(item, x, y)` Beta 2.2.4
 * `GraphicsContext.drawGuiItem2(item, x, y, srcX, srcY, srcWidth, srcHeight, width, height)` Beta 2.2.4
+      See the list of [GuiItems](https://github.com/JKos/log2doc/wiki/GuiItems)
+
 
 # ItemSlot
 
