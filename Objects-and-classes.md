@@ -280,6 +280,7 @@ The coordinates are relative.
 * `Map:getCeilingElevation(x, y)`  
 * `Map:getElevation(x, y)`  
 * `Map:getHeight()`  
+* `Map:getLevel()`  Beta 2.2.1
 * `Map:getLevelCoord()`  
 * `Map:getModuleHeight()`  
 * `Map:getName()`  
