@@ -11,3 +11,4 @@
 * [Conditions](https://github.com/JKos/log2doc/wiki/Conditions)
 * [Sounds](https://github.com/JKos/log2doc/wiki/Sounds)
 * [Traits](https://github.com/JKos/log2doc/wiki/Traits)
+* [GuiItems](https://github.com/JKos/log2doc/wiki/GuiItems)
