@@ -9,6 +9,48 @@ Defines a new animation event. desc is a table with the following fields:
 * **frame**:(optional) a frame number in the animation to attach the event to (one frame equals 1/30th of a second).
 * **normalizedTime**:(optional) normalized time of the event in range 0-1 to be used instead of frame (0 = start of animation, 1 = end of animation).
 
+### defineCondition(desc)
+* **name**: 
+* **uiName**: 
+* **description**:
+* **icon**: 
+* **iconAtlas**: 
+* **beneficial**: 
+* **harmful**: 
+* **tickInterval**: 
+* **onStart**: 
+* **onStop**: 
+* **onRecomputeStats**: 
+* **onTick**:
+
+Example: 
+```lua
+defineCondition{
+   name = "gloegg_infused",
+   uiName = "Gloegg Infused",
+   description = "Vitality +10, Willpower -10",
+   icon = 1,
+   iconAtlas = "mod_assets/textures/conditions.tga",
+   beneficial = true,
+   harmful = false,
+   tickInterval = 1,
+   onStart = function(self, champion)
+      hudPrint(champion:getName().." is infused with the power of Gloegg!")
+      self:setDuration(10)
+   end,
+   onStop = function(self, champion)
+      hudPrint(champion:getName().." feels weak!")
+   end,
+   onRecomputeStats = function(self, champion)
+      champion:addStatModifier("vitality", 10)
+      champion:addStatModifier("willpower", -10)
+   end,
+   onTick = function(self, champion)
+      print(self:getDuration().." seconds remaining.")
+   end,
+}
+```
+
 ### defineObject(desc)
 Defines a new entity type or replaces an existing definition. desc is a table with the following fields:
 
