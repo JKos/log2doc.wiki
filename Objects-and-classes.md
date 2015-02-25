@@ -88,6 +88,7 @@ Champions' position in the party can change when party formation is changed, how
 * `Champion:removeItem(item)`  
 * `Champion:removeItemFromSlot(slot)`  
 * `Champion:removeTrait(name)`  
+* `Champion:resetExp()` Beta 2.2.3
 * `Champion:setBaseStat(name, value`  
 * `Champion:setClass(class)`  
 * `Champion:setCondition(name)`  
@@ -228,7 +229,16 @@ Button values: 0 (left), 1 (middle), 2 (right)
 * `GraphicsContext.height`  
 * `GraphicsContext.mouseX`  
 * `GraphicsContext.mouseY`  
-
+* `GraphicsContext.getLineHeight()` Beta 2.2.4
+* `GraphicsContext.translate()` Beta 2.2.4
+* `GraphicsContext.scale()` Beta 2.2.4
+* `GraphicsContext.resetTransform()` Beta 2.2.4
+* `GraphicsContext.transformPoint()` Beta 2.2.4
+* `GraphicsContext.transformVector()` Beta 2.2.4
+* `GraphicsContext.inverseTransformPoint()` Beta 2.2.4
+* `GraphicsContext.inverseTransformVector()` Beta 2.2.4
+* `GraphicsContext.drawGuiItem(item, x, y)` Beta 2.2.4
+* `GraphicsContext.drawGuiItem2(item, x, y, srcX, srcY, srcWidth, srcHeight, width, height)` Beta 2.2.4
 
 # ItemSlot
 
