@@ -164,8 +164,10 @@ Base-class for all Components. A Component always belongs to one and only one Ga
 * `Component:addConnector(event, target, action)`  
 * `Component:disable()`  
 * `Component:enable()`  
+* `Component:getClass()` Beta 2.2.1 
 * `Component:getConnector(i)`  
 * `Component:getConnectorCount()`  
+* `Component:getName()` Beta 2.2.1 
 * `Component:getOffset()`  
 * `Component:isEnabled()`  
 * `Component:removeConnector(event, target, action)`  
@@ -244,6 +246,7 @@ Makes a thrown item explode when it hits something.
 * `BombItemComponent:getBombType()`  
 * `BombItemComponent:setBombPower(number)`  
 * `BombItemComponent:setBombType(string)`  
+* `BombItemComponent.onExplode()`  Beta 2.2.3
 
 
 # BossFightComponent (Component)
@@ -1016,6 +1019,7 @@ Get the name shown to the player.
 * `ItemComponent:getWeight()`  
 Get weight of the item in kilograms.
 * `ItemComponent:hasTrait(trait)`  
+* `ItemComponent:land()` Beta 2.2.1  
 * `ItemComponent:removeTrait(trait)`  
 * `ItemComponent:setAchievement(string)`  
 Set achievement unlocked when the item is first picked up.
@@ -1061,6 +1065,7 @@ Set whether the item is stackable.
 Set the name shown to the player.
 * `ItemComponent:setWeight(number)`  
 Set weight of the item in kilograms.
+* `ItemComponent:throwItem(dir, power)` Beta 2.2.1  
 * `ItemComponent:updateBoundingBox()`  
 * `ItemComponent.onThrowAttackHitMonster(self, monster)`  
 * `ItemComponent.onEquipItem(self, champion, slot)`  
@@ -1684,6 +1689,7 @@ Returns a boolean if the anyone in the party is carrying an object whose "name" 
 * `PartyComponent.onDamage(self, champion, damage, damageType)`  
 * `PartyComponent.onDie(self, champion)`  
 * `PartyComponent.onAttack(self, champion, action, slot)`  
+* `PartyComponent.onGetPortrait()`  Beta 2.2.3
 * `PartyComponent.onLevelUp(self, champion)`  
 * `PartyComponent.onReceiveCondition(self, champion, condition)`  
 * `PartyComponent.onDrawAttackPanel(self, champion, context, x, y)`  Beta 2.2.4
