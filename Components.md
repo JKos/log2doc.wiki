@@ -1689,7 +1689,7 @@ Returns a boolean if the anyone in the party is carrying an object whose "name" 
 * `PartyComponent.onDamage(self, champion, damage, damageType)`  
 * `PartyComponent.onDie(self, champion)`  
 * `PartyComponent.onAttack(self, champion, action, slot)`  
-* `PartyComponent.onGetPortrait()`  Beta 2.2.3
+* `PartyComponent.onGetPortrait(self,champion)`  Beta 2.2.3
 * `PartyComponent.onLevelUp(self, champion)`  
 * `PartyComponent.onReceiveCondition(self, champion, condition)`  
 * `PartyComponent.onDrawAttackPanel(self, champion, context, x, y)`  Beta 2.2.4
