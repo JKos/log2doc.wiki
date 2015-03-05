@@ -231,8 +231,9 @@ Button values: 0 (left), 1 (middle), 2 (right)
 * `GraphicsContext.mouseX`  
 * `GraphicsContext.mouseY`  
 * `GraphicsContext.getLineHeight()` Beta 2.2.4
+* `GraphicsContext.getTextWidth(string)` Beta 2.2.4
 * `GraphicsContext.translate()` Beta 2.2.4
-* `GraphicsContext.scale()` Beta 2.2.4
+* `GraphicsContext.scale(amount)` Scales all afterwards drawn images(not texts) by amount. Sane values are between 0 and 1 Beta 2.2.4
 * `GraphicsContext.resetTransform()` Beta 2.2.4
 * `GraphicsContext.transformPoint()` Beta 2.2.4
 * `GraphicsContext.transformVector()` Beta 2.2.4
