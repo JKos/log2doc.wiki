@@ -178,7 +178,18 @@ This will unlock a Steam achievement for Grimrock 2.  The achievement name does 
 # GameObject
 
 GameObject is a container for Components. A GameObject has a position and orientation in the world.
+### Properties
+* `name`: returns the name of the entity
+* `id`: returns the unique identifier of the entity
+* `x`: returns the x-coordinate of the entity on the map
+* `y`: returns the y-coordinate of the entity on the map
+* `elevation`: returns the elevation of the entity on the map (0 = ground level)
+* `facing`: returns the facing of the entity (0=north, 1=east, 2=south, 3=west)
+* `level`: returns the dungeon level index of the entity
+* `map`: returns the Map object representing the dungeon level where the entity is
+* `xyz`: returns the component named “xyz” (or nil if no such component exists) 
 
+### Methods
 * `GameObject:componentIterator()`  
 * `GameObject:createComponent(string)`  
 * `GameObject:destroy()`  
