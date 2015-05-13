@@ -163,6 +163,7 @@ Traits work almost exactly like skills except they are on/off rather than having
 * **charGen**:(optional) a boolean, if set the trait can be chosen at character creation.
 * **requiredRace**:(optional) the name of the race for racial traits.
 * **hidden**:(optional) a boolean, if set the trait is not shown in Traits tab.
+* **onComputeCooldown(champion, weapon, attack, attackType, level)** (optional) a hook for modifying cooldown of an attack. The function should return a cooldown hit modifier. (not sure if this works with skills too, so try it and update this documentation if it does)
 
 ### defineMaterial(desc)
 Defines a new material or replaces an existing material definition. desc is a table with the following fields:
