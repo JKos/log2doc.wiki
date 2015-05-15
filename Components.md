@@ -272,6 +272,11 @@ Implements boss fights. When activated, bossfight music starts and a progress ba
 
 Base-class for all monster brains. You can either use one of the built in brains (e.g. `TurleBrain`) or implement a custom `onThink` hook. When the monster is ready to perform a new action, the brain's `onThink` hook is called. The brain should respond by calling monster component's `performAction()` method with a valid action name. The brain class itself contains many higher level behaviors such as fleeing and pursuit which can be used in place of `performAction()` to delegate decision making. If the brain can not decide what to do, `Brain:wait()` should be called. This will put the monster's brain to sleep for a short time (typically 0.1s) to prevent extensive CPU usage.
 
+When implementing `onThink`on a built-in brain, it's possible to override the built-in behaviour in some specific cases while keeping the default implementation for the rest:
+
+* The `onThink` hook should return `true` when an action is performed (`wait()` and `performXXX()` methods already return true, so it's possible to write, for example `return self:wait()`)
+* If the `onThink` hook does not return `true`, the built-in logic kicks in and control for the next action is passed to the built-in brain.
+
 ## Properties
 
 * `BrainComponent.blockedLeft`  
