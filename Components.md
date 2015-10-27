@@ -203,7 +203,8 @@ Get looping for initial animation.
 Get max update distance in squares.
 * `AnimationComponent:getPlayOnInit()`  
 Get name of the initial animation to be played when the object is spawned.
-* `AnimationComponent:play(name)`  
+* `AnimationComponent:play(name, boolean)`  
+Specify the filename of the animation to play and an optional Boolean to specify whether the animation should loop.
 * `AnimationComponent:sample()`  
 * `AnimationComponent:setCurrentLevelOnly(boolean)`  
 Set whether animation component is updated only when party is on the same level.
