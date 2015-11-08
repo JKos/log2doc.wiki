@@ -234,6 +234,7 @@ Draws a text which wraps at specified width.
 * `GraphicsContext.drawRect(x, y, width, height)`  
 * `GraphicsContext.drawText(text, x, y)`  
 * `GraphicsContext.font(font)`  
+Known valid values for font are:  "tiny", "small", "medium",  "large"
 * `GraphicsContext.keyDown(key)`  
 * `GraphicsContext.mouseDown(button)`  
 Button values: 0 (left), 1 (middle), 2 (right)
