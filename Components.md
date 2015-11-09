@@ -1709,6 +1709,7 @@ Returns a boolean if the anyone in the party is carrying an object whose "name" 
 * `PartyComponent.onRest(self)`  
 * `PartyComponent.onWakeUp(self)`  
 * `PartyComponent.onTurn(self, direction)`  
+"direction" will be -1 for a left turn, or 1 for a right turn
 * `PartyComponent.onMove(self, direction)`  
 
 
