@@ -2049,6 +2049,7 @@ Returns an iterator function of iterate index and object (like `ipairs`).  Each 
 * `SurfaceComponent:count()`  
 * `SurfaceComponent:getDebugDraw()`  
 * `SurfaceComponent:getSize()`  
+Warning: Unlike most functions that return a vector, getSize() returns the original vector and not a copy. If you change the vector returned by SurfaceComponent:getSize(), you will change the size of the surface, even if you don't call setSize() afterwards. If you need a copy, you can make one by calling table.deepcopy(surface:getSize()).
 * `SurfaceComponent:setDebugDraw(boolean)`  
 * `SurfaceComponent:setSize(vec)`  
 * `SurfaceComponent.onAcceptItem(self, item)` Beta 2.2.4
