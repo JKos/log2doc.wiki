@@ -197,7 +197,7 @@ GameObject is a container for Components. A GameObject has a position and orient
 * `GameObject:getComponent(name)`  
 * `GameObject:getElevation()`  
 * `GameObject:getFullId()`  
-This will return the same value as "id" except when the object is in a surface component (like in a chest for example).  In that case it returns the id of the surface prepended to the id.  Example:  chest_23.gold_key_1
+This will return the same value as "id" except when the object is in a SurfaceComponent, ContainerItemComponent, or similar (like an alcove, sack, beach puzzle statue...). In that case, it returns the id of the surface or container(s) prepended to the id.  Example:  chest_23.gold_key_1
 * `GameObject:getPosition()`  
 * `GameObject:getSubtileOffset()`  
 * `GameObject:getWorldForward()`  
