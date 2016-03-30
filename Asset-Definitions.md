@@ -178,7 +178,7 @@ Defines a new material or replaces an existing material definition. desc is a ta
 * **castShadow**:(optional) a boolean which turns on and off shadow casting.
 * **ambientOcclusion**:(optional) a boolean which turns on and off ambient occlusion.
 * **alphaTest**:(optional) a boolean which turns on and off alpha testing.
-* **blendMode**:(optional) the alpha blending mode, must be one of the following: “Opaque”, “Translucent”, “Additive”, “Modulative”.
+* **blendMode**:(optional) the alpha blending mode, must be one of the following: “Opaque”, “Translucent”, “Additive”, “Modulative”, "Screen", "PremultipliedAlpha", "AdditiveSrcAlpha".
 * **textureAddressMode**:(optional) texture addressing mode:”Wrap”, “Clamp”, “WrapU_ClampV_WrapW”, “ClampU_WrapV_WrapW”, “WrapU_ClampV_ClampW” or “ClampU_WrapV_ClampW”.
 * **glossiness**:(optional) the glossiness parameter for specular lighting. Typical values range between 1 and 100.
 * **depthBias**:(optional) depth bias value. It is recommended to set this always to zero.
