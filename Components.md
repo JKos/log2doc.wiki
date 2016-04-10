@@ -247,7 +247,7 @@ Makes a thrown item explode when it hits something.
 * `BombItemComponent:getBombType()`  
 * `BombItemComponent:setBombPower(number)`  
 * `BombItemComponent:setBombType(string)`  
-* `BombItemComponent.onExplode()`  Beta 2.2.3
+* `BombItemComponent.onExplode(self,level,x,y,facing,elevation)`  Beta 2.2.3
 
 
 # BossFightComponent (Component)
@@ -262,6 +262,7 @@ Implements boss fights. When activated, bossfight music starts and a progress ba
 * `BossFightComponent:getBossName()`  
 * `BossFightComponent:getMusic()`  
 * `BossFightComponent:recomputeTotal()`  
+Recompute the maximum for the life bar at the top of the screen. If you add new monsters to the boss fight while it is already activated, you need to call this, otherwise the life bar will not take the new monsters into account.
 * `BossFightComponent:removeMonster(monster)`  
 * `BossFightComponent:setAchievement(string)`  
 * `BossFightComponent:setAutoDeactivate(boolean)`  
@@ -338,6 +339,7 @@ A Boolean is returned and is true if the monster has reached the square containi
 * `BrainComponent:pickUpItem(string, boolean)`  
 * `BrainComponent:pursuit()`  
 * `BrainComponent:rangedAttack()`  
+Similar to calling BrainComponent:performAction("rangedAttack"), except that BrainComponent:rangedAttack() returns false if the monster doesn't have line of fire to the party.
 * `BrainComponent:seek(x, y)`  
 Specifies the current map square that the monster will try to move to.  If he determines he cannot reach this square, this command is ignored.
 * `BrainComponent:setAllAroundSight(boolean)`  
@@ -387,8 +389,11 @@ Implements wall button mechanics for an object. Requires Clickable and Animation
 * `ButtonComponent:getDisableSelf()`  
 * `ButtonComponent:getSound()`  
 * `ButtonComponent:setDisableSelf(boolean)`  
+Makes the ButtonComponent disable itself when pressed. This doesn't stop the ButtonComponent from activating its connectors.
 * `ButtonComponent:setSound(string)`  
 * `ButtonComponent.onActivate(self)`  
+If you want disableSelf to work like in Grimrock 1 (i.e. the button stops activating its connectors after being disabled), use this onActivate hook:
+`onActivate = function(self) return self:isEnabled() end,`
 
 
 # CameraComponent (Component)
@@ -494,6 +499,7 @@ Makes an item a container for other items.
 * `ContainerItemComponent:setContainerType(string)`  
 * `ContainerItemComponent.onInsertItem(self, item, slot)`  
 * `ContainerItemComponent.onRemoveItem(self, item, slot)`  
+Note that onInsertItem and onRemoveItem are not called when stacks of items are merged/split inside the container. That is, if there is a rock in the container, and the player adds a rock to that stack, onInsertItem is not called. If there is a stack of two rocks in the container, and the player takes one rock out of that stack, onRemoveItem is not called. Therefore, these hooks do not provide a way to detect when the sack's contents have been changed.
 
 
 # ControllerComponent (Component)
@@ -576,6 +582,7 @@ Implements the animation and behavior of healing crystals.
 # DoorComponent (Component)
 
 Door component blocks movement and projectiles from passing between two adjacent squares. Requires a Model component with a node named `"gate"`. The gate node is animated when the door is opened and closed. Doors can either open vertically (single doors) or horizontally (double doors).
+Doors are technically compatible with "floor" placement in addition to the standard "wall" placement. However, items in a "floor" door's square cannot be picked up while the door is closed unless the door is sparse. "floor" doors that are closed on a monster will damage the monster, reopen, then immediately try to close again until the monster moves or dies. This effect only exists for monsters, not the party or obstacles.
 
 * `DoorComponent:close()`  
 * `DoorComponent:getCloseAcceleration()`  
@@ -597,6 +604,7 @@ Get custom pullchain object.
 * `DoorComponent:getSecretDoor()`  
 Get secret doors are not visible on the map.
 * `DoorComponent:getSparse()`  
+Items can be picked up and dropped through sparse doors. Monsters can also see through sparse doors, and the Poison Cloud spell can be cast through sparse doors.
 * `DoorComponent:isClosed()`  
 * `DoorComponent:isClosing()`  
 * `DoorComponent:isOpen()`  
@@ -626,7 +634,7 @@ Set secret doors are not visible on the map.
 * `DoorComponent.onOpen(self)`  
 * `DoorComponent.onClose(self)`  
 * `DoorComponent.onAttackedByChampion(self, champion, weapon, attack, slot)`  
-
+Called when a champion attacks the door with a melee or firearm attack. This hook is not called when the door is hit by projectiles.
 
 # DynamicObstacleComponent (Component)
 
@@ -756,7 +764,7 @@ Get base statistic used for computing damage modifier. (default: none)
 * `FirearmAttackComponent:getClipSize()`  
 Get (optional) clip size for revolver like weapons.
 * `FirearmAttackComponent:getDamageType()`  
-Get damage type of the attack: `"physical"` (default), `"cold"`, `"fire"`, `"poison"` or `"shock"`
+Get damage type of the attack.
 * `FirearmAttackComponent:getLoadedCount()`  
 Get (optional) how much ammo is currently loaded in the revolver.
 * `FirearmAttackComponent:getPierce()`  
@@ -772,13 +780,13 @@ Set type of ammo needed to fire the weapon. (optional)
 * `FirearmAttackComponent:setAttackPower(number)`  
 Set attack power of the attack.
 * `FirearmAttackComponent:setAttackSound(string)`  
-Set name of the sound effect to play. (default: `"swipe"`)
+Set name of the sound effect to play.
 * `FirearmAttackComponent:setBaseDamageStat(number)`  
 Set base statistic used for computing damage modifier. (default: none)
 * `FirearmAttackComponent:setClipSize(number)`  
 Set (optional) clip size for revolver like weapons.
 * `FirearmAttackComponent:setDamageType(string)`  
-Set damage type of the attack: `"physical"` (default), `"cold"`, `"fire"`, `"poison"` or `"shock"`
+Set damage type of the attack: Standard damage types are `"physical"` (default), `"cold"`, `"fire"`, `"poison"`, `"shock"`, `"dispel"`, `"pure"`.
 * `FirearmAttackComponent:setLoadedCount(number)`  
 Set (optional) how much ammo is currently loaded in the revolver.
 * `FirearmAttackComponent:setPierce(number)`  
@@ -1146,6 +1154,7 @@ Dynamic light source for rendering. A single GameObject can have multiple Light 
 * `LightComponent:setStaticShadowDistance(number)`  
 * `LightComponent:setStaticShadows(boolean)`  
 * `LightComponent:setType(type)`  
+Must be one of `"point"` (default), `"ambient"`, `"directional"`, or `"spot"`.
 * `LightComponent.onUpdate(self)`  
 
 
@@ -1941,16 +1950,20 @@ Placing an object with Sky component into a level makes it an outdoor level. Ren
 * `SkyComponent:getSunColor3()`  
 * `SkyComponent:getTonemapSaturation()`  
 * `SkyComponent:setAmbientIntensity(number)`  
+To get the final brightness of the ambient light, the ambient LightComponent's brightness attribute is multiplied by the sky's ambientIntensity attribute.
 * `SkyComponent:setFarClip(number)`  
 * `SkyComponent:setFogColor1(vec)`  
 * `SkyComponent:setFogColor2(vec)`  
 * `SkyComponent:setFogColor3(vec)`  
 * `SkyComponent:setFogMode(string)`  
+Must be one of "dense", "exp", "linear", "linear_lit". linear_lit is the default.
 * `SkyComponent:setFogRange(table)`  
+Format: {start,end}. The default is {5, 300}, meaning that fog begins at 5 meters from the camera and reaches full opacity at 300 meters from the camera. Set both values to the same number, e.g. {1,1}, to disable fog entirely.
 * `SkyComponent:setSunColor1(vec)`  
 * `SkyComponent:setSunColor2(vec)`  
 * `SkyComponent:setSunColor3(vec)`  
 * `SkyComponent:setTonemapSaturation(number)`  
+Multiplies the saturation of all colors on the sky's level. Negative values (hue inversion) are supported. RGB values are clamped, so numbers greater than 1 or less than -1 are okay.
 
 
 # SleepingMonsterComponent (Component)
@@ -1990,9 +2003,13 @@ Dynamic sound source. A single GameObject can have multiple Sound components.
 * `SoundComponent:getVolume()`  
 * `SoundComponent:play(sound)`  
 * `SoundComponent:setPitch(number)`  
+The pitch is a multiplier for the speed of the sound; a pitch of 1.5 will play the sound at 150% of its normal speed. The maximum pitch is 2 (double speed); higher values will have the same effect as 2.
 * `SoundComponent:setSound(name)`  
 * `SoundComponent:setSoundType(type)`  
+Must be either "point" or "ambient". "point" is the default and makes the SoundComponent emit a 3D sound at its location. "ambient" makes the SoundComponent play a 2D sound, which will be the same volume regardless of location.
+You must use "ambient" for stereo sounds.
 * `SoundComponent:setVolume(number)`  
+Negative volumes (phase inversion) are supported.
 * `SoundComponent:stop()`  
 
 
@@ -2161,6 +2178,7 @@ Set name of the sound effect to play.
 # TimerComponent (Component)
 
 Timer component triggers its onActivate hook periodically. The timer inverval or period can be customized. Timers can act in one shot mode (disable self set) or running mode (disable self not set).
+A timer will activate at most once per update. A timer with an interval of 0 will activate once every time its level updates. The level the party is currently on always updates once per frame; other levels update slower.
 
 * `TimerComponent:getCurrentLevelOnly()`  
 * `TimerComponent:getDisableSelf()`  
@@ -2243,6 +2261,7 @@ A flaming special effect for creatures. Requires Model component.
 * `UggardianFlamesComponent:getEmitFromMaterial()`  
 * `UggardianFlamesComponent:getParticleSystem()`  
 * `UggardianFlamesComponent:setEmitFromMaterial(string)`  
+If set to "*", will emit from all materials. Do not include * in the string otherwise, because any other string containing "*" (even "**") will cause the game to crash.
 * `UggardianFlamesComponent:setParticleSystem(string)`  
 * `UggardianFlamesComponent:stop()`  
 
@@ -2266,6 +2285,7 @@ Set nutrition value, i.e. how much food is restored when item is consumed (range
 * `UsableItemComponent:setSound(string)`  
 Set sound to play when item is consumed.
 * `UsableItemComponent.onUseItem(self, champion)`  
+If this hook returns false, the item will not be destroyed when used, its nutritionValue will not be applied, and its sound will not play.
 
 
 # ViperRootBrainComponent (BrainComponent)
@@ -2291,7 +2311,8 @@ A wall trigger is activated when a projectile hits a wall in the wall trigger's 
 
 * `WallTriggerComponent:getEntityType()`  
 * `WallTriggerComponent:setEntityType(string)`  
-* `WallTriggerComponent.onActivate(self)`  
+If set to "any", the WallTriggerComponent will be activated by any projectile.
+* `WallTriggerComponent.onActivate(self, entity)`  
 
 
 # WargBrainComponent (BrainComponent)
@@ -2311,6 +2332,7 @@ Updates the reflection buffer of a water object. There should be max one water s
 * `WaterSurfaceComponent:setFogColor(vec)`  
 * `WaterSurfaceComponent:setFogDensity(number)`  
 * `WaterSurfaceComponent:setPlaneY(number)`  
+Set the height of the reflection plane. This only changes the height of the plane about which the view is reflected. If you also want to change the height of the water mesh, use Component:setOffset() on the WaterSurfaceMeshComponent or ModelComponent.
 * `WaterSurfaceComponent:setReflectionColor(vec)`  
 * `WaterSurfaceComponent:setRefractionColor(vec)`  
 
@@ -2322,6 +2344,7 @@ Collects all water tiles in the level and creates an animated mesh covering all 
 * `WaterSurfaceMeshComponent:getMaterial()`  
 * `WaterSurfaceMeshComponent:getUnderwaterMaterial()`  
 * `WaterSurfaceMeshComponent:getWaterLevel()`  
+Returns the world Y position of the mesh.
 * `WaterSurfaceMeshComponent:setMaterial(string)`  
 * `WaterSurfaceMeshComponent:setUnderwaterMaterial(string)`  
 
