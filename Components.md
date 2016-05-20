@@ -284,16 +284,22 @@ When implementing `onThink`on a built-in brain, it's possible to override the bu
 * `BrainComponent.blockedLeft`  
 * `BrainComponent.blockedRight`  
 * `BrainComponent.blockedBack`  
-* `BrainComponent.blockedFront`  
+* `BrainComponent.blockedFront`
+The blockedLeft, blockedRight, blockedBack, and blockedFront properties are true if the monster can move in that direction without hitting a wall, falling into a pit (if not flying), etc.
 * `BrainComponent.seesParty`  
-* `BrainComponent.partyDiagonal`  
-* `BrainComponent.partyAdjacent`  
-* `BrainComponent.partyRight`  
-* `BrainComponent.partyLeft`  
-* `BrainComponent.partyStraightBehind`  
+* `BrainComponent.partyDiagonal`
+The partyDiagonal property is true if the party is diagonally adjacent to the monster, false otherwise. Ignores elevation.
+* `BrainComponent.partyAdjacent`
+The partyAdjacent property is true if the party is cardinally adjacent to the monster, false otherwise. Ignores elevation.
+* `BrainComponent.partyLeft`
+* `BrainComponent.partyRight`
+The partyLeft or partyRight property is true if the party is anywhere to the left or right of the monster, respectively (they don't need to be adjacent or even on the same level).
 * `BrainComponent.partyStraightAhead`  
-* `BrainComponent.partyBehind`  
+* `BrainComponent.partyStraightBehind`  
+The partyStraightAhead or partyStraightBehind property is true if the party is in front of or behind the monster, respectively, and not to the left or right of the monster. The party needn't be adjacent, at the same elevation, or even on the same level.
 * `BrainComponent.partyAhead`  
+* `BrainComponent.partyBehind`  
+Like partyStraightAhead and partyStraightBehind, except the property will still be true if the party is to the left or right of the monster.
 * `BrainComponent.partyOnLevel`  
 * `BrainComponent.partyLastSeen`  
 This is the game time in seconds (and sub-seconds) when the party was last seen.  It will always increase or stay the same if not seen.
@@ -315,6 +321,7 @@ Returns true or false if the monster is holding game object matching the ID of t
 * `BrainComponent:dropItem(string)`  
 * `BrainComponent:dropItemOn(string, string)`  
 * `BrainComponent:flee()`  
+Makes the monster try to run away from the party. flee() will not strafe or move backward, only turn and move forward.
 * `BrainComponent:follow()`  
 * `BrainComponent:getAllAroundSight()`  
 Get whether the monster can see in any direction.
@@ -327,8 +334,9 @@ Get maximum sight range in squares.
 * `BrainComponent:goTo(string)`  
 A game object ID that the monster will try to reach.  It must be an object on the current level or this command is ignored.
 * `BrainComponent:here(string)`  
-A Boolean is returned and is true if the monster has reached the square containing the specified game object ID as string.
-* `BrainComponent:isSafeTile(x, y)`  
+Returns true if the monster has reached the square containing the specified game object ID as string, false otherwise.
+* `BrainComponent:isSafeTile(x, y)`
+Returns true if both x and y are between 0 and 31 inclusive, false otherwise - even if the monster is not on a 32x32 level. 
 * `BrainComponent:meleeAttack()`  
 * `BrainComponent:moveBackward()`  
 * `BrainComponent:moveForward()`  
@@ -339,7 +347,7 @@ A Boolean is returned and is true if the monster has reached the square containi
 * `BrainComponent:pickUpItem(string, boolean)`  
 * `BrainComponent:pursuit()`  
 * `BrainComponent:rangedAttack()`  
-Similar to calling BrainComponent:performAction("rangedAttack"), except that BrainComponent:rangedAttack() returns false if the monster doesn't have line of fire to the party.
+Similar to calling BrainComponent:performAction("rangedAttack"), except that BrainComponent:rangedAttack() returns false (and performs no action) if the monster isn't facing the party or doesn't have line of fire to the party.
 * `BrainComponent:seek(x, y)`  
 Specifies the current map square that the monster will try to move to.  If he determines he cannot reach this square, this command is ignored.
 * `BrainComponent:setAllAroundSight(boolean)`  
