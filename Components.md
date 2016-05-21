@@ -284,15 +284,15 @@ When implementing `onThink`on a built-in brain, it's possible to override the bu
 * `BrainComponent.blockedLeft`  
 * `BrainComponent.blockedRight`  
 * `BrainComponent.blockedBack`  
-* `BrainComponent.blockedFront`
+* `BrainComponent.blockedFront`  
 The blockedLeft, blockedRight, blockedBack, and blockedFront properties are true if the monster can move in that direction without hitting a wall, falling into a pit (if not flying), etc.
 * `BrainComponent.seesParty`  
-* `BrainComponent.partyDiagonal`
+* `BrainComponent.partyDiagonal`  
 The partyDiagonal property is true if the party is diagonally adjacent to the monster, false otherwise. Ignores elevation.
-* `BrainComponent.partyAdjacent`
+* `BrainComponent.partyAdjacent`  
 The partyAdjacent property is true if the party is cardinally adjacent to the monster, false otherwise. Ignores elevation.
-* `BrainComponent.partyLeft`
-* `BrainComponent.partyRight`
+* `BrainComponent.partyLeft`  
+* `BrainComponent.partyRight`  
 The partyLeft or partyRight property is true if the party is anywhere to the left or right of the monster, respectively (they don't need to be adjacent or even on the same level).
 * `BrainComponent.partyStraightAhead`  
 * `BrainComponent.partyStraightBehind`  
