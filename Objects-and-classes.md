@@ -132,15 +132,18 @@ Usage example:
  damageTile(target.level, target.x, target.y, target.direction, target.elevation, flags, "physical", 10)
 ```
 * `DamageFlags.Impact = 1`  
+If the Impact flag is present, monsters damaged will not flinch. There may be other effects.
 * `DamageFlags.OngoingDamage = 2`  
 * `DamageFlags.Champion1 = 4`  
 * `DamageFlags.Champion2 = 8`  
 * `DamageFlags.Champion3 = 16`  
 * `DamageFlags.Champion4 = 32`  
 * `DamageFlags.IgnoreImmunities = 64`  
+This flag has no effect in Grimrock 2 (it is a holdover from the original Legend of Grimrock).
 * `DamageFlags.HalveBackRowDamage = 128`  
 * `DamageFlags.CameraShake = 256`  
 * `DamageFlags.NoLingeringEffects = 512`  
+If the NoLingeringEffects flag is present, monsters hit by the attack will not play the standard particle effects when hit by physical, fire, and shock damage.
 * `DamageFlags.DamageSourceIceShards = 1024`  
 
 
