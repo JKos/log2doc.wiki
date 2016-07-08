@@ -346,19 +346,19 @@ Returns true if both x and y are between 0 and 31 inclusive, false otherwise - e
 Attempt to operate the device with the id string. The device should be a GameObject with a LeverComponent or LockComponent.
 * `BrainComponent:performAction(...)`  
 The first argument should be the name of the MonsterActionComponent you want to perform such as "basicAttack". The meaning of additional arguments depends on the class of the MonsterActionComponent.  
-MonsterAttackComponent: The second argument is the direction in which to attack, defaulting to 0 (forward). Example: self:performAction("turnAttack",1) to turn attack to the right. 
-MonsterChangeAltitudeComponent: The second argument should be 1 to move up or -1 to move down.
-MonsterChargeComponent: None.
-MonsterDropItemComponent: The second argument is the item to drop.
-MonsterJumpComponent: TODO
-MonsterKnockbackComponent: The second argument is the direction to be knocked back in.
-MonsterMoveAttackComponent: None.
-MonsterMoveComponent: The second argument is the direction in which to move. Usually it is better to use a BrainComponent:move... method instead. 
-MonsterOperateDeviceComponent: The second argument is the device to operate (see `BrainComponent:operate()`). The third argument is optional; if present, it is the id of an item in the monster's inventory that will be destroyed upon operating the device. This is intended to be used to destroy a key in a monster's inventory when it operates a lock. It's easier to use `BrainComponent:openLockWith()` for the same effect.
-MonsterPickUpItemComponent: The second argument is the item to pick up.
-MonsterStealWeaponComponent: None.
-MonsterTurnComponent: The second argument is the direction to turn (1 for right, -1 for left).
-MonsterWarpComponent: TODO
+MonsterAttackComponent: The second argument is the direction in which to attack, defaulting to 0 (forward). Example: self:performAction("turnAttack",1) to turn attack to the right.  
+MonsterChangeAltitudeComponent: The second argument should be 1 to move up or -1 to move down.  
+MonsterChargeComponent: None.  
+MonsterDropItemComponent: The second argument is the item to drop.  
+MonsterJumpComponent: TODO  
+MonsterKnockbackComponent: The second argument is the direction to be knocked back in.  
+MonsterMoveAttackComponent: None.  
+MonsterMoveComponent: The second argument is the direction in which to move. Usually it is better to use a BrainComponent:move... method instead.  
+MonsterOperateDeviceComponent: The second argument is the device to operate (see `BrainComponent:operate()`). The third argument is optional; if present, it is the id of an item in the monster's inventory that will be destroyed upon operating the device. This is intended to be used to destroy a key in a monster's inventory when it operates a lock. It's easier to use `BrainComponent:openLockWith()` for the same effect.  
+MonsterPickUpItemComponent: The second argument is the item to pick up.  
+MonsterStealWeaponComponent: None.  
+MonsterTurnComponent: The second argument is the direction to turn (1 for right, -1 for left).  
+MonsterWarpComponent: TODO  
 * `BrainComponent:pickUpItem(string, boolean)`  
 * `BrainComponent:pursuit()`  
 * `BrainComponent:rangedAttack()`  
