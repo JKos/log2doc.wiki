@@ -354,7 +354,7 @@ MonsterJumpComponent: TODO
 MonsterKnockbackComponent: The second argument is the direction to be knocked back in.
 MonsterMoveAttackComponent: None.
 MonsterMoveComponent: The second argument is the direction in which to move. Usually it is better to use a BrainComponent:move... method instead. 
-MonsterOperateDeviceComponent: The second argument is the device to operate (see `BrainComponent:operate()`). The third argument is optional; if present, it is the id of an item in the monster's inventory that will be destroyed upon operating the device. This is intended to be used to destroy a key in a monster's inventory when it operates a lock.
+MonsterOperateDeviceComponent: The second argument is the device to operate (see `BrainComponent:operate()`). The third argument is optional; if present, it is the id of an item in the monster's inventory that will be destroyed upon operating the device. This is intended to be used to destroy a key in a monster's inventory when it operates a lock. It's easier to use `BrainComponent:openLockWith()` for the same effect.
 MonsterPickUpItemComponent: The second argument is the item to pick up.
 MonsterStealWeaponComponent: None.
 MonsterTurnComponent: The second argument is the direction to turn (1 for right, -1 for left).
