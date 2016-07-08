@@ -1343,9 +1343,7 @@ Implements a monster attack action. A monster can have more than one attacks.
 * `MonsterAttackComponent:getCameraShakeDuration()`  
 * `MonsterAttackComponent:getCameraShakeIntensity()`  
 * `MonsterAttackComponent:getCauseCondition()`  
-* `MonsterAttackComponent:getChangeFacing()`  
 * `MonsterAttackComponent:getConditionChance()`  
-* `MonsterAttackComponent:getDirection()`  
 * `MonsterAttackComponent:getImpactSound()`  
 * `MonsterAttackComponent:getKnockback()`  
 * `MonsterAttackComponent:getMaxDistance()`  
@@ -1369,9 +1367,7 @@ Implements a monster attack action. A monster can have more than one attacks.
 * `MonsterAttackComponent:setCameraShakeDuration(number)`  
 * `MonsterAttackComponent:setCameraShakeIntensity(number)`  
 * `MonsterAttackComponent:setCauseCondition(table)`  
-* `MonsterAttackComponent:setChangeFacing(number)`  
 * `MonsterAttackComponent:setConditionChance(number)`  
-* `MonsterAttackComponent:setDirection(number)`  
 * `MonsterAttackComponent:setImpactSound(string)`  
 * `MonsterAttackComponent:setKnockback(boolean)`  
 * `MonsterAttackComponent:setMaxDistance(number)`  
