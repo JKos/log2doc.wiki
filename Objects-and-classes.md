@@ -164,12 +164,22 @@ If the NoLingeringEffects flag is present, monsters hit by the attack will not p
 * `GameMode.completeGame(filename)`  
 * `GameMode.fadeIn(color, length)`  
 * `GameMode.fadeOut(color, length)`  
+* `GameMode.getEnableControls()`  
+* `GameMode.getTimeMultiplier()`
 * `GameMode.getTimeOfDay()`  
 * `GameMode.playStream(name)`  
 * `GameMode.playVideo(filename)`  
 * `GameMode.setCamera(camera)`  
+* `GameMode.setEnableControls(boolean)`  
+If enable controls is false, then the player cannot move, use mouse look, pick up or throw items using the mouse, open or close champion windows, or use keyboard shortcuts in general. The player can freely interact with champion windows that are already open.
 * `GameMode.setMaxStatistic(stat, max)`  
 * `GameMode.setStatistic(stat)`  
+* `GameMode.setTimeMultiplier(number)`
+Set the current timescale. The amount of game time that passes every frame is multiplied by the time multiplier, so setting it to 2 makes 2 in-game seconds pass in 1 real-time second. Setting the time multiplier to 0 will freeze time. Setting the time multiplier to NaN or infinity will cause the game to hang, so don't do that. Setting the time multiplier to a negative value is not recommended.
+The time multiplier is usually 1 by default. However, resting sets the time multiplier to 10 while the party is asleep, and sets it to 1 when they wake up. Using a DiggingToolComponent or RopeToolComponent sets the time multiplier to 2 while the party is digging/climbing, and sets it to 1 when they finish or are interrupted.
+The time multiplier affects virtually everything in the game world, but does NOT affect Time.currentTime(), Time.systemTime(), or the play_time statistic.
+Remember that no matter how high the time multiplier is, some things can only happen once per frame, such as TimerComponents activating and conditions ticking.
+Warning: setting the time multiplier to very high values can have unintended consequences, such as projectiles passing through things they should collide with, or monsters behaving in strange ways.
 * `GameMode.setTimeOfDay(time)`  
 The time is a number between 0 and 1.99.  0 represents the break of dawn, 0.5 is noon, 1.0 is dusk, 1.5 is midnight.
 * `GameMode.showImage(filename)`  
@@ -338,5 +348,31 @@ Holds parameters of a rendering material. Materials can only be accessed from ma
 
 # Time
 * `Time.currentTime()`  
+Returns the current game time in seconds. Game time is multiplied by the time multiplier. Note that game time continues to elapse while the game is paused. Game time is specific to the dungeon and is saved in savegames.
 * `Time.deltaTime()`  
+Returns the amount of game time in seconds for the current update. For example, at 60 FPS with a time multiplier of 1, Time.deltaTime() will return 1/60. The maximum value of Time.deltaTime() is 0.1*[current time multiplier]; this is why the game physics slow down at extremely low framerates.
 * `Time.systemTime()`  
+Returns the time in seconds elapsed since the game executable was started. System time is not affected by the time multiplier and continues to elapse while the game is paused and even while loading dungeons.
+  
+To track the elapsed in-game time _excluding_ time spent paused, you can call Time.deltaTime() once every frame. You can do this easily by adding a TimerComponent to the party. For example:
+    defineObject{
+      name = "party",
+      baseObject = "party",
+      components = {
+        {
+          class = "Timer",
+          name = "frametimer",
+          timerInterval = 0, -- will activate exactly once per frame
+          onActivate = function(self)
+            self.go.counter:setValue(self.go.counter:getValue()+Time.deltaTime())
+          end,
+        },
+        {
+          class = "Counter",
+          name = "gametime",
+        },
+      },
+    }
+Once you add these two components, you can get the elapsed game time excluding paused time with `party.gametime:getValue()`. This gives you the "true" time spent in the dungeon, accounting for pauses and the time multipliers for resting and digging.
+
+Note: if you do NOT want to account for time multipliers, but do want to exclude time spent with the game paused, you can get the number of real-time seconds elapsed since starting the dungeon by simply calling `GameMode.getStatistic("play_time")`.
