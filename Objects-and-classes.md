@@ -359,24 +359,24 @@ Returns the time in seconds elapsed since the game executable was started. Syste
   
 To track the elapsed in-game time _excluding_ time spent paused, you can call Time.deltaTime() once every frame. You can do this easily by adding a TimerComponent to the party. For example:
 
-    `defineObject{`
-      `name = "party",`
-      `baseObject = "party",`
-      `components = {`
-        `{`
-          `class = "Timer",`
-          `name = "frametimer",`
-          `timerInterval = 0, -- will activate exactly once per frame`
-          `onActivate = function(self)`
-            `self.go.counter:setValue(self.go.counter:getValue()+Time.deltaTime())`
-          `end,`
-        `},`
-        `{`
-          `class = "Counter",`
-          `name = "gametime",`
-        `},`
-      `},`
-    `}`
+    defineObject{
+      name = "party",
+      baseObject = "party",
+      components = {
+        {
+          class = "Timer",
+          name = "frametimer",
+          timerInterval = 0, -- will activate exactly once per frame
+          onActivate = function(self)
+            self.go.counter:setValue(self.go.counter:getValue()+Time.deltaTime())
+          end,
+        },
+        {
+          class = "Counter",
+          name = "gametime",
+        },
+      },
+    }
 
 Once you add these two components, you can get the elapsed game time excluding paused time with `party.gametime:getValue()`. This gives you the "true" time spent in the dungeon, accounting for pauses and the time multipliers for resting and digging.
 
