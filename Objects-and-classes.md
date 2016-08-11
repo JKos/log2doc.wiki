@@ -178,7 +178,7 @@ If enable controls is false, then the player cannot move, use mouse look, pick u
 Set the current timescale. The amount of game time that passes every frame is multiplied by the time multiplier, so setting it to 2 makes 2 in-game seconds pass in 1 real-time second. Setting the time multiplier to 0 will freeze time. Setting the time multiplier to NaN or infinity will cause the game to hang, so don't do that. Setting the time multiplier to a negative value is not recommended.
 
 The time multiplier is usually 1 by default. However, resting sets the time multiplier to 10 while the party is asleep, and sets it to 1 when they wake up. Using a DiggingToolComponent or RopeToolComponent sets the time multiplier to 2 while the party is digging/climbing, and sets it to 1 when they finish or are interrupted.
-The time multiplier affects virtually everything in the game world, but does NOT affect Time.currentTime(), Time.systemTime(), or the play_time statistic.
+The time multiplier affects virtually everything in the game world, but does NOT affect Time.systemTime() or the play_time statistic.
 
 Remember that no matter how high the time multiplier is, some things can only happen once per frame, such as TimerComponents activating and conditions ticking.
 
