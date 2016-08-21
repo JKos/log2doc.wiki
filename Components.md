@@ -1500,7 +1500,8 @@ Set head node rotation for stun effect.
 * `MonsterComponent:setShape(shape)`  
 * `MonsterComponent:setSwarm(boolean)`  
 * `MonsterComponent:setTraits(traits)`  
-* `MonsterComponent:shootProjectile(projectile, height, attackPower)`  
+* `MonsterComponent:shootProjectile(projectile, height, attackPower, node)`  
+node argument is optional. If present, it must be the name of a node on the monster's model.
 * `MonsterComponent:showDamageText(text)`  
 * `MonsterComponent:strafeLeft()`  
 * `MonsterComponent:strafeRight()`  
