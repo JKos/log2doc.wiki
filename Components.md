@@ -1324,6 +1324,7 @@ Implements AI for generic (stupid) melee monsters.
 * `ModelComponent:setModel(filename)`  
 * `ModelComponent:setReflection(boolean)`  
 * `ModelComponent:setRenderHack(hack)`  
+Valid render hacks are "DisableDepthTest", "ForceZWrite", "Sky", and "Water".
 * `ModelComponent:setShadowLod(number)`  
 * `ModelComponent:setSortOffset(offset)`  
 * `ModelComponent:setStaticShadow(enable)`  
