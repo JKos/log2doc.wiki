@@ -213,7 +213,7 @@ GameObject is a container for Components. A GameObject has a position and orient
 * `GameObject:getComponent(name)`  
 * `GameObject:getElevation()`  
 * `GameObject:getFullId()`  
-This will return the same value as "id" except when the object is in a SurfaceComponent (like an alcove, beach puzzle statue...). In that case, it returns the id of the surface or container(s) prepended to the id.  Example:  chest_23.gold_key_1.  NOTE:  Items in ContainerCompoents like a sack return nil like an object held by the party.  getFullid() is not available.
+This will return the same value as "id" except when the object is in a SurfaceComponent, ContainerItemComponent or even MonsterComponent (like an alcove, beach puzzle statue...). In that case, it returns the id of the surface, container(s) or monster prepended to the id.  Example:  chest_23.gold_key_1.  NOTE:  Items in ContainerComponets or MonsterComponents (like a sack for example) cannot be referenced directly by the item's ID (it is no longer in the map).  You need to keep a reference to the item on your own if you want to access it or any of its functions like this one.
 * `GameObject:getPosition()`  
 * `GameObject:getSubtileOffset()`  
 * `GameObject:getWorldForward()`  
