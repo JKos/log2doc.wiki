@@ -1398,6 +1398,7 @@ Implements a monster attack action. A monster can have more than one attacks.
 * `MonsterAttackComponent:setTurnToAttackDirection(boolean)`  
 * `MonsterAttackComponent:startCooldown()`  
 * `MonsterAttackComponent.onAttack(self)`  
+Called whenever the MonsterAttackComponent tries to perform an attack, i.e. whenever an "attack" animation event occurs. If this hook returns false, the attack won't be performed, but the animation will continue.
 * `MonsterAttackComponent.onAttackHit(self, champion)`  
 * `MonsterAttackComponent.onDealDamage(self, champion, damage)`  
 
@@ -2149,6 +2150,7 @@ Set base statistic used for computing damage modifier. (default: `"strength"`)
 * `ThrowAttackComponent:setSkill(string)`  
 * `ThrowAttackComponent:setSwipe(string)`  
 * `ThrowAttackComponent.onPostAttack(self, champion, slot)`  
+This hook is called immediately after the item has been thrown. It cannot be used to cancel the throw; use the onAttack hook (inherited from ItemActionComponent) instead.
 
 
 # TileDamagerComponent (Component)
@@ -2192,14 +2194,18 @@ Set name of the on-screen particle effect to play when party is hit.
 * `TileDamagerComponent:setSound()`  
 Set name of the sound effect to play.
 * `TileDamagerComponent.onHitChampion(self, champion)`  
+If this hook returns false, the champion won't be hit.
 * `TileDamagerComponent.onHitMonster(self, monster)`  
-* `TileDamagerComponent.onHitObstacle(self, obstacle)`  
+If this hook returns false, the monster won't be hit.
+* `TileDamagerComponent.onHitObstacle(self, obstacle)`
+If this hook returns false, the obstacle won't be hit.  
 
 
 # TimerComponent (Component)
 
 Timer component triggers its onActivate hook periodically. The timer inverval or period can be customized. Timers can act in one shot mode (disable self set) or running mode (disable self not set).
 A timer will activate at most once per update. A timer with an interval of 0 will activate once every time its level updates. The level the party is currently on always updates once per frame; other levels update slower.
+Timers only count down while enabled.
 
 * `TimerComponent:getCurrentLevelOnly()`  
 * `TimerComponent:getDisableSelf()`  
@@ -2207,9 +2213,12 @@ A timer will activate at most once per update. A timer with an interval of 0 wil
 * `TimerComponent:getTriggerOnStart()`  
 * `TimerComponent:pause()`  
 * `TimerComponent:setCurrentLevelOnly(boolean)`  
+If set to true, the timer will only count down while the party is on its level.
 * `TimerComponent:setDisableSelf(boolean)`  
+If set to true, the timer will disable itself upon activating.
 * `TimerComponent:setTimerInterval(number)`  
 * `TimerComponent:setTriggerOnStart(boolean)`  
+If set to true, the timer will activate when it is started, as well as when it reaches 0.
 * `TimerComponent:start()`  
 * `TimerComponent:stop()`  
 * `TimerComponent.onActivate(self)`  
