@@ -157,8 +157,8 @@ Spawns a new object at given position on a dungeon level where `x` and `y` speci
 
 `toLocal(ox, oy, facing, x, y)`
 
-Given original X and Y coordinates, facing, and new X and Y coordinates, returns delta X and delta Y values local to facing. For example, `toLocal(1,2,0,3,5)` returns (2,-3), the X and Y movement necessary for a party facing north to get from (1,2) to (3,5).
-
+Given original X and Y coordinates, facing, and new X and Y coordinates, returns delta X and delta Y values local to facing. Meaning these are the steps the party would need to take to get from original coordinates to new.  For example, `toLocal(1,2,0,3,5)` returns (2,-3), the X and Y movement necessary for a party facing north to get from (1,2) to (3,5). 
+A positive delta means walk forward or right.  A negative means backward or left.
 
 # vec
 
