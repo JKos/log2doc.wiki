@@ -1820,7 +1820,8 @@ Set destroy game object on impact.
 * `ProjectileComponent:setFallingVelocity(number)`  
 * `ProjectileComponent:setGravity(number)`  
 * `ProjectileComponent:setHitEffect(string)`  
-* `ProjectileComponent:setIgnoreEntity(ent)`  
+* `ProjectileComponent:setIgnoreEntity(ent, time)`  
+The time parameter is the number of in-game seconds to ignore the entity for; after that time passes, the ProjectileComponent will be able to hit the entity. It is optional and defaults to 0.7.
 * `ProjectileComponent:setRadius(number)`  
 * `ProjectileComponent:setSpawnOffsetY(number)`  
 * `ProjectileComponent:setVelocity(number)`  
