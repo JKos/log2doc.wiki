@@ -52,7 +52,7 @@ Function returns an iterator (like ipairs).  1st value is the ItemSlot number wh
 * `Champion:getExp()`  
 * `Champion:getFood()`  
 * `Champion:getHealth()`  
-* `Champion:getItem(slot)`
+* `Champion:getItem(slot)`    
 Slot Reference: 
 1 = Left hand, 2 = Right hand, 3 = Head, 4 = Chest, 5 = Legs, 
 6 = Feet, 7 = Cloak, 8 = Neck, 9 = Gloves, 10 = Bracelet
