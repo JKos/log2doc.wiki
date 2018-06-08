@@ -1283,7 +1283,9 @@ Set a boolean flag, if enabled the weapon can be used to attack from the back ro
 Set name of the swipe animation to play. (default: `"horizontal"`)
 * `MeleeAttackComponent:setUnarmedAttack(boolean)`  
 * `MeleeAttackComponent.onPostAttack(self, champion, slot)`  
+The function is called when attacking an empty space. Hitting objects and monsters will NOT trigger this.  
 * `MeleeAttackComponent.onHitMonster(self, monster, tside, damage, champion)`  
+The function is called if a monster is hit. Scoring a miss will NOT trigger this.
 
 
 # MeleeBrainComponent (BrainComponent)
