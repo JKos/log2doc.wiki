@@ -1715,7 +1715,7 @@ Returns a boolean if the anyone in the party is carrying an object whose "name" 
 * `PartyComponent:isMoving()`  
 * `PartyComponent:isResting()`  
 * `PartyComponent:knockback(direction)`  
-* `PartyComponent:move()` Beta 2.2.4
+* `PartyComponent:move(direction)` Beta 2.2.4
 * `PartyComponent:playScreenEffect(filename)`  
 * `PartyComponent:rest()`  
 * `PartyComponent:setMovementSpeed()` Beta 2.2.4
