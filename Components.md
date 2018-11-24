@@ -1500,6 +1500,12 @@ Set head node rotation for stun effect.
 * `MonsterComponent:setMaxHealth(health)`  
 * `MonsterComponent:setMeshName(string)`  
 * `MonsterComponent:setMonsterFlag(string, boolean)`  
+The following monster flags exist:
+NonMaterial - Monster becomes intangible to melee attacks (even the "Miss" damageText is not produced) and TileDamagerComponents. The monster can still be hit by projectiles and telefragged/crushed, and still functions as an obstacle.
+CantDie - Monster cannot die by any means, even telefrags and MonsterComponent:die(). The monster still takes damage.
+Invulnerable - Monster cannot take damage. It can still be hit, but all hits will do 0 damage. The monster cannot be telefragged/crushed, but can still be killed by MonsterComponent:die().
+Collides - Unlike the rest of the flags, true by default. If set to false, the monster's will no longer collide with projectiles. It still functions as an obstacle, gets hit by melee attacks, etc.
+DamagedByChampion1, DamagedByChampion2, DamagedByChampion3, DamagedByChampion4 - Not used AFAIK. Presumably a holdover from Grimrock 1 where champions that didn't damage a monster only got half experience.
 * `MonsterComponent:setProtection(number)`  
 * `MonsterComponent:setResistances(resists)`  
 * `MonsterComponent:setShape(shape)`  
