@@ -112,7 +112,8 @@ See the [Conditions page](https://github.com/JKos/log2doc/wiki/Conditions) for a
 * `Champion:showAttackResult(any, string)`  
 * `Champion:swapItems(slot1, slot2)`  
 * `Champion:swapWeaponSets()`  
-* `Champion:trainSkill(name, times)`  
+* `Champion:trainSkill(name, times, boolean)`  
+If boolean is set to false, the character won't spend a skill point
 * `Champion:upgradeBaseStat(name, value)`  
 
 
