@@ -31,7 +31,7 @@ party.party:getChampion(1)
 * `Champion:addStatModifier(name, amount)`  
 Known stat modifier names:  
 strength, dexterity, vitality, willpower, protection, evasion,  
-max_load, food_rate, exp_rate, cooldown_rate
+max_load, food_rate, exp_rate, cooldown_rate  
 resist_fire, resist_cold, resist_poison, resist_shock  
 max_health, max_energy, health_regeneration_rate, energy_regeneration_rate  
 * `Champion:addTrait(name)`  
