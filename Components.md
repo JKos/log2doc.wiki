@@ -1731,26 +1731,65 @@ Returns a boolean if the anyone in the party is carrying an object whose "name" 
 * `PartyComponent:turn()` Beta 2.2.4
 * `PartyComponent:wakeUp(restInterrupted)`  
 * `PartyComponent.onCastSpell(self, champion, spell)`  
-* `PartyComponent.onClickItemSlot(self, champion, container, slot, button)`  Beta 2.2.4
+Called whenever a champion is about to successfully cast a spell (but not when they use a CastSpellComponent). Return false to cancel the spell.
+* `PartyComponent.onClickItemSlot(self, champion, container, slot, button)`  Beta 2.2.4  
+Called whenever the player clicks an item slot, either in the inventory menu or in the champion attack panels. Return false to cancel all effects of the click. This can be used to prevent champions from attacking or using items, or even stop them from moving items around in their inventories.  
+`champion`: The champion that the item slot belongs to.  
+`container`: If the item slot is in a ContainerItemComponent, this argument is that ContainerItemComponent, otherwise nil.  
+`slot`: The number of the slot. For example, this will be equal to `ItemSlot.Weapon` if the player clicked on a champion's weapon slot, and will be 1 if they clicked on the first slot in a ContainerItemComponent.  
+`button`: The mouse button that was clicked. 0 = primary button (pick up / set down item), 1 = middle button, 2 = secondary button (use item).  
 * `PartyComponent.onDamage(self, champion, damage, damageType)`  
+Called whenever a champion is about to take damage. Returning false will cancel the damage. Canceling the damage will not prevent monsters (or TileDamagerComponents) from inflicting wounds and other conditions, and the champion will still play their damage sound.  
+`damage`: The amount of damage taken.  
+`damageType`: The type of damage taken.  
 * `PartyComponent.onDie(self, champion)`  
+Called whenever a champion is about to die. Returning false will prevent the champion from dying, and set their health to 1 if it is below 1.  
 * `PartyComponent.onAttack(self, champion, action, slot)`  
-* `PartyComponent.onGetPortrait(self,champion)`  Beta 2.2.3
+Called whenever a champion is about to attack with an item. This hook is **not** called when a champion attacks with their bare hands. Returning false will cancel the attack.  
+`action`: The ItemActionComponent the champion is attacking with.  
+`slot`: The slot the item is in, either `ItemSlot.Weapon` or `ItemSlot.OffHand`.  
+* `PartyComponent.onGetPortrait(self,champion)`  Beta 2.2.3  
+Called whenever a champion's portrait is drawn. Return a filename to use it in place of the champion's normal portrait. For example: `return "assets/textures/portraits/toorum.tga`  
+Return nothing to use the champion's regular portrait.  
+Use this hook instead of `Champion:setPortrait()` if possible, as `Champion:setPortrait()` can cause memory leaks and has worse performance in general.  
+Note that this hook is called even when the champion is in bear form! So you probably want to check whether `champion:hasCondition("bear_form")` before you return a custom portrait.  
 * `PartyComponent.onLevelUp(self, champion)`  
+Called after a champion gains a level. The return value of this hook is ignored; you cannot cancel the level up.  
 * `PartyComponent.onReceiveCondition(self, champion, condition)`  
-* `PartyComponent.onDrawAttackPanel(self, champion, context, x, y)`  Beta 2.2.4
+Called whenever a champion is about to receive a condition other than the `level_up` condition. Return false to cancel the condition. This hook is called after the `onReceiveCondition` hooks for traits and skills, and won't be called if one of those already returned false.  
+* `PartyComponent.onDrawAttackPanel(self, champion, context, x, y)`  Beta 2.2.4  
+Called when drawing a champion's attack panel.  
+`champion`: The champion whose attack panel is being drawn.  
+`context`: A `GraphicsContext` (see the Objects and Classes page).  
+`x`: The x position of the attack panel.  
+`y`: The y position of the attack panel.  
+Anything drawn with this hook will appear in front of the champion's health and energy bars and conditions, but **behind** items held in their hands.  
+Unlike other draw hooks, onDrawAttackPanel will automatically scale anything you draw with it to fit with the scale of the built-in GUI elements. This may or may not be what you want. This also has the side effect of making the `context.mouseX` and `context.mouseY` fields nearly useless, but the `context.button()` method will still work fine.
 * `PartyComponent.onDrawGui(self, context)`  
+Called after most of the built-in GUI is drawn, letting you draw your own elements on top of it.  
 * `PartyComponent.onDrawInventory(self, context, champion)`  
+Called after a champion's Inventory tab is drawn; not called if a champion's Inventory tab is not open.  
 * `PartyComponent.onDrawStats(self, context, champion)`  
+Called after a champion's Stats tab is drawn; not called if a champion's Stats tab is not open.  
 * `PartyComponent.onDrawSkills(self, context, champion)`  
+Called after a champion's Skills tab is drawn; not called if a champion's Skills tab is not open.  
 * `PartyComponent.onDrawTraits(self, context, champion)`  
+Called after a champion's Traits tab is drawn; not called if a champion's Traits tab is not open.
 * `PartyComponent.onPickUpItem(self, item)`  
+Called when the player tries to pick up an item by clicking on it. Not called when a thrown projectile weapon is automatically picked up. Return false to cancel picking up the item.  
 * `PartyComponent.onProjectileHit(self, champion, item, damage, damageType)`  
+Called when the party is hit by a ProjectileItemComponent. Returning false will prevent any direct damage from a flying item, but the projecile will still drop to the ground (or explode).  
 * `PartyComponent.onRest(self)`  
+Called whenever the party is about to rest. Returning false will cancel the resting.  
+**Warning:** Using a DiggingToolComponent or RopeToolComponent causes the party to rest, and if the `onRest` hook returns false to cancel this rest, **saving the game will produce a broken save that crashes if loaded**; this bug will persist until the party rests and wakes up normally. Therefore, before returning false from this hook, you must make absolutely sure that the rest did not come from DiggingToolComponent or RopeToolComponent.  
 * `PartyComponent.onWakeUp(self)`  
+Called whenever the party wakes up. Returning false will cancel the waking up, leaving them resting. Unlike the `onRest` hook, doing this when DiggingToolComponent or RopeToolComponent try to wake the party up will **not** break save games.
 * `PartyComponent.onTurn(self, direction)`  
-"direction" will be -1 for a left turn, or 1 for a right turn
+Called whenever the party is about to turn. Not called for turns made by mouse-looking. Returning false will cancel the turn.  
+`direction`: -1 for a left turn, or 1 for a right turn  
+If you need to prevent turns entirely, you can use `GameMode.setGameFlag("DisableMouseLook",true)` in addition to this hook.
 * `PartyComponent.onMove(self, direction)`  
+Called whenever the party is about to move. Returning false will cancel the move.
 
 
 # PitComponent (Component)
