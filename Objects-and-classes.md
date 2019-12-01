@@ -106,6 +106,7 @@ See the [Conditions page](https://github.com/JKos/log2doc/wiki/Conditions) for a
 * `Champion:setHealth(amount)`  
 * `Champion:setName(name)`  
 * `Champion:setPortrait(filename)`  
+This method can cause memory leaks. If at all possible, use the `PartyComponent.onGetPortrait` hook instead, which has similar functionality and better performance.
 * `Champion:setRace(race)`  
 * `Champion:setSex(sex)`  
 * `Champion:setSkillPoints(amount)`  
