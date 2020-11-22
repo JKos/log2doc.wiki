@@ -110,7 +110,8 @@ This method can cause memory leaks. If at all possible, use the `PartyComponent.
 * `Champion:setRace(race)`  
 * `Champion:setSex(sex)`  
 * `Champion:setSkillPoints(amount)`  
-* `Champion:showAttackResult(any, string)`  
+* `Champion:showAttackResult(string, GuiItem)`  
+[GuiItem](https://github.com/JKos/log2doc/wiki/GuiItems) string such as "HitSplash"
 * `Champion:swapItems(slot1, slot2)`  
 * `Champion:swapWeaponSets()`  
 * `Champion:trainSkill(name, times, boolean)`  
