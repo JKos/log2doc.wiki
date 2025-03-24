@@ -179,6 +179,7 @@ If the NoLingeringEffects flag is present, monsters hit by the attack will not p
 * `GameMode.playStream(name)`  
 * `GameMode.playVideo(filename)`  
 * `GameMode.setCamera(camera)`  
+Calling GameMode.setCamera() without arguments, or with the camera argument being nil, resets the camera to the default, following the party camera.
 * `GameMode.setEnableControls(boolean)`  
 If enable controls is false, then the player cannot move, use mouse look, pick up or throw items using the mouse, open or close champion windows, or use keyboard shortcuts in general. The player can freely interact with champion windows that are already open.
 * `GameMode.setMaxStatistic(stat, max)`  
